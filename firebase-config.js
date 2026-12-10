@@ -1,6 +1,6 @@
 // Configuration publique du SDK Web Firebase. Aucun secret administrateur.
 window.FIREBASE_CONFIG = {
-  apiKey: "AIzaSyDhvmJla7bcRvpdBy-Shz2vxLsGei6lGo",
+  apiKey: "AIzaSyDhvhmJla7bcRvpdBy-Shz2vxLsGei6lGo",
   authDomain: "revisions-app-ecdf6.firebaseapp.com",
   projectId: "revisions-app-ecdf6",
   storageBucket: "revisions-app-ecdf6.firebasestorage.app",
