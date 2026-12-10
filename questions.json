@@ -1,0 +1,3943 @@
+{
+  "droit": [
+    {
+      "id": "droit-001",
+      "chapter": "Introduction — Droit objectif et subjectif",
+      "type": "S",
+      "q": "Que désigne le droit positif ?",
+      "exp": "Le droit positif est celui qui s'applique actuellement.",
+      "options": [
+        "Le droit en vigueur",
+        "Le droit idéal",
+        "Les droits moraux seulement",
+        "Les règles abrogées"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-002",
+      "chapter": "Introduction — Droit objectif et subjectif",
+      "type": "S",
+      "q": "Le droit objectif correspond à :",
+      "exp": "Le droit objectif détermine les droits subjectifs.",
+      "options": [
+        "L'ensemble des règles juridiques organisant la vie en société",
+        "Une prérogative individuelle",
+        "La seule jurisprudence",
+        "Un contrat entre particuliers"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-003",
+      "chapter": "Introduction — Droit objectif et subjectif",
+      "type": "S",
+      "q": "Une victime réclame réparation à l'auteur d'un dommage. Elle exerce :",
+      "exp": "La prérogative individuelle de réclamer réparation est un droit subjectif.",
+      "options": [
+        "Un droit subjectif",
+        "Un pouvoir législatif",
+        "Une règle de droit objectif",
+        "Un droit constitutionnel exclusivement"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-004",
+      "chapter": "Introduction — Droit objectif et subjectif",
+      "type": "M",
+      "q": "Quels éléments sont nécessaires à la responsabilité du fait personnel selon l'article 1240 étudié ?",
+      "exp": "Les trois conditions sont faute, dommage et lien de causalité.",
+      "options": [
+        "Une faute",
+        "Un dommage",
+        "Un lien de causalité",
+        "Un contrat préalable"
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "droit-005",
+      "chapter": "Introduction — Droit objectif et subjectif",
+      "type": "F",
+      "q": "Le droit objectif ne s'applique qu'aux personnes physiques.",
+      "exp": "Il régit les personnes physiques et morales.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "droit-006",
+      "chapter": "Introduction — Droit objectif et subjectif",
+      "type": "W",
+      "q": "Le droit en vigueur est le droit _____.",
+      "exp": "Le cours oppose le droit positif aux règles qui ne sont pas en vigueur.",
+      "answers": [
+        "positif"
+      ]
+    },
+    {
+      "id": "droit-007",
+      "chapter": "Introduction — Droit objectif et subjectif",
+      "type": "W",
+      "q": "Une prérogative individuelle reconnue par le droit objectif constitue un droit _____.",
+      "exp": "Les droits subjectifs sont les prérogatives reconnues aux sujets de droit.",
+      "answers": [
+        "subjectif"
+      ]
+    },
+    {
+      "id": "droit-008",
+      "chapter": "Introduction — Droit objectif et subjectif",
+      "type": "F",
+      "q": "La règle de droit objectif est normalement formulée de manière générale et impersonnelle.",
+      "exp": "Elle ne désigne pas une personne particulière.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-009",
+      "chapter": "T1 C1 — La règle de droit",
+      "type": "S",
+      "q": "Qu'est-ce qui distingue principalement la règle juridique des autres règles sociales ?",
+      "exp": "La spécificité est la sanction sociale organisée par l'autorité publique.",
+      "options": [
+        "La sanction organisée par la puissance publique",
+        "Son contenu nécessairement moral",
+        "Son caractère toujours écrit",
+        "L'absence de sanction"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-010",
+      "chapter": "T1 C1 — La règle de droit",
+      "type": "M",
+      "q": "Quels caractères de la règle de droit sont étudiés dans le cours ?",
+      "exp": "Les quatre caractères sont obligatoire, général, permanent et coercitif.",
+      "options": [
+        "Obligatoire",
+        "Général",
+        "Permanent",
+        "Coercitif",
+        "Facultatif"
+      ],
+      "correct": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "droit-011",
+      "chapter": "T1 C1 — La règle de droit",
+      "type": "F",
+      "q": "Une règle générale peut viser seulement une catégorie de personnes.",
+      "exp": "La généralité n'exige pas que toute règle s'applique indistinctement à tous.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-012",
+      "chapter": "T1 C1 — La règle de droit",
+      "type": "F",
+      "q": "Une règle permanente doit être appliquée tous les jours.",
+      "exp": "Elle s'applique chaque fois que les conditions prévues sont réunies, jusqu'à son abrogation.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "droit-013",
+      "chapter": "T1 C1 — La règle de droit",
+      "type": "W",
+      "q": "Le caractère permettant d'imposer le respect de la règle par la contrainte est le caractère _____.",
+      "exp": "La coercition est la possibilité de contrainte publique.",
+      "answers": [
+        "coercitif"
+      ]
+    },
+    {
+      "id": "droit-014",
+      "chapter": "T1 C1 — La règle de droit",
+      "type": "S",
+      "q": "À qui revient une amende pénale ?",
+      "exp": "Le cours distingue l'amende des dommages et intérêts versés à la victime.",
+      "options": [
+        "À la collectivité publique",
+        "À la victime uniquement",
+        "Au juge personnellement",
+        "À l'avocat"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-015",
+      "chapter": "T1 C1 — La règle de droit",
+      "type": "S",
+      "q": "Quelle sanction civile vise à réparer pécuniairement un préjudice ?",
+      "exp": "Les dommages et intérêts indemnisent la victime.",
+      "options": [
+        "Les dommages et intérêts",
+        "L'emprisonnement",
+        "La réclusion criminelle",
+        "L'amende pénale"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-016",
+      "chapter": "T1 C1 — La règle de droit",
+      "type": "M",
+      "q": "Quelles sanctions sont civiles dans la classification du cours ?",
+      "exp": "La nullité, la réparation et l'exécution forcée relèvent des sanctions civiles.",
+      "options": [
+        "Nullité de l'acte",
+        "Dommages et intérêts",
+        "Exécution forcée",
+        "Réclusion criminelle"
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "droit-017",
+      "chapter": "T1 C1 — La règle de droit",
+      "type": "M",
+      "q": "Quels éléments sont des vices du consentement ?",
+      "exp": "Le consentement peut être vicié par l'erreur, le dol ou la violence.",
+      "options": [
+        "Erreur",
+        "Dol",
+        "Violence",
+        "Prescription"
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "droit-018",
+      "chapter": "T1 C1 — La règle de droit",
+      "type": "W",
+      "q": "L'erreur provoquée par une tromperie est appelée _____.",
+      "exp": "Le dol est une erreur provoquée.",
+      "answers": [
+        "dol"
+      ]
+    },
+    {
+      "id": "droit-019",
+      "chapter": "T1 C1 — La règle de droit",
+      "type": "F",
+      "q": "La nullité d'un contrat vise en principe à replacer les parties dans l'état antérieur.",
+      "exp": "Le cours présente la rétroactivité de la nullité.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-020",
+      "chapter": "T1 C1 — La règle de droit",
+      "type": "S",
+      "q": "Une règle à laquelle les parties ne peuvent déroger est :",
+      "exp": "La règle impérative s'impose aux parties.",
+      "options": [
+        "Impérative",
+        "Supplétive",
+        "Coutumière par définition",
+        "Facultative"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-021",
+      "chapter": "T1 C1 — La règle de droit",
+      "type": "W",
+      "q": "Une règle qui s'applique à défaut de volonté contraire est dite _____.",
+      "exp": "Les parties peuvent écarter une règle supplétive par convention.",
+      "answers": [
+        "supplétive"
+      ]
+    },
+    {
+      "id": "droit-022",
+      "chapter": "T1 C1 — La règle de droit",
+      "type": "F",
+      "q": "Le droit et la morale ont toujours des sanctions identiques.",
+      "exp": "La sanction morale relève de la conscience ; la sanction juridique est organisée.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "droit-023",
+      "chapter": "T1 C1 — La règle de droit",
+      "type": "S",
+      "q": "Quelle branche réglemente principalement les rapports entre particuliers ?",
+      "exp": "Le droit privé régit les relations entre particuliers.",
+      "options": [
+        "Le droit privé",
+        "Le droit constitutionnel",
+        "Le droit administratif",
+        "Le droit international public"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-024",
+      "chapter": "T1 C1 — La règle de droit",
+      "type": "S",
+      "q": "Quelle finalité est associée au droit public dans le cours ?",
+      "exp": "Le droit public organise les pouvoirs publics et recherche l'intérêt général.",
+      "options": [
+        "La satisfaction de l'intérêt général",
+        "La seule protection du créancier",
+        "La résolution des successions privées",
+        "Le profit des commerçants"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-025",
+      "chapter": "T1 C1 — La règle de droit",
+      "type": "S",
+      "q": "Quelle branche organise les pouvoirs de l'État et leur séparation ?",
+      "exp": "Le droit constitutionnel régit l'organisation des pouvoirs publics.",
+      "options": [
+        "Le droit constitutionnel",
+        "Le droit civil",
+        "Le droit commercial",
+        "Le droit rural"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-026",
+      "chapter": "T1 C1 — La règle de droit",
+      "type": "S",
+      "q": "Quelle branche régit les relations entre États ?",
+      "exp": "Le droit international public régit les rapports entre États.",
+      "options": [
+        "Le droit international public",
+        "Le droit international privé",
+        "Le droit civil",
+        "Le droit du travail"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-027",
+      "chapter": "T1 C1 — La règle de droit",
+      "type": "S",
+      "q": "Le droit commun des rapports privés est :",
+      "exp": "Le droit civil s'applique en l'absence de règle spéciale.",
+      "options": [
+        "Le droit civil",
+        "Le droit pénal",
+        "Le droit administratif",
+        "Le droit fiscal"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-028",
+      "chapter": "T1 C1 — La règle de droit",
+      "type": "M",
+      "q": "Quels attributs classiques composent le droit de propriété ?",
+      "exp": "Usus : usage ; fructus : perception des fruits ; abusus : disposition.",
+      "options": [
+        "Usus",
+        "Fructus",
+        "Abusus",
+        "Dol"
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "droit-029",
+      "chapter": "T1 C1 — La règle de droit",
+      "type": "W",
+      "q": "Le droit d'utiliser une chose est l'_____.",
+      "exp": "L'usus est l'usage de la chose.",
+      "answers": [
+        "usus"
+      ]
+    },
+    {
+      "id": "droit-030",
+      "chapter": "T1 C1 — La règle de droit",
+      "type": "W",
+      "q": "Le droit de percevoir les fruits d'un bien est le _____.",
+      "exp": "Le fructus permet de percevoir les fruits ou revenus.",
+      "answers": [
+        "fructus"
+      ]
+    },
+    {
+      "id": "droit-031",
+      "chapter": "T1 C1 — La règle de droit",
+      "type": "W",
+      "q": "Le droit de disposer d'une chose est l'_____.",
+      "exp": "L'abusus permet de disposer du bien.",
+      "answers": [
+        "abusus"
+      ]
+    },
+    {
+      "id": "droit-032",
+      "chapter": "T1 C1 — La règle de droit",
+      "type": "S",
+      "q": "Un contrat de travail se caractérise notamment par :",
+      "exp": "Le salarié se conforme aux directives de l'employeur.",
+      "options": [
+        "Un lien de subordination",
+        "Une absence totale d'obligations",
+        "Une relation entre deux États",
+        "Une donation"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-033",
+      "chapter": "T1 C1 — La règle de droit",
+      "type": "S",
+      "q": "Un divorce entre personnes de nationalités différentes soulève potentiellement une question de :",
+      "exp": "Le droit international privé traite des rapports privés comportant un élément d'extranéité.",
+      "options": [
+        "Droit international privé",
+        "Droit international public",
+        "Droit constitutionnel",
+        "Droit pénal uniquement"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-034",
+      "chapter": "T1 C1 — La règle de droit",
+      "type": "S",
+      "q": "Les brevets d'invention relèvent principalement :",
+      "exp": "La propriété industrielle est une branche de la propriété intellectuelle.",
+      "options": [
+        "De la propriété industrielle",
+        "Du droit de la famille",
+        "Du droit fiscal",
+        "Du droit de la sécurité sociale"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-035",
+      "chapter": "T1 C1 — La règle de droit",
+      "type": "F",
+      "q": "Le droit d'auteur comprend uniquement des droits patrimoniaux.",
+      "exp": "Le cours distingue aussi le droit moral sur l'œuvre.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "droit-036",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "S",
+      "q": "La loi au sens matériel désigne :",
+      "exp": "La définition matérielle est plus large que la définition formelle.",
+      "options": [
+        "Toute règle de droit écrite émanant de l'autorité publique",
+        "Uniquement les lois votées au Parlement",
+        "Uniquement la coutume",
+        "Les seuls contrats"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-037",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "S",
+      "q": "Quelle est la norme supérieure dans la hiérarchie interne présentée ?",
+      "exp": "Les normes inférieures doivent respecter les normes supérieures.",
+      "options": [
+        "La Constitution",
+        "Le décret",
+        "La circulaire",
+        "L'arrêté municipal"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-038",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "M",
+      "q": "Quels textes appartiennent au bloc de constitutionnalité étudié ?",
+      "exp": "Ces textes ont une valeur constitutionnelle.",
+      "options": [
+        "La Constitution de 1958",
+        "La DDHC de 1789",
+        "Le préambule de 1946",
+        "Un arrêté municipal"
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "droit-039",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "S",
+      "q": "Quel article de la Constitution détermine le domaine de la loi parlementaire ?",
+      "exp": "L'article 34 fixe le domaine de compétence du législateur.",
+      "options": [
+        "Article 34",
+        "Article 37",
+        "Article 38",
+        "Article 1240"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-040",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "S",
+      "q": "Une loi qui précise ou complète la Constitution est une loi :",
+      "exp": "La loi organique organise les pouvoirs publics dans les domaines prévus.",
+      "options": [
+        "Organique",
+        "Référendaire par définition",
+        "De finances par définition",
+        "Coutumière"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-041",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "S",
+      "q": "Une loi qui révise la Constitution est une loi :",
+      "exp": "La loi constitutionnelle modifie la Constitution.",
+      "options": [
+        "Constitutionnelle",
+        "Ordinaire",
+        "Supplétive",
+        "Réglementaire"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-042",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "S",
+      "q": "Une loi directement soumise au peuple par référendum est :",
+      "exp": "La loi référendaire est soumise au vote populaire.",
+      "options": [
+        "Référendaire",
+        "Organique",
+        "Jurisprudentielle",
+        "Municipale"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-043",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "S",
+      "q": "Les lois de finances déterminent principalement :",
+      "exp": "Le cours distingue les lois de finances des autres lois ordinaires.",
+      "options": [
+        "Les ressources et charges de l'État",
+        "Les sanctions pénales",
+        "Les régimes matrimoniaux",
+        "Les usages professionnels"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-044",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "S",
+      "q": "Qui est à l'origine d'un projet de loi ?",
+      "exp": "Le projet émane du gouvernement ; la proposition d'un parlementaire.",
+      "options": [
+        "Le gouvernement",
+        "Un parlementaire à titre individuel",
+        "Un juge",
+        "Un maire"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-045",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "W",
+      "q": "Un texte législatif à l'initiative d'un parlementaire est une _____ de loi.",
+      "exp": "Une proposition de loi se distingue du projet gouvernemental.",
+      "answers": [
+        "proposition"
+      ]
+    },
+    {
+      "id": "droit-046",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "W",
+      "q": "Une modification proposée à un texte en discussion est un _____.",
+      "exp": "Les amendements sont discutés et votés.",
+      "answers": [
+        "amendement"
+      ]
+    },
+    {
+      "id": "droit-047",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "W",
+      "q": "Le passage successif d'un texte entre les deux chambres est la _____ parlementaire.",
+      "exp": "La navette vise l'adoption d'un texte identique.",
+      "answers": [
+        "navette"
+      ]
+    },
+    {
+      "id": "droit-048",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "M",
+      "q": "Quelles chambres constituent le Parlement français ?",
+      "exp": "Le Parlement est bicaméral.",
+      "options": [
+        "Assemblée nationale",
+        "Sénat",
+        "Conseil constitutionnel",
+        "Conseil d'État"
+      ],
+      "correct": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "droit-049",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "S",
+      "q": "Quel organe vérifie la constitutionnalité d'une loi dans le cadre du contrôle décrit ?",
+      "exp": "Le Conseil constitutionnel contrôle la conformité aux normes constitutionnelles.",
+      "options": [
+        "Le Conseil constitutionnel",
+        "Le tribunal de commerce",
+        "Le conseil municipal",
+        "Le préfet"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-050",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "F",
+      "q": "Le contrôle a priori intervient avant la promulgation.",
+      "exp": "Le contrôle a priori est antérieur à la promulgation de la loi.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-051",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "S",
+      "q": "Que signifie QPC ?",
+      "exp": "La QPC permet de contester une disposition législative en vigueur dans les conditions prévues.",
+      "options": [
+        "Question prioritaire de constitutionnalité",
+        "Question parlementaire de compétence",
+        "Qualification préalable du contrat",
+        "Question pénale collective"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-052",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "F",
+      "q": "Une QPC est un contrôle a posteriori.",
+      "exp": "Elle porte sur une disposition législative déjà en vigueur.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-053",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "S",
+      "q": "Qui promulgue la loi ?",
+      "exp": "La promulgation est suivie de la publication.",
+      "options": [
+        "Le président de la République",
+        "Le Sénat seul",
+        "Le Conseil d'État",
+        "Le maire"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-054",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "S",
+      "q": "Où la loi est-elle normalement publiée ?",
+      "exp": "La publication porte la loi à la connaissance des citoyens.",
+      "options": [
+        "Au Journal officiel",
+        "Dans un journal privé",
+        "Dans le registre des sociétés",
+        "Au tribunal de commerce"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-055",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "S",
+      "q": "En l'absence de date particulière, quand une loi entre-t-elle normalement en vigueur selon le cours ?",
+      "exp": "Le cours indique le lendemain de la publication à défaut de précision particulière.",
+      "options": [
+        "Le lendemain de sa publication",
+        "Le jour de son dépôt",
+        "Un mois avant sa promulgation",
+        "Toujours le 1er janvier suivant"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-056",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "S",
+      "q": "Quel article concerne les ordonnances du gouvernement sur habilitation parlementaire ?",
+      "exp": "L'article 38 permet au gouvernement d'intervenir dans le domaine de la loi sur habilitation.",
+      "options": [
+        "Article 38",
+        "Article 34",
+        "Article 6 du Code civil",
+        "Article 1240 du Code civil"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-057",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "S",
+      "q": "Le règlement relève principalement du pouvoir :",
+      "exp": "La loi formelle est l'œuvre du législateur ; le règlement celle de l'exécutif.",
+      "options": [
+        "Exécutif",
+        "Législatif",
+        "Judiciaire",
+        "Constituant uniquement"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-058",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "S",
+      "q": "Quel article est associé au domaine réglementaire autonome ?",
+      "exp": "L'article 37 concerne le domaine réglementaire.",
+      "options": [
+        "Article 37",
+        "Article 34",
+        "Article 38",
+        "Article 4 du Code civil"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-059",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "F",
+      "q": "Un décret d'application précise les modalités d'exécution d'une loi.",
+      "exp": "Il permet de mettre en œuvre les dispositions législatives.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-060",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "F",
+      "q": "Un arrêté municipal peut librement contredire une loi.",
+      "exp": "La hiérarchie des normes impose le respect des normes supérieures.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "droit-061",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "W",
+      "q": "La suppression de la force obligatoire d'une loi pour l'avenir est son _____.",
+      "exp": "L'abrogation met fin à l'application de la loi.",
+      "answers": [
+        "abrogation"
+      ]
+    },
+    {
+      "id": "droit-062",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "S",
+      "q": "Quel adage exprime la force obligatoire de la loi ?",
+      "exp": "La publication permet l'application de la présomption de connaissance de la loi.",
+      "options": [
+        "Nul n'est censé ignorer la loi",
+        "Pas d'intérêt, pas d'action",
+        "Le contrat est toujours gratuit",
+        "Nul ne peut être propriétaire"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-063",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "F",
+      "q": "Une règle supplétive ne peut jamais être écartée par convention.",
+      "exp": "C'est précisément une règle à laquelle les parties peuvent déroger.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "droit-064",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "S",
+      "q": "Quelle est la règle de principe de l'article 2 du Code civil étudiée ?",
+      "exp": "Le principe de non-rétroactivité est distingué des exceptions.",
+      "options": [
+        "La loi ne dispose que pour l'avenir et n'a point d'effet rétroactif",
+        "Toutes les lois sont rétroactives",
+        "La loi est toujours temporaire",
+        "La coutume prime toujours la loi"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-065",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "S",
+      "q": "Le droit conventionnel du travail est notamment produit par :",
+      "exp": "Les partenaires sociaux négocient des conventions et accords.",
+      "options": [
+        "La négociation collective",
+        "Les seules juridictions pénales",
+        "Les décrets municipaux",
+        "Les contrats de mariage"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-066",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "M",
+      "q": "À quels niveaux peut se dérouler la négociation collective évoquée ?",
+      "exp": "Le cours évoque plusieurs niveaux de négociation collective.",
+      "options": [
+        "Entreprise",
+        "Branche professionnelle",
+        "Niveau national",
+        "Cour de cassation uniquement"
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "droit-067",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "M",
+      "q": "Quels sont les deux éléments de la coutume ?",
+      "exp": "L'élément matériel et l'élément psychologique constituent la coutume.",
+      "options": [
+        "Une pratique prolongée et répétée",
+        "La conviction de son caractère obligatoire",
+        "Une loi parlementaire préalable",
+        "Un jugement pénal obligatoire"
+      ],
+      "correct": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "droit-068",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "W",
+      "q": "La conviction du caractère obligatoire d'un usage constitue l'élément _____ de la coutume.",
+      "exp": "La simple répétition ne suffit pas à constituer une coutume.",
+      "answers": [
+        "psychologique"
+      ]
+    },
+    {
+      "id": "droit-069",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "F",
+      "q": "Tout usage répété est nécessairement une coutume juridique.",
+      "exp": "Il faut aussi la conviction de son caractère obligatoire.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "droit-070",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "S",
+      "q": "La jurisprudence au sens large désigne :",
+      "exp": "La jurisprudence est l'œuvre de l'autorité juridictionnelle.",
+      "options": [
+        "L'ensemble des décisions des cours et tribunaux",
+        "Les travaux universitaires",
+        "Les lois votées",
+        "Les conventions collectives"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-071",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "S",
+      "q": "Au sens étroit, la jurisprudence désigne :",
+      "exp": "Elle correspond à une solution habituellement retenue.",
+      "options": [
+        "La manière habituelle de résoudre une difficulté juridique",
+        "La totalité des textes constitutionnels",
+        "Les pratiques des commerçants",
+        "Les actes d'état civil"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-072",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "W",
+      "q": "L'abandon d'une solution jurisprudentielle antérieure est un _____ de jurisprudence.",
+      "exp": "Les juridictions changent leur interprétation habituelle.",
+      "answers": [
+        "revirement"
+      ]
+    },
+    {
+      "id": "droit-073",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "S",
+      "q": "Quelle est la juridiction suprême de l'ordre judiciaire ?",
+      "exp": "La Cour de cassation unifie l'interprétation du droit judiciaire.",
+      "options": [
+        "La Cour de cassation",
+        "Le Conseil d'État",
+        "Le tribunal judiciaire",
+        "Le Conseil constitutionnel"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-074",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "S",
+      "q": "Quelle est la juridiction suprême de l'ordre administratif ?",
+      "exp": "Le Conseil d'État est au sommet de l'ordre administratif.",
+      "options": [
+        "Le Conseil d'État",
+        "La Cour de cassation",
+        "Le tribunal correctionnel",
+        "Le Sénat"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-075",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "S",
+      "q": "Quel article du Code civil interdit le déni de justice ?",
+      "exp": "Le juge ne peut refuser de juger en raison du silence ou de l'insuffisance de la loi.",
+      "options": [
+        "Article 4",
+        "Article 5",
+        "Article 6",
+        "Article 1240"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-076",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "S",
+      "q": "Quel article du Code civil interdit les arrêts de règlement ?",
+      "exp": "Le juge ne peut édicter de règle générale comme le législateur.",
+      "options": [
+        "Article 5",
+        "Article 4",
+        "Article 1240",
+        "Article 34"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-077",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "F",
+      "q": "Le juge peut refuser de trancher parce que la loi est silencieuse.",
+      "exp": "L'article 4 du Code civil prohibe le déni de justice.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "droit-078",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "F",
+      "q": "La jurisprudence est une source indirecte du droit dans le cours.",
+      "exp": "Le juge interprète les textes en résolvant des cas concrets.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-079",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "W",
+      "q": "L'ensemble des travaux écrits des universitaires en droit est la _____.",
+      "exp": "La doctrine interprète et analyse le droit sans force obligatoire propre.",
+      "answers": [
+        "doctrine"
+      ]
+    },
+    {
+      "id": "droit-080",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "S",
+      "q": "Quel article de la Constitution est associé à l'autorité des traités régulièrement ratifiés et publiés sur les lois ?",
+      "exp": "Le cours rattache cette autorité à l'article 55, sous les conditions qu'il prévoit.",
+      "options": [
+        "Article 55",
+        "Article 34",
+        "Article 37",
+        "Article 1240"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-081",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "S",
+      "q": "Quel acte de droit dérivé de l'Union européenne est directement applicable et obligatoire dans tous ses éléments ?",
+      "exp": "Le règlement ne nécessite pas de transposition nationale.",
+      "options": [
+        "Le règlement",
+        "La recommandation",
+        "L'avis",
+        "La directive en tant que telle"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-082",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "S",
+      "q": "Quel acte de l'Union lie les États destinataires quant au résultat à atteindre tout en leur laissant le choix des moyens ?",
+      "exp": "La directive fixe un objectif et laisse le choix des moyens de transposition.",
+      "options": [
+        "La directive",
+        "Le règlement",
+        "L'avis",
+        "La recommandation"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-083",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "F",
+      "q": "Les avis et recommandations de l'Union européenne sont obligatoires pour les États.",
+      "exp": "Le cours les classe dans le droit souple.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "droit-084",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "S",
+      "q": "Quelle condition de recevabilité d'un recours devant la Cour européenne des droits de l'homme est soulignée ?",
+      "exp": "Le cours insiste sur l'utilisation préalable des voies internes.",
+      "options": [
+        "L'épuisement des voies de recours internes",
+        "La création d'une société",
+        "Le dépôt d'un projet de loi",
+        "L'accord du Parlement"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-085",
+      "chapter": "T1 C2 — Les sources de la règle de droit",
+      "type": "F",
+      "q": "Le Conseil de l'Europe et l'Union européenne sont la même organisation.",
+      "exp": "Le cours distingue leurs institutions et finalités.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "droit-086",
+      "chapter": "T2 C1 — Les personnes physiques et morales",
+      "type": "M",
+      "q": "Quelles conditions sont nécessaires à l'acquisition de la personnalité juridique à la naissance ?",
+      "exp": "La personne physique acquiert la personnalité juridique si elle naît vivante et viable.",
+      "options": [
+        "Naître vivant",
+        "Naître viable",
+        "Être majeur",
+        "Être marié"
+      ],
+      "correct": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "droit-087",
+      "chapter": "T2 C1 — Les personnes physiques et morales",
+      "type": "F",
+      "q": "La personnalité juridique et la pleine capacité d'exercice sont synonymes.",
+      "exp": "Une personne peut être titulaire de droits sans pouvoir les exercer seule.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "droit-088",
+      "chapter": "T2 C1 — Les personnes physiques et morales",
+      "type": "S",
+      "q": "Quel événement met normalement fin à la personnalité juridique de la personne physique ?",
+      "exp": "La personnalité juridique dure en principe de la naissance au décès.",
+      "options": [
+        "Le décès",
+        "La majorité",
+        "Le divorce",
+        "Le changement de domicile"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-089",
+      "chapter": "T2 C1 — Les personnes physiques et morales",
+      "type": "W",
+      "q": "L'aptitude à être titulaire de droits est la capacité de _____.",
+      "exp": "La jouissance concerne l'acquisition ou la titularité des droits.",
+      "answers": [
+        "jouissance"
+      ]
+    },
+    {
+      "id": "droit-090",
+      "chapter": "T2 C1 — Les personnes physiques et morales",
+      "type": "W",
+      "q": "L'aptitude à exercer soi-même ses droits est la capacité d'_____.",
+      "exp": "L'exercice concerne la mise en œuvre personnelle des droits.",
+      "answers": [
+        "exercice"
+      ]
+    },
+    {
+      "id": "droit-091",
+      "chapter": "T2 C1 — Les personnes physiques et morales",
+      "type": "F",
+      "q": "Un mineur est dépourvu de toute personnalité juridique.",
+      "exp": "Il a la personnalité juridique mais sa capacité d'exercice est limitée.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "droit-092",
+      "chapter": "T2 C1 — Les personnes physiques et morales",
+      "type": "M",
+      "q": "Quels éléments individualisent la personne physique selon le cours ?",
+      "exp": "Le siège social est l'attribut correspondant au domicile d'une personne morale.",
+      "options": [
+        "Le nom",
+        "Le domicile",
+        "L'état civil",
+        "Le siège social"
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "droit-093",
+      "chapter": "T2 C1 — Les personnes physiques et morales",
+      "type": "S",
+      "q": "Le domicile est en principe le lieu :",
+      "exp": "Le domicile rattache juridiquement la personne à un lieu.",
+      "options": [
+        "Du principal établissement",
+        "De toute visite occasionnelle",
+        "Du lieu de naissance exclusivement",
+        "Du séjour touristique"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-094",
+      "chapter": "T2 C1 — Les personnes physiques et morales",
+      "type": "M",
+      "q": "Quels éléments caractérisent le domicile dans le cours ?",
+      "exp": "L'établissement effectif et l'intention de s'y établir sont distingués.",
+      "options": [
+        "Élément matériel",
+        "Élément intentionnel",
+        "Élément pénal",
+        "Élément fiscal obligatoire"
+      ],
+      "correct": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "droit-095",
+      "chapter": "T2 C1 — Les personnes physiques et morales",
+      "type": "F",
+      "q": "Le propriétaire d'un logement loué peut entrer librement chez son locataire sans accord.",
+      "exp": "Le droit de propriété ne supprime pas le respect de la vie privée et du domicile.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "droit-096",
+      "chapter": "T2 C1 — Les personnes physiques et morales",
+      "type": "S",
+      "q": "En cas de disparition dans des circonstances de nature à mettre la vie en danger, sans corps retrouvé, le cours présente :",
+      "exp": "La disparition est distinguée de l'absence et peut donner lieu à un jugement déclaratif de décès.",
+      "options": [
+        "Le jugement déclaratif de décès",
+        "L'émancipation",
+        "La liquidation du patrimoine social",
+        "L'annulation de l'acte de naissance"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-097",
+      "chapter": "T2 C1 — Les personnes physiques et morales",
+      "type": "S",
+      "q": "Une personne morale est :",
+      "exp": "La personne morale peut être titulaire de droits et d'obligations en son nom.",
+      "options": [
+        "Une entité dotée d'une personnalité juridique distincte de ses membres",
+        "Un membre de l'association lui-même",
+        "Une personne physique majeure uniquement",
+        "Un contrat sans aucun sujet de droit"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-098",
+      "chapter": "T2 C1 — Les personnes physiques et morales",
+      "type": "F",
+      "q": "Une SARL disparaît automatiquement si un associé change.",
+      "exp": "La personnalité morale est distincte de celle des membres.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "droit-099",
+      "chapter": "T2 C1 — Les personnes physiques et morales",
+      "type": "M",
+      "q": "Quels intérêts pratiques présente la personnalité morale ?",
+      "exp": "La personnalité morale permet une autonomie juridique de la structure.",
+      "options": [
+        "Séparer les patrimoines",
+        "Permettre une action collective durable",
+        "Contracter en son nom propre",
+        "Supprimer toutes les obligations"
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "droit-100",
+      "chapter": "T2 C1 — Les personnes physiques et morales",
+      "type": "S",
+      "q": "Un apport d'argent à une société est un apport :",
+      "exp": "Le numéraire est un apport d'argent.",
+      "options": [
+        "En numéraire",
+        "En industrie",
+        "En nature exclusivement",
+        "En usufruit nécessairement"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-101",
+      "chapter": "T2 C1 — Les personnes physiques et morales",
+      "type": "W",
+      "q": "L'apport d'un savoir-faire ou de travail est un apport en _____.",
+      "exp": "Le cours distingue les apports en numéraire, nature et industrie.",
+      "answers": [
+        "industrie"
+      ]
+    },
+    {
+      "id": "droit-102",
+      "chapter": "T2 C1 — Les personnes physiques et morales",
+      "type": "S",
+      "q": "Quel groupement a en principe un but non lucratif ?",
+      "exp": "L'association n'a pas pour but le partage des bénéfices entre ses membres.",
+      "options": [
+        "Une association loi de 1901",
+        "Une SARL",
+        "Une SAS",
+        "Une SA"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-103",
+      "chapter": "T2 C1 — Les personnes physiques et morales",
+      "type": "M",
+      "q": "Quelles entités sont des personnes morales de droit public ?",
+      "exp": "Le cours distingue État, collectivités et établissements publics.",
+      "options": [
+        "L'État",
+        "Les communes",
+        "Les universités publiques",
+        "Une SARL privée"
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "droit-104",
+      "chapter": "T2 C1 — Les personnes physiques et morales",
+      "type": "S",
+      "q": "Une fondation se caractérise par :",
+      "exp": "La fondation affecte des biens à un objectif d'intérêt général.",
+      "options": [
+        "L'affectation de biens à une œuvre d'intérêt général",
+        "Le partage nécessaire de bénéfices",
+        "Une relation de travail subordonnée",
+        "L'absence systématique de biens"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-105",
+      "chapter": "T2 C1 — Les personnes physiques et morales",
+      "type": "S",
+      "q": "Quelle formalité confère la personnalité juridique aux sociétés concernées par le RCS ?",
+      "exp": "L'immatriculation est l'acte formel étudié.",
+      "options": [
+        "L'immatriculation",
+        "Le mariage des associés",
+        "La signature d'une lettre privée seule",
+        "La radiation"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-106",
+      "chapter": "T2 C1 — Les personnes physiques et morales",
+      "type": "S",
+      "q": "Quel est le nom de la personne morale dans la terminologie du cours ?",
+      "exp": "La dénomination est un attribut d'identification.",
+      "options": [
+        "La dénomination",
+        "Le domicile",
+        "La capacité d'exercice",
+        "Le passif"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-107",
+      "chapter": "T2 C1 — Les personnes physiques et morales",
+      "type": "W",
+      "q": "Le centre juridique d'une personne morale est son siège _____.",
+      "exp": "Le siège social correspond au domicile pour la personne physique.",
+      "answers": [
+        "social"
+      ]
+    },
+    {
+      "id": "droit-108",
+      "chapter": "T2 C1 — Les personnes physiques et morales",
+      "type": "S",
+      "q": "Quelle étape consiste à régler les dettes d'une société dissoute ?",
+      "exp": "La liquidation règle les dettes et traite l'actif restant.",
+      "options": [
+        "La liquidation",
+        "L'immatriculation",
+        "La promulgation",
+        "L'abrogation"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-109",
+      "chapter": "T2 C1 — Les personnes physiques et morales",
+      "type": "W",
+      "q": "La suppression d'une inscription au registre est la _____.",
+      "exp": "La radiation intervient à la fin du processus lorsque applicable.",
+      "answers": [
+        "radiation"
+      ]
+    },
+    {
+      "id": "droit-110",
+      "chapter": "T2 C1 — Les personnes physiques et morales",
+      "type": "S",
+      "q": "Sans circonstances particulières faisant présumer le décès, une personne cesse de donner signe de vie. Quelle situation juridique est étudiée ?",
+      "exp": "L'absence implique une incertitude sur le sort de la personne.",
+      "options": [
+        "L'absence",
+        "La disparition au sens strict",
+        "La liquidation",
+        "La dissolution"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-111",
+      "chapter": "T2 C1 — Les personnes physiques et morales",
+      "type": "S",
+      "q": "Combien d'années après le jugement constatant la présomption d'absence peut-on demander la déclaration d'absence ?",
+      "exp": "Le cours distingue dix ans après le jugement et vingt ans sans procédure préalable.",
+      "options": [
+        "10 ans",
+        "2 ans",
+        "5 ans",
+        "20 ans"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-112",
+      "chapter": "T2 C1 — Les personnes physiques et morales",
+      "type": "S",
+      "q": "Sans jugement préalable de présomption d'absence, quel délai depuis les dernières nouvelles est étudié ?",
+      "exp": "Le cours indique vingt ans en l'absence de procédure initiale.",
+      "options": [
+        "20 ans",
+        "10 ans",
+        "5 ans",
+        "1 an"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-113",
+      "chapter": "T2 C1 — Les personnes physiques et morales",
+      "type": "F",
+      "q": "La déclaration judiciaire d'absence produit en principe les effets du décès.",
+      "exp": "Elle entraîne notamment l'ouverture de la succession et la dissolution du mariage.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-114",
+      "chapter": "C3 — Organisation judiciaire et droits subjectifs",
+      "type": "W",
+      "q": "La personne à l'origine d'un procès est le _____.",
+      "exp": "Le défendeur est celui contre lequel l'action est engagée.",
+      "answers": [
+        "demandeur"
+      ]
+    },
+    {
+      "id": "droit-115",
+      "chapter": "C3 — Organisation judiciaire et droits subjectifs",
+      "type": "W",
+      "q": "La personne contre laquelle un appel est formé est l'_____.",
+      "exp": "L'appelant est celui qui interjette appel.",
+      "answers": [
+        "intimé"
+      ]
+    },
+    {
+      "id": "droit-116",
+      "chapter": "C3 — Organisation judiciaire et droits subjectifs",
+      "type": "F",
+      "q": "Un médiateur dispose d'un pouvoir de décision imposant la solution aux parties.",
+      "exp": "Il rétablit la communication sans pouvoir décisionnel.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "droit-117",
+      "chapter": "C3 — Organisation judiciaire et droits subjectifs",
+      "type": "M",
+      "q": "Quels principes du service public de la justice sont étudiés ?",
+      "exp": "La justice repose notamment sur ces trois principes.",
+      "options": [
+        "Égalité",
+        "Gratuité",
+        "Permanence",
+        "Vengeance privée"
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "droit-118",
+      "chapter": "C3 — Organisation judiciaire et droits subjectifs",
+      "type": "F",
+      "q": "La gratuité de la justice signifie qu'aucun frais d'avocat ne peut être facturé.",
+      "exp": "Les magistrats sont rémunérés par l'État, mais certains frais restent à la charge des parties.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "droit-119",
+      "chapter": "C3 — Organisation judiciaire et droits subjectifs",
+      "type": "S",
+      "q": "Quelle procédure permet de saisir le juge en urgence ?",
+      "exp": "Le référé est une procédure d'urgence.",
+      "options": [
+        "Le référé",
+        "La promulgation",
+        "La radiation",
+        "La dissolution"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-120",
+      "chapter": "C3 — Organisation judiciaire et droits subjectifs",
+      "type": "S",
+      "q": "Quel tribunal tranche les conflits de compétence entre les deux ordres ?",
+      "exp": "Le Tribunal des conflits intervient pour les conflits de compétence entre ordres.",
+      "options": [
+        "Le Tribunal des conflits",
+        "Le tribunal de police",
+        "Le conseil de prud'hommes",
+        "Le Conseil constitutionnel"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-121",
+      "chapter": "C3 — Organisation judiciaire et droits subjectifs",
+      "type": "S",
+      "q": "Quelle juridiction juge les contraventions ?",
+      "exp": "Les contraventions relèvent du tribunal de police.",
+      "options": [
+        "Le tribunal de police",
+        "Le tribunal correctionnel",
+        "La cour d'assises",
+        "Le tribunal de commerce"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-122",
+      "chapter": "C3 — Organisation judiciaire et droits subjectifs",
+      "type": "S",
+      "q": "Quelle juridiction juge les délits ?",
+      "exp": "Les délits sont jugés par le tribunal correctionnel.",
+      "options": [
+        "Le tribunal correctionnel",
+        "Le tribunal de police",
+        "Le conseil de prud'hommes",
+        "Le tribunal administratif"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-123",
+      "chapter": "C3 — Organisation judiciaire et droits subjectifs",
+      "type": "S",
+      "q": "Quelle juridiction civile de droit commun a succédé au TGI et au TI ?",
+      "exp": "Le tribunal judiciaire connaît des affaires civiles non attribuées à une juridiction spéciale.",
+      "options": [
+        "Le tribunal judiciaire",
+        "Le tribunal administratif",
+        "Le tribunal de commerce",
+        "La cour d'assises"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-124",
+      "chapter": "C3 — Organisation judiciaire et droits subjectifs",
+      "type": "S",
+      "q": "Un litige individuel entre salarié et employeur relève en principe :",
+      "exp": "Le conseil de prud'hommes est une juridiction spécialisée du travail.",
+      "options": [
+        "Du conseil de prud'hommes",
+        "Du tribunal de police",
+        "Du Conseil constitutionnel",
+        "De la cour d'assises"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-125",
+      "chapter": "C3 — Organisation judiciaire et droits subjectifs",
+      "type": "S",
+      "q": "Le tribunal de commerce juge notamment :",
+      "exp": "Il traite notamment les contestations commerciales.",
+      "options": [
+        "Les litiges entre commerçants",
+        "Les contraventions routières",
+        "Les divorces",
+        "Les recours contre les permis de construire"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-126",
+      "chapter": "C3 — Organisation judiciaire et droits subjectifs",
+      "type": "F",
+      "q": "Le principe du contradictoire exige que les parties puissent prendre connaissance des arguments adverses et y répondre.",
+      "exp": "Chaque partie doit pouvoir discuter les documents et arguments produits.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-127",
+      "chapter": "C3 — Organisation judiciaire et droits subjectifs",
+      "type": "M",
+      "q": "Quels caractères de l'intérêt à agir sont présentés ?",
+      "exp": "Un intérêt moral peut aussi justifier l'action si les conditions sont réunies.",
+      "options": [
+        "Légitime",
+        "Né et actuel",
+        "Direct et personnel",
+        "Nécessairement pécuniaire"
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "droit-128",
+      "chapter": "C3 — Organisation judiciaire et droits subjectifs",
+      "type": "S",
+      "q": "Quel adage concerne l'intérêt à agir ?",
+      "exp": "L'intérêt est une condition essentielle de l'action en justice.",
+      "options": [
+        "Pas d'intérêt, pas d'action",
+        "Nul n'est censé ignorer la loi",
+        "La loi est toujours rétroactive",
+        "La propriété est toujours collective"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-129",
+      "chapter": "C3 — Organisation judiciaire et droits subjectifs",
+      "type": "F",
+      "q": "Un préjudice simplement hypothétique suffit toujours pour une action en réparation.",
+      "exp": "Le cours distingue le préjudice futur certain du préjudice simplement éventuel.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "droit-130",
+      "chapter": "C3 — Organisation judiciaire et droits subjectifs",
+      "type": "S",
+      "q": "La conclusion volontaire d'un contrat est :",
+      "exp": "L'acte juridique est une manifestation de volonté destinée à produire des effets de droit.",
+      "options": [
+        "Un acte juridique",
+        "Un fait juridique involontaire",
+        "Un jugement pénal",
+        "Une coutume"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-131",
+      "chapter": "C3 — Organisation judiciaire et droits subjectifs",
+      "type": "S",
+      "q": "La naissance est un exemple de :",
+      "exp": "Le droit attache des effets à cet événement indépendamment d'une volonté de les produire.",
+      "options": [
+        "Fait juridique",
+        "Contrat synallagmatique",
+        "Acte réglementaire",
+        "Acte juridique bilatéral"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-132",
+      "chapter": "C3 — Organisation judiciaire et droits subjectifs",
+      "type": "M",
+      "q": "Quels droits sont patrimoniaux ?",
+      "exp": "Les droits patrimoniaux sont évaluables en argent.",
+      "options": [
+        "Droit de propriété",
+        "Droit de créance",
+        "Droit à l'honneur",
+        "Autorité parentale"
+      ],
+      "correct": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "droit-133",
+      "chapter": "C3 — Organisation judiciaire et droits subjectifs",
+      "type": "F",
+      "q": "Une personne démunie n'a pas de patrimoine au sens juridique.",
+      "exp": "Le patrimoine est une universalité juridique et non une simple accumulation de biens.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "droit-134",
+      "chapter": "C3 — Organisation judiciaire et droits subjectifs",
+      "type": "S",
+      "q": "Le passif du patrimoine comprend :",
+      "exp": "Le passif correspond aux dettes et obligations pécuniaires.",
+      "options": [
+        "Les obligations évaluables en argent",
+        "Les seuls droits moraux",
+        "Les seules créances détenues",
+        "Les seuls immeubles"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-135",
+      "chapter": "C3 — Organisation judiciaire et droits subjectifs",
+      "type": "W",
+      "q": "Un droit portant directement sur une chose est un droit _____.",
+      "exp": "Le droit réel est distingué du droit personnel ou de créance.",
+      "answers": [
+        "réel"
+      ]
+    },
+    {
+      "id": "droit-136",
+      "chapter": "C3 — Organisation judiciaire et droits subjectifs",
+      "type": "S",
+      "q": "Le droit d'exiger une prestation d'une personne est :",
+      "exp": "Le droit personnel est un droit de créance.",
+      "options": [
+        "Un droit personnel",
+        "Un droit réel exclusivement",
+        "Un droit constitutionnel",
+        "Une règle supplétive"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "droit-137",
+      "chapter": "C3 — Organisation judiciaire et droits subjectifs",
+      "type": "M",
+      "q": "Quels caractères sont en principe associés aux droits patrimoniaux dans le cours ?",
+      "exp": "Le cours distingue cession entre vifs, transmission à cause de mort et saisie.",
+      "options": [
+        "Cessibilité",
+        "Transmissibilité",
+        "Saisissabilité",
+        "Incessibilité absolue"
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "macro": [
+    {
+      "id": "macro-001",
+      "chapter": "C1 — Qu'est-ce que la macroéconomie ?",
+      "type": "S",
+      "q": "Quel est l'objet principal de la macroéconomie ?",
+      "exp": "Le cours étudie les agrégats et leurs interactions à l'échelle d'un pays ou d'une zone.",
+      "options": [
+        "Les grandes variables économiques et leurs interactions",
+        "Les préférences d'un seul consommateur",
+        "Les coûts d'une entreprise isolée",
+        "La seule comptabilité privée"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-002",
+      "chapter": "C1 — Qu'est-ce que la macroéconomie ?",
+      "type": "S",
+      "q": "Quel sujet appartient à la macroéconomie de long terme ?",
+      "exp": "Le long terme traite de la croissance, le court terme des cycles.",
+      "options": [
+        "La croissance économique",
+        "La seule variation quotidienne des cours boursiers",
+        "Le choix d'un panier individuel",
+        "Le prix d'un produit isolé"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-003",
+      "chapter": "C1 — Qu'est-ce que la macroéconomie ?",
+      "type": "S",
+      "q": "Que désigne le versant offre de l'analyse macroéconomique ?",
+      "exp": "L'offre concerne les capacités productives.",
+      "options": [
+        "Le potentiel de production de l'économie",
+        "Les seules dépenses des ménages",
+        "Les impôts nets",
+        "Le taux d'intérêt uniquement"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-004",
+      "chapter": "C1 — Qu'est-ce que la macroéconomie ?",
+      "type": "S",
+      "q": "Que désigne le versant demande ?",
+      "exp": "La demande provient notamment des ménages, entreprises et administrations.",
+      "options": [
+        "Les décisions de dépense des agents",
+        "La technologie seule",
+        "Le potentiel physique de production uniquement",
+        "La population inactive"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-005",
+      "chapter": "C1 — Qu'est-ce que la macroéconomie ?",
+      "type": "S",
+      "q": "Une analyse qui décrit et explique les phénomènes économiques est :",
+      "exp": "L'approche positive décrit, quantifie et explique ; la normative porte des jugements de valeur.",
+      "options": [
+        "Positive",
+        "Normative",
+        "Morale",
+        "Juridique"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-006",
+      "chapter": "C1 — Qu'est-ce que la macroéconomie ?",
+      "type": "S",
+      "q": "Une recommandation fondée sur un jugement de valeur relève principalement de l'approche :",
+      "exp": "L'approche normative évalue et recommande des politiques.",
+      "options": [
+        "Normative",
+        "Positive uniquement",
+        "Comptable",
+        "Historique uniquement"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-007",
+      "chapter": "C1 — Qu'est-ce que la macroéconomie ?",
+      "type": "S",
+      "q": "Quel économiste est associé dans le cours à la naissance de la macroéconomie moderne ?",
+      "exp": "Le cours situe cette naissance après la Grande Dépression et les travaux de Keynes.",
+      "options": [
+        "John Maynard Keynes",
+        "Adam Smith",
+        "David Ricardo",
+        "Milton Friedman"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-008",
+      "chapter": "C1 — Qu'est-ce que la macroéconomie ?",
+      "type": "S",
+      "q": "Quel concept la Théorie générale de Keynes de 1936 met-elle en avant ?",
+      "exp": "La demande effective est au fondement de la macroéconomie moderne dans le cours.",
+      "options": [
+        "La demande effective",
+        "Le siège social",
+        "La parité du pouvoir d'achat exclusivement",
+        "La masse salariale individuelle"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-009",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Le PIB est une variable :",
+      "exp": "Le PIB mesure une production pendant une période.",
+      "options": [
+        "De flux",
+        "De stock",
+        "De prix uniquement",
+        "Sans dimension temporelle"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-010",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Selon l'approche par la production, le PIB est :",
+      "exp": "La valeur ajoutée évite le double comptage des biens intermédiaires.",
+      "options": [
+        "La somme des valeurs ajoutées",
+        "La somme des patrimoines",
+        "Le total des dettes publiques",
+        "La somme des prix sans quantités"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-011",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Selon l'approche par les revenus, le PIB correspond à :",
+      "exp": "Les trois approches du PIB sont équivalentes dans le cours.",
+      "options": [
+        "La somme des revenus distribués pendant une période",
+        "La valeur du patrimoine à un instant",
+        "La seule masse monétaire",
+        "Les impôts uniquement"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-012",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Une entreprise fabrique de l'acier utilisé dans une voiture finale. Pour éviter le double comptage, l'approche par les biens finaux retient :",
+      "exp": "Le prix du bien final incorpore déjà celui du bien intermédiaire.",
+      "options": [
+        "La valeur de la voiture finale",
+        "La valeur de l'acier plus celle de la voiture",
+        "La valeur de l'acier seulement",
+        "Ni l'acier ni la voiture"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-013",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Comment calcule-t-on le PIB nominal ?",
+      "exp": "Le PIB nominal varie avec les quantités et les prix courants.",
+      "options": [
+        "Quantités produites multipliées par les prix courants",
+        "Quantités produites multipliées par les prix d'une année fixe",
+        "PIB réel divisé par la population active",
+        "Somme des salaires uniquement"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-014",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Le PIB réel utilise :",
+      "exp": "Le PIB réel neutralise l'effet de variation des prix.",
+      "options": [
+        "Les prix constants",
+        "Les prix courants",
+        "Le taux de chômage",
+        "Les taux d'intérêt"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-015",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "En 2019, 13 voitures sont produites à 13 000 € chacune. Quel est le PIB nominal ?",
+      "exp": "13 × 13 000 = 169 000 € (exemple du cours).",
+      "options": [
+        "169 000 €",
+        "156 000 €",
+        "144 000 €",
+        "130 000 €"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-016",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Avec 13 voitures produites et un prix de base 2018 de 12 000 €, quel est le PIB réel de 2019 ?",
+      "exp": "13 × 12 000 = 156 000 € en euros constants de 2018.",
+      "options": [
+        "156 000 €",
+        "169 000 €",
+        "144 000 €",
+        "120 000 €"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-017",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Le PIB réel passe de 144 000 à 156 000. Quel est le taux de croissance ?",
+      "exp": "(156 000 − 144 000) / 144 000 × 100 = 8,33 %.",
+      "options": [
+        "8,33 %",
+        "12 %",
+        "7,69 %",
+        "108,33 %"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-018",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Une période de croissance négative est appelée dans le cours :",
+      "exp": "Une croissance négative du PIB réel correspond à une contraction de l'activité.",
+      "options": [
+        "Récession",
+        "Expansion",
+        "Inflation",
+        "Désinflation"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-019",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Le taux de chômage est le rapport entre :",
+      "exp": "La population active regroupe les personnes en emploi et les chômeurs.",
+      "options": [
+        "Chômeurs et population active",
+        "Chômeurs et population totale",
+        "Actifs occupés et population active",
+        "Chômeurs et inactifs"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-020",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Une personne sans emploi, disponible sous 15 jours et en recherche active répond à quelle définition étudiée ?",
+      "exp": "Les critères du BIT comprennent absence d'emploi, disponibilité et recherche active (ou emploi trouvé débutant prochainement).",
+      "options": [
+        "Chômeur au sens du BIT",
+        "Inactif nécessairement",
+        "Salarié",
+        "Employeur"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-021",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Un chômeur découragé cesse de rechercher un emploi. Quel indicateur tend à diminuer selon le cours ?",
+      "exp": "La personne sort de la population active si elle devient inactive.",
+      "options": [
+        "Le taux de participation",
+        "Le niveau général des prix automatiquement",
+        "Le PIB nominal automatiquement",
+        "Le taux d'intérêt automatiquement"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-022",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Si le revenu nominal augmente de 3 % et les prix de 5 %, le pouvoir d'achat :",
+      "exp": "Le revenu augmente moins vite que le niveau général des prix.",
+      "options": [
+        "Diminue",
+        "Augmente de 8 %",
+        "Reste constant",
+        "Double"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-023",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Quel phénomène désigne une hausse générale et persistante des prix ?",
+      "exp": "L'inflation concerne le niveau général des prix et non un produit isolé.",
+      "options": [
+        "L'inflation",
+        "La déflation",
+        "Le chômage",
+        "La récession"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-024",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Que mesure l'IPC ?",
+      "exp": "L'indice des prix à la consommation utilise un panier représentatif.",
+      "options": [
+        "L'évolution du coût d'un panier représentatif consommé par les ménages",
+        "Le seul prix des biens intermédiaires",
+        "La valeur totale des actifs",
+        "Le volume d'emploi"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-025",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Le panier coûte 6,20 € l'année de base et 9,80 € ensuite. Quel est l'IPC de la seconde année ?",
+      "exp": "9,80 / 6,20 × 100 ≈ 158,06 (le cours arrondit à 158,10).",
+      "options": [
+        "158,06 environ",
+        "58,06 environ",
+        "100",
+        "63,27 environ"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-026",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Un IPC passe de 100 à 120. Quel est le taux d'inflation ?",
+      "exp": "Le taux est (120 − 100) / 100 × 100.",
+      "options": [
+        "20 %",
+        "120 %",
+        "−20 %",
+        "2 %"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-027",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Le PIB nominal vaut 169 000 et le PIB réel 156 000. Quel est le déflateur du PIB (base 100) ?",
+      "exp": "Le déflateur est le ratio nominal/réel multiplié par 100.",
+      "options": [
+        "108,33",
+        "92,31",
+        "13 000",
+        "8,33"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-028",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "L'inflation passe de 6 % à 2 %. Comment nommer cette situation ?",
+      "exp": "Les prix continuent à augmenter, mais moins vite.",
+      "options": [
+        "Désinflation",
+        "Déflation",
+        "Inflation nulle",
+        "Récession nécessairement"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-029",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Le niveau général des prix diminue. Il s'agit de :",
+      "exp": "La déflation implique une baisse du niveau des prix.",
+      "options": [
+        "Déflation",
+        "Désinflation uniquement",
+        "Expansion",
+        "Inflation positive"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-030",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Quelle relation décrit la loi d'Okun ?",
+      "exp": "La relation est empirique et moyenne, non mécanique.",
+      "options": [
+        "Une croissance plus forte est généralement associée à une baisse du chômage",
+        "Une hausse de la croissance augmente toujours le chômage",
+        "Le PIB réel égale le PIB nominal",
+        "L'inflation est toujours nulle"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-031",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Quelle relation de court terme illustre la courbe de Phillips dans le cours ?",
+      "exp": "Les tensions sur le recrutement et les salaires peuvent nourrir les pressions sur les prix.",
+      "options": [
+        "Un chômage plus faible est en moyenne associé à une inflation plus élevée",
+        "Un chômage faible entraîne toujours la déflation",
+        "Le chômage est égal au taux d'intérêt",
+        "L'inflation ne dépend jamais du chômage"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-032",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "Quel secteur institutionnel consomme principalement ?",
+      "exp": "Les ménages consomment, offrent du travail et perçoivent des revenus.",
+      "options": [
+        "Les ménages",
+        "Les sociétés financières",
+        "Les administrations publiques uniquement",
+        "Le reste du monde uniquement"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-033",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "Quel est le rôle principal des sociétés financières ?",
+      "exp": "Le cours les associe à l'intermédiation financière.",
+      "options": [
+        "Transformer l'épargne en financement",
+        "Produire exclusivement des biens industriels",
+        "Percevoir seulement les impôts",
+        "Fixer les salaires de tous"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-034",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "Les agents non résidents qui réalisent des transactions avec les résidents forment :",
+      "exp": "Le reste du monde regroupe les relations avec les non-résidents.",
+      "options": [
+        "Le reste du monde",
+        "Les ménages résidents",
+        "Les APU",
+        "Les ISBLSM"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-035",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "Hors variation de stocks, quelle identité est correcte en économie ouverte ?",
+      "exp": "Les importations sont soustraites de la demande de biens nationaux.",
+      "options": [
+        "Y = C + I + G + X − M",
+        "Y = C + I − G + M − X",
+        "Y = C + I + G + M − X",
+        "Y = C + T + X"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-036",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "Quel cas représente un excédent commercial ?",
+      "exp": "Les exportations nettes sont positives en cas d'excédent.",
+      "options": [
+        "X > M",
+        "X < M",
+        "X = 0 et M > 0",
+        "X − M < 0"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-037",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "En économie fermée, que vaut la demande de biens Z ?",
+      "exp": "Les échanges extérieurs sont nuls dans ce modèle.",
+      "options": [
+        "C + I + G",
+        "C + I + G + M",
+        "C + T",
+        "Y − T"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-038",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "Les dépenses publiques G dans le modèle incluent :",
+      "exp": "Les transferts ne sont pas inclus dans G.",
+      "options": [
+        "Les achats publics de biens et services",
+        "Les transferts uniquement",
+        "Tous les impôts perçus",
+        "La seule épargne publique"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-039",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "T désigne les impôts nets des transferts. Le revenu disponible est :",
+      "exp": "La consommation dépend principalement du revenu disponible.",
+      "options": [
+        "Y − T",
+        "Y + T",
+        "T − Y",
+        "Y − G"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-040",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "Quelle est la fonction linéaire de consommation du modèle ?",
+      "exp": "c₀ est la consommation autonome et c₁ la propension marginale à consommer.",
+      "options": [
+        "C = c₀ + c₁(Y − T)",
+        "C = c₀ − c₁(Y − T)",
+        "C = Y + G",
+        "C = I − T"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-041",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "Si c₁ = 0,6 et le revenu disponible augmente de 1 000, la consommation augmente de :",
+      "exp": "ΔC = c₁ × ΔYd = 600.",
+      "options": [
+        "600",
+        "1 000",
+        "400",
+        "1 600"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-042",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "Que représente c₀ dans la fonction de consommation ?",
+      "exp": "C = c₀ quand le revenu disponible est nul.",
+      "options": [
+        "La consommation autonome",
+        "Les impôts nets",
+        "Le taux d'intérêt",
+        "La propension marginale à épargner"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-043",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "Dans le modèle simple du chapitre 3, l'investissement I est :",
+      "exp": "Le chapitre 3 suppose I fixé ; le chapitre 5 endogénéise I.",
+      "options": [
+        "Exogène",
+        "Déterminé par le taux d'intérêt dans ce chapitre",
+        "Identiquement nul",
+        "Égal à la consommation"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-044",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "Une variable déterminée par le modèle est dite :",
+      "exp": "Une variable exogène est fixée en dehors du modèle.",
+      "options": [
+        "Endogène",
+        "Exogène",
+        "Nominale",
+        "Autonome nécessairement"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-045",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "Quelle condition caractérise l'équilibre du marché des biens ?",
+      "exp": "La production est égale à la demande.",
+      "options": [
+        "Y = Z",
+        "C = G",
+        "T = 0",
+        "I = 0"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-046",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "Dans le modèle simple, quel est le multiplicateur lorsque c₁ = 0,6 ?",
+      "exp": "k = 1/(1 − 0,6) = 2,5.",
+      "options": [
+        "2,5",
+        "0,4",
+        "1,6",
+        "0,6"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-047",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "Avec c₀=160, c₁=0,6, I=150, G=150 et T=100, quelle est la dépense autonome ?",
+      "exp": "A = c₀ + I + G − c₁T = 400.",
+      "options": [
+        "400",
+        "460",
+        "520",
+        "250"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-048",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "Si la dépense autonome est 400 et le multiplicateur 2,5, quelle est la production d'équilibre ?",
+      "exp": "Y = kA = 2,5 × 400.",
+      "options": [
+        "1 000",
+        "160",
+        "402,5",
+        "800"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-049",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "À c₁=0,6, une hausse de G de 20 augmente Y de combien, dans le modèle simple ?",
+      "exp": "ΔY = 2,5 × 20 = 50.",
+      "options": [
+        "50",
+        "20",
+        "12",
+        "−50"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-050",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "À c₁=0,6, une hausse de T de 20 modifie Y de combien, dans le modèle simple ?",
+      "exp": "ΔY = −c₁/(1−c₁) × ΔT = −1,5 × 20.",
+      "options": [
+        "−30",
+        "−50",
+        "+30",
+        "−12"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-051",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "Quelle est l'expression de l'épargne privée ?",
+      "exp": "L'épargne privée est le revenu disponible non consommé.",
+      "options": [
+        "S = Y − T − C",
+        "S = Y + T − C",
+        "S = G − T",
+        "S = C + I"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-052",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "À l'équilibre des biens, quelle relation épargne-investissement est correcte ?",
+      "exp": "L'investissement égale la somme de l'épargne privée et de l'épargne publique.",
+      "options": [
+        "I = S + (T − G)",
+        "I = S + (G − T)",
+        "I = C − S",
+        "I = Y + T"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-053",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "Si G = T à l'équilibre du marché des biens, alors :",
+      "exp": "L'épargne publique est nulle : l'investissement égale l'épargne privée.",
+      "options": [
+        "I = S",
+        "I = 0",
+        "S = 0",
+        "C = T"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-054",
+      "chapter": "C4 — Les marchés financiers",
+      "type": "S",
+      "q": "Laquelle est une fonction de la monnaie ?",
+      "exp": "Les trois fonctions sont moyen d'échange, unité de compte et réserve de valeur.",
+      "options": [
+        "Unité de compte",
+        "Création automatique de richesse réelle",
+        "Fixation des salaires individuels",
+        "Suppression de l'inflation"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-055",
+      "chapter": "C4 — Les marchés financiers",
+      "type": "S",
+      "q": "Pourquoi la monnaie est-elle une réserve de valeur ?",
+      "exp": "On peut conserver un revenu aujourd'hui pour dépenser demain ; l'inflation réduit éventuellement son pouvoir d'achat.",
+      "options": [
+        "Elle permet de transférer du pouvoir d'achat dans le temps",
+        "Elle garantit un rendement élevé",
+        "Elle empêche toujours la hausse des prix",
+        "Elle est la totalité du patrimoine"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-056",
+      "chapter": "C4 — Les marchés financiers",
+      "type": "S",
+      "q": "Quel arbitrage motive la répartition du portefeuille ?",
+      "exp": "La monnaie est liquide mais rapporte peu ; les actifs rémunérés offrent un rendement.",
+      "options": [
+        "Liquidité contre rendement",
+        "Production contre population",
+        "Impôts contre PIB nominal uniquement",
+        "Chômage contre salaire uniquement"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-057",
+      "chapter": "C4 — Les marchés financiers",
+      "type": "S",
+      "q": "Le coût d'opportunité de détenir de la monnaie plutôt qu'un actif rémunéré est :",
+      "exp": "Le taux d'intérêt mesure le rendement abandonné.",
+      "options": [
+        "Le rendement auquel on renonce",
+        "Le montant du PIB",
+        "Le niveau des impôts",
+        "Le coût de fabrication des billets"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-058",
+      "chapter": "C4 — Les marchés financiers",
+      "type": "S",
+      "q": "À un taux de 10 %, quel rendement annuel abandonne-t-on en conservant 1 000 € en monnaie non rémunérée ?",
+      "exp": "1 000 × 0,10 = 100 €.",
+      "options": [
+        "100 €",
+        "10 €",
+        "1 000 €",
+        "110 €"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-059",
+      "chapter": "C4 — Les marchés financiers",
+      "type": "S",
+      "q": "À taux d'intérêt fixé, une hausse du revenu Y entraîne :",
+      "exp": "L'activité accrue entraîne davantage de transactions et de besoins de liquidité.",
+      "options": [
+        "Une hausse de la demande de monnaie",
+        "Une baisse de la demande de monnaie",
+        "Une offre de monnaie nulle",
+        "Une demande de monnaie inchangée nécessairement"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-060",
+      "chapter": "C4 — Les marchés financiers",
+      "type": "S",
+      "q": "À revenu donné, une hausse du taux i entraîne :",
+      "exp": "Les actifs rémunérés deviennent plus attractifs.",
+      "options": [
+        "Une baisse de la demande de monnaie",
+        "Une hausse de la demande de monnaie",
+        "Un PIB réel égal à zéro",
+        "Une hausse automatique de l'offre de monnaie"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-061",
+      "chapter": "C4 — Les marchés financiers",
+      "type": "S",
+      "q": "Dans le modèle à offre de monnaie fixée, la courbe d'offre de monnaie est :",
+      "exp": "La quantité de monnaie offerte est donnée.",
+      "options": [
+        "Verticale",
+        "Horizontale",
+        "Décroissante",
+        "Identique à la demande"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-062",
+      "chapter": "C4 — Les marchés financiers",
+      "type": "S",
+      "q": "Quelle condition caractérise l'équilibre du marché monétaire ?",
+      "exp": "L'offre de monnaie égale la demande de monnaie.",
+      "options": [
+        "Md = Ms",
+        "I = G",
+        "Y = T",
+        "C = S"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-063",
+      "chapter": "C4 — Les marchés financiers",
+      "type": "S",
+      "q": "Si i est supérieur au taux d'équilibre i*, quel déséquilibre apparaît ?",
+      "exp": "À un taux élevé, la demande de monnaie est plus faible que l'offre.",
+      "options": [
+        "Excès d'offre de monnaie",
+        "Excès de demande de monnaie",
+        "Équilibre exact",
+        "Excès d'offre de travail"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-064",
+      "chapter": "C4 — Les marchés financiers",
+      "type": "S",
+      "q": "Si i est inférieur à i*, dans le modèle à offre fixée, le taux tend à :",
+      "exp": "La demande excède l'offre, le taux monte jusqu'à l'équilibre.",
+      "options": [
+        "Augmenter",
+        "Diminuer",
+        "Rester constant",
+        "Devenir nécessairement négatif"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-065",
+      "chapter": "C4 — Les marchés financiers",
+      "type": "S",
+      "q": "À demande inchangée, une hausse de l'offre de monnaie fait :",
+      "exp": "L'excès d'offre initial conduit à une baisse du taux.",
+      "options": [
+        "Baisser le taux d'intérêt d'équilibre",
+        "Monter le taux d'intérêt d'équilibre",
+        "Baisser automatiquement le niveau des prix",
+        "Disparaître la demande de monnaie"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-066",
+      "chapter": "C4 — Les marchés financiers",
+      "type": "S",
+      "q": "À offre de monnaie fixée, une hausse de Y fait :",
+      "exp": "La demande de monnaie se déplace vers la droite.",
+      "options": [
+        "Augmenter le taux d'équilibre",
+        "Diminuer le taux d'équilibre",
+        "Ne jamais varier le taux",
+        "Annuler l'offre de monnaie"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-067",
+      "chapter": "C5 — Le modèle IS/LM",
+      "type": "S",
+      "q": "La courbe IS représente :",
+      "exp": "IS provient de la condition Y = C + I + G.",
+      "options": [
+        "Les couples (Y,i) qui équilibrent le marché des biens",
+        "Les couples qui équilibrent uniquement le travail",
+        "L'offre de monnaie fixée",
+        "Le taux d'inflation en fonction du chômage"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-068",
+      "chapter": "C5 — Le modèle IS/LM",
+      "type": "S",
+      "q": "Quelle est la fonction d'investissement utilisée dans le cours IS/LM ?",
+      "exp": "b₁ et b₂ sont positifs : I augmente avec Y et baisse avec i.",
+      "options": [
+        "I = b₀ + b₁Y − b₂i",
+        "I = b₀ − b₁Y + b₂i",
+        "I = c₀ + c₁T",
+        "I = G − T"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-069",
+      "chapter": "C5 — Le modèle IS/LM",
+      "type": "S",
+      "q": "Si I = 100 + 0,1Y − 1 000i, Y = 1 000 et i = 5 %, alors I vaut :",
+      "exp": "i = 0,05, donc 100 + 100 − 50 = 150.",
+      "options": [
+        "150",
+        "200",
+        "195",
+        "−4 800"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-070",
+      "chapter": "C5 — Le modèle IS/LM",
+      "type": "S",
+      "q": "Quelle expression du multiplicateur correspond au modèle IS avec investissement endogène ?",
+      "exp": "La consommation et l'investissement réagissent tous deux à Y.",
+      "options": [
+        "1/(1 − c₁ − b₁)",
+        "1/(1 + c₁ + b₁)",
+        "1/(1 − b₂)",
+        "1/(c₁ + b₁)"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-071",
+      "chapter": "C5 — Le modèle IS/LM",
+      "type": "S",
+      "q": "Si c₁ = 0,6 et b₁ = 0,1, le multiplicateur IS vaut environ :",
+      "exp": "1/(1 − 0,6 − 0,1) = 1/0,3.",
+      "options": [
+        "3,33",
+        "2,5",
+        "1,43",
+        "0,3"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-072",
+      "chapter": "C5 — Le modèle IS/LM",
+      "type": "S",
+      "q": "Une hausse du taux i, toutes choses égales par ailleurs, provoque sur IS :",
+      "exp": "La hausse du coût du financement réduit I et la demande ; c'est un mouvement le long de IS.",
+      "options": [
+        "Une baisse de la production d'équilibre",
+        "Une hausse de la production d'équilibre",
+        "Un déplacement de IS dû à i",
+        "Une hausse de G"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-073",
+      "chapter": "C5 — Le modèle IS/LM",
+      "type": "S",
+      "q": "Quelle est la pente de la courbe IS dans le plan (Y,i) ?",
+      "exp": "Plus le taux est haut, plus la production d'équilibre est faible.",
+      "options": [
+        "Décroissante",
+        "Croissante",
+        "Horizontale toujours",
+        "Verticale toujours"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-074",
+      "chapter": "C5 — Le modèle IS/LM",
+      "type": "S",
+      "q": "Une hausse des impôts T déplace IS :",
+      "exp": "La baisse du revenu disponible réduit la demande de biens.",
+      "options": [
+        "Vers la gauche",
+        "Vers la droite",
+        "Verticalement vers le haut seulement",
+        "Elle ne déplace jamais IS"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-075",
+      "chapter": "C5 — Le modèle IS/LM",
+      "type": "S",
+      "q": "La relation LM traditionnelle suppose :",
+      "exp": "À offre réelle fixée, le taux s'ajuste pour équilibrer le marché monétaire.",
+      "options": [
+        "Une offre de monnaie réelle fixée",
+        "Un taux d'intérêt fixé par la banque centrale",
+        "Un investissement nul",
+        "Un taux de chômage constant"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-076",
+      "chapter": "C5 — Le modèle IS/LM",
+      "type": "S",
+      "q": "La courbe LM traditionnelle est :",
+      "exp": "Une hausse de Y augmente la demande de monnaie, donc le taux d'équilibre à offre donnée.",
+      "options": [
+        "Croissante",
+        "Décroissante",
+        "Horizontale par définition",
+        "Identique à IS"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-077",
+      "chapter": "C5 — Le modèle IS/LM",
+      "type": "S",
+      "q": "Dans la suite du cours, lorsque la banque centrale cible directement i, LM est :",
+      "exp": "Le professeur retient LM horizontale au taux ciblé.",
+      "options": [
+        "Horizontale",
+        "Croissante",
+        "Décroissante",
+        "Verticale"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-078",
+      "chapter": "C5 — Le modèle IS/LM",
+      "type": "S",
+      "q": "Si la banque centrale fixe i et que Y augmente, l'offre de monnaie doit :",
+      "exp": "La banque centrale ajuste l'offre pour satisfaire la demande supplémentaire.",
+      "options": [
+        "Augmenter",
+        "Diminuer",
+        "Rester fixe par définition",
+        "Devenir nulle"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-079",
+      "chapter": "C5 — Le modèle IS/LM",
+      "type": "S",
+      "q": "Quand la banque centrale fixe le taux, l'offre de monnaie devient :",
+      "exp": "Elle s'ajuste à la demande au taux ciblé.",
+      "options": [
+        "Endogène",
+        "Toujours exogène",
+        "Toujours nulle",
+        "Sans rapport avec Y"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-080",
+      "chapter": "C5 — Le modèle IS/LM",
+      "type": "S",
+      "q": "L'offre réelle vaut 35 et Md/P = 0,5Y − 2i. Pour Y = 100, quel taux i équilibre ce marché (unités du cours) ?",
+      "exp": "35 = 50 − 2i donc i = 7,5.",
+      "options": [
+        "7,5",
+        "15",
+        "32,5",
+        "35"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-081",
+      "chapter": "C5 — Le modèle IS/LM",
+      "type": "S",
+      "q": "Avec IS : Y = (350 − 1 000i)/0,3 et LM : i = 5 %, quel est Y ?",
+      "exp": "Y = (350 − 50)/0,3 = 1 000.",
+      "options": [
+        "1 000",
+        "1 166,7",
+        "933,3",
+        "300"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-082",
+      "chapter": "C5 — Le modèle IS/LM",
+      "type": "S",
+      "q": "À l'intersection de IS et LM :",
+      "exp": "Le modèle détermine conjointement la production et le taux d'intérêt.",
+      "options": [
+        "Les marchés des biens et de la monnaie sont simultanément en équilibre",
+        "Seul le marché du travail est en équilibre",
+        "Le PIB est nécessairement nul",
+        "Le chômage est forcément nul"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-083",
+      "chapter": "C6 — Équilibre IS/LM et policy mix",
+      "type": "S",
+      "q": "Dans la version à LM horizontale du cours, une hausse des dépenses publiques G déplace :",
+      "exp": "G intervient dans l'équilibre des biens, pas dans la règle de taux fixé.",
+      "options": [
+        "IS vers la droite",
+        "LM vers le bas",
+        "IS vers la gauche",
+        "LM vers le haut"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-084",
+      "chapter": "C6 — Équilibre IS/LM et policy mix",
+      "type": "S",
+      "q": "Avec LM horizontale, une expansion budgétaire par hausse de G fait varier Y et i comment ?",
+      "exp": "L'équilibre se déplace le long de LM à taux fixé.",
+      "options": [
+        "Y augmente, i reste constant",
+        "Y baisse, i augmente",
+        "Y reste constant, i augmente",
+        "Y et i diminuent"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-085",
+      "chapter": "C6 — Équilibre IS/LM et policy mix",
+      "type": "S",
+      "q": "Une hausse des impôts T est une politique :",
+      "exp": "Elle réduit le revenu disponible et la demande.",
+      "options": [
+        "Budgétaire restrictive",
+        "Monétaire expansionniste",
+        "Budgétaire expansionniste",
+        "Monétaire restrictive uniquement"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-086",
+      "chapter": "C6 — Équilibre IS/LM et policy mix",
+      "type": "S",
+      "q": "À taux fixé, une hausse de T réduit directement :",
+      "exp": "Le revenu disponible est Y − T, ce qui réduit la consommation.",
+      "options": [
+        "Le revenu disponible",
+        "Le taux d'intérêt cible",
+        "La productivité du travail",
+        "La marge des entreprises"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-087",
+      "chapter": "C6 — Équilibre IS/LM et policy mix",
+      "type": "S",
+      "q": "Une politique budgétaire modifie G ou T. Dans le modèle du cours, elle :",
+      "exp": "Le taux ciblé ne dépend pas directement de G ou T.",
+      "options": [
+        "Déplace IS, mais pas LM",
+        "Déplace LM, mais pas IS",
+        "Déplace nécessairement les deux",
+        "Ne déplace aucune courbe"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-088",
+      "chapter": "C6 — Équilibre IS/LM et policy mix",
+      "type": "S",
+      "q": "Une expansion monétaire par baisse du taux ciblé déplace :",
+      "exp": "IS reste fixe ; le nouvel équilibre se trouve le long de IS.",
+      "options": [
+        "LM vers le bas",
+        "IS vers la droite",
+        "LM vers le haut",
+        "IS vers la gauche"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-089",
+      "chapter": "C6 — Équilibre IS/LM et policy mix",
+      "type": "S",
+      "q": "Dans le modèle étudié, une baisse du taux ciblé entraîne généralement :",
+      "exp": "L'investissement réagit au taux puis la hausse de Y stimule C et I.",
+      "options": [
+        "Une hausse de I, C et Y",
+        "Une baisse de I, C et Y",
+        "Une baisse de I et hausse de Y",
+        "Aucun changement de Y"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-090",
+      "chapter": "C6 — Équilibre IS/LM et policy mix",
+      "type": "S",
+      "q": "Dans l'exemple du cours, G augmente de 150 à 200 avec un multiplicateur de 3,33. Quelle est la variation de Y ?",
+      "exp": "ΔY = 50 × 3,33 ≈ 166,7.",
+      "options": [
+        "+166,7 environ",
+        "+50",
+        "+125",
+        "−166,7"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-091",
+      "chapter": "C6 — Équilibre IS/LM et policy mix",
+      "type": "S",
+      "q": "Si c₁ = 0,6, k = 3,33 et T augmente de 50, de combien Y baisse-t-il environ ?",
+      "exp": "ΔY = −k × c₁ × 50 ≈ −100.",
+      "options": [
+        "100",
+        "50",
+        "166,7",
+        "30"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-092",
+      "chapter": "C6 — Équilibre IS/LM et policy mix",
+      "type": "S",
+      "q": "Si IS : Y = (350 − 1 000i)/0,3 et i baisse de 5 % à 3 %, Y passe de 1 000 à :",
+      "exp": "(350 − 30)/0,3 = 1 066,7.",
+      "options": [
+        "1 066,7",
+        "933,3",
+        "1 000",
+        "1 166,7"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-093",
+      "chapter": "C6 — Équilibre IS/LM et policy mix",
+      "type": "S",
+      "q": "Le policy mix désigne :",
+      "exp": "Les deux politiques peuvent agir dans le même sens ou en sens opposés.",
+      "options": [
+        "L'utilisation combinée des politiques budgétaire et monétaire",
+        "La seule hausse des impôts",
+        "La combinaison chômage-inflation",
+        "Le choix du panier de consommation"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-094",
+      "chapter": "C6 — Équilibre IS/LM et policy mix",
+      "type": "S",
+      "q": "Pour soutenir l'activité lors d'une récession, quel policy mix est expansionniste dans les deux dimensions ?",
+      "exp": "IS se déplace à droite et LM vers le bas.",
+      "options": [
+        "G augmente et i diminue",
+        "G diminue et i augmente",
+        "T augmente et i augmente",
+        "G baisse et T augmente"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-095",
+      "chapter": "C6 — Équilibre IS/LM et policy mix",
+      "type": "S",
+      "q": "Une consolidation budgétaire accompagnée d'une expansion monétaire peut :",
+      "exp": "La baisse du taux peut compenser l'effet restrictif du budget si elle est suffisante.",
+      "options": [
+        "Compenser la baisse de demande et maintenir Y",
+        "Toujours réduire Y quelle que soit l'ampleur des mesures",
+        "Déplacer IS à droite et LM en haut",
+        "Ne modifier aucune courbe"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-096",
+      "chapter": "C6 — Équilibre IS/LM et policy mix",
+      "type": "S",
+      "q": "Une hausse de G et une hausse du taux ciblé déplacent :",
+      "exp": "Les effets sur Y sont opposés et le résultat dépend de leur ampleur.",
+      "options": [
+        "IS vers la droite et LM vers le haut",
+        "IS vers la gauche et LM vers le bas",
+        "IS et LM vers le bas",
+        "Uniquement IS"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-097",
+      "chapter": "C6 — Équilibre IS/LM et policy mix",
+      "type": "S",
+      "q": "Quelle limite du modèle est explicitement discutée dans le cours ?",
+      "exp": "Les effets des politiques économiques peuvent prendre du temps à se matérialiser.",
+      "options": [
+        "L'hypothèse d'ajustement instantané",
+        "L'impossibilité d'étudier la politique budgétaire",
+        "L'absence de toute relation d'investissement",
+        "L'obligation que LM soit toujours croissante"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-098",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Qui offre du travail sur le marché du travail ?",
+      "exp": "Les ménages proposent du travail, les entreprises le demandent.",
+      "options": [
+        "Les ménages",
+        "Les entreprises uniquement",
+        "La banque centrale",
+        "Le reste du monde exclusivement"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-099",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Quel est le prix du travail dans l'analyse concurrentielle du cours ?",
+      "exp": "Le salaire réel mesure le pouvoir d'achat du salaire nominal.",
+      "options": [
+        "Le salaire réel W/P",
+        "Le salaire nominal divisé par le chômage",
+        "La marge m",
+        "Le taux de participation"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-100",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Si le salaire nominal vaut 120 et le niveau des prix 1,2, le salaire réel vaut :",
+      "exp": "W/P = 120/1,2 = 100.",
+      "options": [
+        "100",
+        "144",
+        "120",
+        "1,44"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-101",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "L'offre de travail est généralement :",
+      "exp": "Le travail devient plus rémunérateur lorsque le salaire réel augmente.",
+      "options": [
+        "Croissante avec le salaire réel",
+        "Décroissante avec le salaire réel",
+        "Indépendante de tout facteur",
+        "Égale aux prix"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-102",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "La demande de travail des entreprises est généralement :",
+      "exp": "Le salaire réel représente un coût pour l'entreprise.",
+      "options": [
+        "Décroissante avec le salaire réel",
+        "Croissante avec le salaire réel",
+        "Verticale par définition",
+        "Égale à la population totale"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-103",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Un salaire réel supérieur à l'équilibre concurrentiel implique :",
+      "exp": "À ce salaire, les ménages offrent davantage de travail que les entreprises n'en demandent.",
+      "options": [
+        "Un excès d'offre de travail",
+        "Un excès de demande de travail",
+        "Un équilibre exact",
+        "Une disparition de la population active"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-104",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Le processus de rencontre entre travailleurs et emplois est appelé :",
+      "exp": "La rencontre n'est pas instantanée, notamment à cause de délais et d'informations imparfaites.",
+      "options": [
+        "Appariement",
+        "Déflation",
+        "Multiplicateur",
+        "Intermédiation monétaire"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-105",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Le chômage lié au temps nécessaire pour trouver un poste adapté est :",
+      "exp": "Il existe même dans un marché du travail relativement efficace.",
+      "options": [
+        "Frictionnel",
+        "Conjoncturel",
+        "Structurel uniquement",
+        "Monétaire"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-106",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Une inadéquation durable des compétences aux emplois disponibles correspond au chômage :",
+      "exp": "Le chômage structurel peut résulter de mutations sectorielles et de rigidités.",
+      "options": [
+        "Structurel",
+        "Frictionnel uniquement",
+        "Conjoncturel uniquement",
+        "Volontaire nécessairement"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-107",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Le chômage qui augmente lors d'un ralentissement de la demande et de la production est :",
+      "exp": "Il est lié aux fluctuations de l'activité économique.",
+      "options": [
+        "Conjoncturel",
+        "Structurel nécessairement",
+        "Frictionnel uniquement",
+        "Inexistant"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-108",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Quand le chômage est élevé, le pouvoir de négociation des salariés tend à :",
+      "exp": "Les possibilités d'emploi sont plus rares.",
+      "options": [
+        "Diminuer",
+        "Augmenter",
+        "Rester forcément constant",
+        "Devenir infini"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-109",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Pourquoi une entreprise peut-elle verser un salaire d'efficience ?",
+      "exp": "Un salaire supérieur au minimum nécessaire peut améliorer l'effort et limiter les départs.",
+      "options": [
+        "Pour motiver les salariés et réduire le turnover",
+        "Pour augmenter nécessairement l'absentéisme",
+        "Pour supprimer toute productivité",
+        "Pour réduire le salaire réel à zéro"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-110",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Dans la relation WS, quels sont les déterminants du salaire nominal ?",
+      "exp": "Le cours présente W = Pᵉ F(u,z).",
+      "options": [
+        "Pᵉ, u et z",
+        "G, T et i exclusivement",
+        "M, X et C",
+        "Uniquement le PIB nominal"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-111",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "La relation WS dans le plan (u, W/Pᵉ) est :",
+      "exp": "Une hausse du chômage réduit le salaire réel négocié.",
+      "options": [
+        "Décroissante",
+        "Croissante",
+        "Horizontale par définition",
+        "Verticale"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-112",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Avec Y = AE, que désigne A ?",
+      "exp": "E représente les personnes en emploi.",
+      "options": [
+        "La productivité du travail",
+        "La population active",
+        "Le taux de chômage",
+        "La marge de profit"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-113",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Si le salaire nominal est W et la productivité A, quel est le coût salarial unitaire ?",
+      "exp": "Une unité de production requiert 1/A unité de travail.",
+      "options": [
+        "W/A",
+        "A/W",
+        "W × A",
+        "W + A"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-114",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Quelle équation de fixation des prix PS est utilisée ?",
+      "exp": "Les entreprises appliquent une marge au coût salarial unitaire.",
+      "options": [
+        "P = (1 + m)W/A",
+        "P = W/(1 + m)A",
+        "P = A/(W + m)",
+        "P = W − A"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-115",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Quelle est l'expression du salaire réel compatible avec PS ?",
+      "exp": "La relation résulte de P = (1+m)W/A.",
+      "options": [
+        "W/P = A/(1 + m)",
+        "W/P = A(1 + m)",
+        "W/P = m/A",
+        "W/P = W/A"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-116",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Si A = 1,2 et m = 20 %, quel salaire réel est compatible avec PS ?",
+      "exp": "1,2/(1+0,2) = 1.",
+      "options": [
+        "1",
+        "1,44",
+        "0,24",
+        "6"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-117",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "À A et m donnés, PS dans le plan (u,W/P) est :",
+      "exp": "Le salaire réel issu de la fixation des prix ne dépend pas directement de u.",
+      "options": [
+        "Horizontale",
+        "Décroissante",
+        "Croissante",
+        "Verticale"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-118",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Si la marge m augmente à productivité constante, PS :",
+      "exp": "A/(1+m) diminue.",
+      "options": [
+        "Se déplace vers le bas",
+        "Se déplace vers le haut",
+        "Reste inchangée",
+        "Devient forcément verticale"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "macro-119",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Si la productivité A augmente à marge constante, le salaire réel compatible avec PS :",
+      "exp": "A/(1+m) augmente.",
+      "options": [
+        "Augmente",
+        "Diminue",
+        "Reste forcément constant",
+        "Devient nul"
+      ],
+      "correct": [
+        0
+      ]
+    }
+  ]
+}

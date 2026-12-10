@@ -1,0 +1,15 @@
+RÉVISIONS L1 — Droit et Macroéconomie
+
+MAC : décompresser l'archive et ouvrir index.html dans Safari ou Chrome. Une version HTML autonome est également fournie séparément.
+
+IPHONE (et Mac via un lien web) : publier les fichiers de ce dossier sur un hébergeur statique HTTPS.
+Exemple : GitHub Pages. Créer un dépôt public (uniquement si vous acceptez que les questions soient publiques), téléverser le CONTENU du dossier revision-l1 à la racine du dépôt, puis dans Settings > Pages, choisir Deploy from a branch, main, / (root), et Save. Ouvrir l'adresse fournie par GitHub Pages sur Safari. Partage > Sur l'écran d'accueil pour l'installer. Après une première visite en ligne et activation du cache, l'application peut fonctionner hors connexion.
+Alternative : déposer le dossier décompressé sur un hébergeur de sites statiques qui accepte les fichiers HTML/CSS/JS. Aucun serveur applicatif ni base de données requis.
+Attention : les questions seront accessibles aux visiteurs du site public ; aucun fichier de cours original, donnée d'identité ou identifiant n'est inclus. La progression reste sur chaque appareil et chaque navigateur. Le stockage local peut être effacé par le navigateur.
+
+MODALITÉS
+Droit : 74 questions, 40 min (ou 54 min tiers temps), pas de retour arrière. Types : choix unique, choix multiples, vrai/faux, un mot. Macro : 30 min, un choix unique par question. Nombre réglable, 30 par défaut ; retour autorisé pour cet entraînement, car les consignes exactes sur ce point ne sont pas connues. Note indicative : 1 point par réponse exacte, zéro sinon, sans pénalité. Choix multiples : toutes les bonnes réponses et aucune mauvaise. Les accents et la casse sont ignorés pour les mots à compléter.
+
+Les questions ont été construites à partir des 12 documents Pages fournis, notamment des passages textuels et d'une sélection de captures de diapositives en macro. Il ne s'agit pas de questions officielles ni d'une garantie d'exhaustivité. Les exemples de calcul sont basés sur les modèles du cours. Les documents originaux ne sont pas redistribués.
+
+MODIFIER LA BANQUE : data.js contient la banque utilisée par l'application ; questions.json est une copie lisible. S = choix unique, M = choix multiples, F = vrai/faux, W = mot. correct contient les indices des réponses exactes (à partir de 0), answers les mots acceptés. Chaque question a un identifiant unique, un chapitre et une explication.
