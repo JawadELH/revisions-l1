@@ -7,3 +7,6 @@ window.FIREBASE_CONFIG = {
   messagingSenderId: "835140384882",
   appId: "1:835140384882:web:83cb7ac2d594df5d51eaeb"
 };
+
+// Ne pas collecter de justificatifs dans ce pilote.
+window.ENABLE_PROOF_UPLOAD = false;

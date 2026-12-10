@@ -1,14 +1,69 @@
 rules_version = '2';
 service cloud.firestore {
-  match /databases/{database}/documents {
-    function allowed(uid) {
-      return request.auth != null && request.auth.uid == uid && exists(/databases/$(database)/documents/allowedUsers/$(uid)) && get(/databases/$(database)/documents/allowedUsers/$(uid)).data.enabled == true;
-    }
-    match /users/{uid}/private/snapshot {
-      allow read: if allowed(uid);
-      allow create, update: if allowed(uid) && request.resource.data.keys().hasOnly(['payload','updatedAt']) && request.resource.data.keys().hasAll(['payload','updatedAt']) && request.resource.data.payload is string && request.resource.data.payload.size() <= 850000 && request.resource.data.updatedAt == request.time;
-      allow delete: if allowed(uid);
-    }
-    match /{document=**} { allow read, write: if false; }
+ match /databases/{database}/documents {
+  function signed(){return request.auth != null;}
+  function allowed(){return signed() && exists(/databases/$(database)/documents/allowedUsers/$(request.auth.uid)) && get(/databases/$(database)/documents/allowedUsers/$(request.auth.uid)).data.enabled == true;}
+  function own(uid){return allowed() && request.auth.uid == uid;}
+  function admin(){return allowed() && exists(/databases/$(database)/documents/v6Admins/$(request.auth.uid)) && get(/databases/$(database)/documents/v6Admins/$(request.auth.uid)).data.enabled == true;}
+  function exact(keys){return request.resource.data.keys().hasOnly(keys) && request.resource.data.keys().hasAll(keys);}
+  function txt(s,n){return s is string && s.size()>0 && s.size()<=n;}
+  function groupOwner(g){return allowed() && exists(/databases/$(database)/documents/v6Groups/$(g)) && get(/databases/$(database)/documents/v6Groups/$(g)).data.owner == request.auth.uid;}
+  function member(g){return groupOwner(g) || (allowed() && exists(/databases/$(database)/documents/v6Groups/$(g)/members/$(request.auth.uid)));}
+  function canRead(p){return allowed() && (p.owner==request.auth.uid || p.visibility=='public' || p.visibility=='link' || (p.visibility=='group' && member(p.groupId)));}
+  function canList(p){return allowed() && (p.visibility=='public' || (p.visibility=='group' && member(p.groupId)));}
+  function publicationReadable(id){return exists(/databases/$(database)/documents/v6Publications/$(id)) && canRead(get(/databases/$(database)/documents/v6Publications/$(id)).data);}
+  // Compatibilité V2 : conserve les anciennes sauvegardes et les mêmes contrôles d’accès.
+  match /users/{uid}/private/snapshot {
+    allow read, delete: if own(uid);
+    allow create,update: if own(uid) && exact(['payload','updatedAt']) && request.resource.data.payload is string && request.resource.data.payload.size()<=850000 && request.resource.data.updatedAt==request.time;
   }
+  match /v6Users/{uid}/{kind}/{id} {
+    allow read: if own(uid) && kind in ['modules','baseline','events','cards','practice','history','profile'];
+    allow create: if own(uid) && kind in ['modules','baseline','events','cards','practice','history','profile'] && exact(['payload','updatedAt']) && request.resource.data.payload is string && request.resource.data.payload.size()<=700000 && request.resource.data.updatedAt==request.time;
+    allow update: if own(uid) && kind in ['modules','baseline','events','cards','practice','history','profile'] && exact(['payload','updatedAt']) && request.resource.data.payload is string && request.resource.data.payload.size()<=700000 && request.resource.data.updatedAt==request.time && kind in ['baseline','cards','profile'];
+    allow delete: if false;
+  }
+  match /v6Groups/{g} {
+    allow get: if member(g) || admin();
+    allow create: if allowed() && exact(['owner','name','createdAt']) && request.resource.data.owner==request.auth.uid && txt(request.resource.data.name,120) && request.resource.data.createdAt==request.time;
+    match /members/{uid} {
+      allow get: if own(uid) || groupOwner(g);
+      allow list: if groupOwner(g);
+      allow create,update: if groupOwner(g) && exact(['addedAt']) && request.resource.data.addedAt==request.time;
+      allow delete: if groupOwner(g);
+    }
+  }
+  match /v6Publications/{id} {
+    allow get: if canRead(resource.data) || admin();
+    allow list: if request.query.limit<=50 && canList(resource.data);
+    allow create: if allowed() && exact(['owner','name','version','provenance','visibility','groupId','payload','createdAt']) && request.resource.data.owner==request.auth.uid && txt(request.resource.data.name,120) && request.resource.data.version is int && request.resource.data.version>=1 && request.resource.data.provenance in ['ia','humaine','mixte','inconnue'] && request.resource.data.visibility in ['public','link','group'] && request.resource.data.groupId is string && (request.resource.data.visibility=='group' ? member(request.resource.data.groupId) : request.resource.data.groupId=='') && txt(request.resource.data.payload,650000) && request.resource.data.createdAt==request.time;
+    allow delete: if own(resource.data.owner) || admin();
+    match /ratings/{uid} {
+      allow get: if own(uid) || admin();
+      allow create,update: if own(uid) && publicationReadable(id) && exact(['rating','updatedAt']) && request.resource.data.rating is int && request.resource.data.rating>=1 && request.resource.data.rating<=5 && request.resource.data.updatedAt==request.time;
+    }
+  }
+  match /v6Reports/{id} {
+    allow create: if allowed() && exact(['owner','publication','text','status','createdAt']) && request.resource.data.owner==request.auth.uid && request.resource.data.publication is string && publicationReadable(request.resource.data.publication) && txt(request.resource.data.text,1000) && request.resource.data.status=='pending' && request.resource.data.createdAt==request.time;
+    allow read: if admin();
+    allow update: if admin() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status','resolvedAt']) && request.resource.data.status=='resolved' && request.resource.data.resolvedAt==request.time;
+  }
+  match /v6CertRequests/{id} {
+    allow create: if allowed() && exact(['owner','kind','domain','title','proofPath','status','createdAt']) && request.resource.data.owner==request.auth.uid && request.resource.data.kind in ['Étudiant','Diplômé','Professionnel','Professionnel certifié','Enseignant','Enseignant habilité'] && txt(request.resource.data.domain,120) && txt(request.resource.data.title,200) && (request.resource.data.proofPath=='' || request.resource.data.proofPath=='v6Proofs/'+request.auth.uid+'/'+id) && request.resource.data.status=='pending' && request.resource.data.createdAt==request.time;
+    allow get: if own(resource.data.owner) || admin();
+    allow list: if admin();
+    allow update: if admin() && resource.data.status=='pending' && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status','decidedAt']) && request.resource.data.status in ['verified','rejected'] && request.resource.data.decidedAt==request.time;
+  }
+  match /v6Verified/{uid} {
+    allow get: if allowed();
+    allow create,update: if admin() && exact(['kind','domain','status','updatedAt']) && request.resource.data.kind in ['Étudiant','Diplômé','Professionnel','Professionnel certifié','Enseignant','Enseignant habilité'] && txt(request.resource.data.domain,120) && request.resource.data.status=='verified' && request.resource.data.updatedAt==request.time;
+    allow delete: if admin();
+  }
+  match /v6Reviews/{id} {
+    allow get: if publicationReadable(id) || admin();
+    allow create,update: if admin() && publicationReadable(id) && get(/databases/$(database)/documents/v6Publications/$(id)).data.owner!=request.auth.uid && exact(['reviewer','note','updatedAt']) && request.resource.data.reviewer==request.auth.uid && txt(request.resource.data.note,1000) && request.resource.data.updatedAt==request.time;
+    allow delete: if admin();
+  }
+  match /{document=**} {allow read,write: if false;}
+ }
 }

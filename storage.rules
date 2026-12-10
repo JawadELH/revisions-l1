@@ -1,0 +1,13 @@
+rules_version = '2';
+service firebase.storage {
+ match /b/{bucket}/o {
+  function allowed(){return request.auth!=null && firestore.get(/databases/(default)/documents/allowedUsers/$(request.auth.uid)).data.enabled==true;}
+  function admin(){return allowed() && firestore.get(/databases/(default)/documents/v6Admins/$(request.auth.uid)).data.enabled==true;}
+  match /v6Proofs/{uid}/{id} {
+   allow create: if allowed() && request.auth.uid==uid && request.resource.size<=5*1024*1024 && request.resource.contentType.matches('application/pdf|image/jpeg|image/png');
+   allow read, delete: if admin() || (allowed() && request.auth.uid==uid);
+   allow update: if false;
+  }
+  match /{path=**} {allow read,write: if false;}
+ }
+}
