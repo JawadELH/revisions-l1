@@ -1,21 +1,20 @@
-# Révisions Studio 6.6 — rapport de recette
+# Révisions Studio 7.0 — recette de livraison
 
-## Contrôles effectués pour cette livraison
-- Node.js : analyse syntaxique de tous les scripts (cloud.js en module ES).
-- Intégrité : data.js, droit-module.json, macro-module.json, firestore.rules et firebase-config.js identiques octet pour octet à la 6.5. Règles Firestore également identiques à Firestore_6_4.rules.
-- Contrôle statique : les 23 entrées du service worker existent dans le projet (dont la racine). Version des scripts et du cache mise à jour.
-- Chromium / Playwright avec authentification, stockage local et services Firebase simulés : verrouillage avant connexion, import des banques d'origine sans doublon, planning multi-modules, séance de flashcards et fin animée, création manuelle QCU, partage par nom de groupe, affichage de groupe et paramètres repliés, défi et publication volontaire du score, affichage mobile à 390 px sans débordement horizontal constaté sur l'accueil. Aucune erreur JS lors des parcours testés.
-- Deux pages Chromium indépendantes, comptes simulés propriétaire et membre : création de défi par le propriétaire, transmission des événements de snapshot simulés (cache puis serveur), apparition du badge et de l'annonce sans actualisation, accès au défi depuis la cloche, disparition du badge après consultation, soumission volontaire du score puis mise à jour du classement du propriétaire sans rechargement. Arrêt des abonnements lors du passage en arrière-plan, reprise au retour et arrêt à la déconnexion. Aucune erreur JS lors de ce scénario.
+## Tests effectués pour cette version
+- Analyse syntaxique Node.js de tous les scripts, y compris cloud.js en mode module.
+- Contrôle des ressources précachées : toutes les entrées du service worker sont présentes, versions et nom du cache actualisés.
+- Identité octet pour octet avec la 6.6 : data.js, droit-module.json, macro-module.json, firestore.rules, firebase-config.js, cloud.js et realtime.js. Les 256 questions d’origine, les identifiants historiques et les règles de sécurité sont conservés.
+- Chromium / Playwright, avec authentification, stockage local et API Firebase simulés : verrouillage avant connexion ; import des modules originaux sans doublon ; création manuelle ; recherche locale ; ouverture de la boîte de dialogue Ajouter ; accès direct au quiz court (10 questions, ou moins si le module est petit) ; pause et reprise ; examen de droit (74 questions, 40 min / tiers temps 54 min, sans bouton précédent) ; macroéconomie 30 min ; planning multi-modules ; flashcards et résultat ; création et publication volontaire d’un score de défi ; partage par groupe ; paramètres repliés ; aucun débordement horizontal constaté sur l’accueil à 390 et 320 px ; aucune erreur JavaScript dans les parcours concluants.
+- Deux pages Chromium indépendantes : création et transmission simulée d’un défi, événement cache/serveur, badge de notification, ouverture du défi, publication volontaire d’un score et actualisation du classement sans rechargement. Interruption et reprise des abonnements selon la visibilité, arrêt à la déconnexion. Tests simulés, pas un serveur Firebase réel.
 
 ## Limites de validation
-- Les scénarios navigateur utilisent les scripts de l'application assemblés localement ; les événements Firestore sont simulés, pas produits par un véritable serveur. Les règles n'ont pas été exécutées dans un émulateur Firebase. La tentative de test du service worker sur un serveur HTTP local a été bloquée par la politique de navigation de l'environnement (ERR_BLOCKED_BY_ADMINISTRATOR). Aucun test réel Safari/iOS, Firebase, service worker ou déploiement GitHub Pages n'est affirmé.
-- Les notifications sont internes, lorsque l'application est au premier plan. La cloche suit au plus 8 groupes, les autres défis restent consultables en direct depuis leur écran. Le statut lu est local au compte/appareil. L'ouverture de l'application reçoit de nouveau les listes ; pas de push en arrière-plan ou application fermée.
-- Aucun Cloud Functions, Blaze, FCM ni stockage payant requis. Les abonnements Firestore consomment les quotas Spark, ainsi que les lectures de contrôle des règles. Les scores restent déclaratifs et non certifiés.
-- Les limitations déjà documentées pour les certifications, FSRS, Excel et la synchronisation réelle des versions précédentes demeurent ; cette livraison vise l'ergonomie et la collaboration en direct, pas une validation complète de la plateforme en production.
+- Les tests navigateur ont assemblé les scripts localement. Pas de test Firebase réel, pas de test des règles dans un émulateur, pas de test Safari/iOS, pas de validation du service worker en conditions HTTP réelles. Excel et FSRS ne sont pas revalidés dans cette livraison. Le déploiement GitHub n’a pas été réalisé par l’assistant.
+- Les règles, le modèle de données et la synchronisation sont inchangés. Le code de synchronisation reste distinct de la collaboration en direct, et doit être testé avec deux appareils physiques. Les abonnements de défis sont limités à 8 groupes dans la cloche ; pas de push lorsque l’application est fermée. Les scores sont déclaratifs. Justificatifs désactivés ; pas de paiement ni abonnement.
+- Spark sans facturation ; quotas et disponibilité à surveiller. Ce paquet améliore l’expérience du pilote et ne constitue pas une garantie de sécurité ni une autorisation de commercialisation. Pour vendre un SaaS, changer d’hébergement : GitHub Pages n’autorise pas cet usage. Voir LISEZ-MOI.txt.
 
-## Recette sur le projet existant (à exécuter avant diffusion large)
-1. Sauvegarder les historiques sur chaque appareil et conserver une copie du dépôt. Vérifier Spark et les règles Firestore 6.4.
-2. Importer à la racine du dépôt les fichiers du ZIP, commit, contrôler le déploiement Pages et la version 6.6. Tester une connexion avec chaque compte.
-3. Deux comptes distincts : propriétaire et membre du même groupe. Laisser le membre sur l'accueil, créer un défi chez le propriétaire ; la cloche du membre doit afficher le nouveau défi sans recharger. Ouvrir le défi et vérifier que le QCM est disponible.
-4. Publier volontairement un score chez le membre, laisser ouvert le classement chez le propriétaire ; vérifier la mise à jour sans recharger. Tester le retrait du score.
-5. Tester retour d'arrière-plan, déconnexion/reconnexion, refus d'accès à un compte non membre, Safari iPhone et cache PWA. Vérifier la consommation dans Firestore > Utilisation. Si problème, revenir au commit précédent (les règles et les données restent inchangées).
+## Recette sur le projet existant
+1. Exporter les sauvegardes des appareils et conserver une copie du dépôt. Vérifier Spark et les règles Firestore 6.4.
+2. Importer à la racine du dépôt les fichiers du ZIP. Commit ; vérifier Pages et la version 7.0. Ne pas effacer le stockage.
+3. Vérifier connexion, historique, quiz, planning, import JSON et XLSX, synchronisation Mac/iPhone. Tester FSRS et PWA Safari.
+4. Deux comptes distincts, même groupe : créer un défi chez le propriétaire ; vérifier la cloche et la liste du membre sans recharger ; publier un score, vérifier le classement côté propriétaire ; tester retrait, déconnexion et accès refusé pour un non-membre. Vérifier l’utilisation Firestore.
+5. Avant lancement large : règles dans l’émulateur, App Check, limites d’abus, confidentialité, droits des contenus, modération, suppression des comptes et migration vers un hébergement compatible avec l’usage commercial.
