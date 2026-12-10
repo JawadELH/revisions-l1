@@ -124,6 +124,31 @@ service cloud.firestore {
     allow create,update: if admin() && publicationReadable(id) && get(/databases/$(database)/documents/v6Publications/$(id)).data.owner!=request.auth.uid && exact(['reviewer','note','updatedAt']) && request.resource.data.reviewer==request.auth.uid && txt(request.resource.data.note,1000) && request.resource.data.updatedAt==request.time;
     allow delete: if admin();
   }
+  // Apéro: no public room discovery; access by high-entropy code and verified account.
+  match /v92Apero/{room} {
+    function roomDoc(){return get(/databases/$(database)/documents/v92Apero/$(room)).data;}
+    function roomAfter(){return getAfter(/databases/$(database)/documents/v92Apero/$(room)).data;}
+    function roomOpen(){return allowed() && roomDoc().closed==false && roomDoc().expiresAt>request.time;}
+    allow get: if allowed() && resource.data.expiresAt>request.time;
+    allow list: if false;
+    allow create: if allowed() && room.matches('^[a-f0-9]{32}$') && exact(['owner','goal','closed','createdAt','expiresAt'])
+      && request.resource.data.owner==request.auth.uid && request.resource.data.goal in [20,30,50]
+      && request.resource.data.closed==false && request.resource.data.createdAt==request.time
+      && request.resource.data.expiresAt is timestamp && request.resource.data.expiresAt>request.time
+      && request.resource.data.expiresAt<=request.time+duration.value(65,'m');
+    allow update: if allowed() && resource.data.owner==request.auth.uid && resource.data.closed==false
+      && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['closed']) && request.resource.data.closed==true;
+    match /players/{uid} {
+      allow get: if own(uid) || (allowed() && roomDoc().expiresAt>request.time);
+      allow list: if allowed() && roomDoc().expiresAt>request.time && request.query.limit<=50;
+      allow create: if own(uid) && roomAfter().closed==false && roomAfter().expiresAt>request.time
+        && exact(['name','done','score','joinedAt']) && txt(request.resource.data.name,60)
+        && request.resource.data.done==false && request.resource.data.score==0 && request.resource.data.joinedAt==request.time;
+      allow update: if own(uid) && roomOpen() && resource.data.done==false && request.resource.data.done==true
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['done','score'])
+        && request.resource.data.score is int && request.resource.data.score>=0 && request.resource.data.score<=10;
+    }
+  }
   match /{document=**} {allow read,write: if false;}
  }
 }
