@@ -1,33 +1,21 @@
-# Révisions Studio — contrôles réalisés
+# Révisions Studio 6.6 — rapport de recette
 
-## Exécutés
-- Syntaxe Node.js des scripts JavaScript (cloud.js analysé en tant que module).
-- Extraction des deux JSON depuis data.js : 137 + 119 questions ; contenu inchangé, identifiants préfixés pour l'import.
-- Chromium / Playwright, application HTML reconstituée à partir des sources, stockage local simulé et authentification simulée (pas de Firebase réseau).
-- Verrouillage de l'interface tant que le compte n'est pas connecté.
-- Import de droit puis macro, activation séparée des banques originales, pas de nouvelle copie locale.
-- Planning multi-modules, budget de 15 minutes, date cible et prévision 7 jours, lancement d'une séance de flashcards.
-- Groupe simulé avec deux modules : création du planning personnel, réutilisation des modules identiques.
-- Défi simulé : lecture du classement, démarrage du QCM de 3 questions, fin du QCM, publication volontaire du score.
-- Affichage Chromium 1280 px et 390 px : pas de débordement horizontal constaté sur l'accueil, aucune erreur JavaScript pendant ces parcours.
+## Contrôles effectués pour cette livraison
+- Node.js : analyse syntaxique de tous les scripts (cloud.js en module ES).
+- Intégrité : data.js, droit-module.json, macro-module.json, firestore.rules et firebase-config.js identiques octet pour octet à la 6.5. Règles Firestore également identiques à Firestore_6_4.rules.
+- Contrôle statique : les 23 entrées du service worker existent dans le projet (dont la racine). Version des scripts et du cache mise à jour.
+- Chromium / Playwright avec authentification, stockage local et services Firebase simulés : verrouillage avant connexion, import des banques d'origine sans doublon, planning multi-modules, séance de flashcards et fin animée, création manuelle QCU, partage par nom de groupe, affichage de groupe et paramètres repliés, défi et publication volontaire du score, affichage mobile à 390 px sans débordement horizontal constaté sur l'accueil. Aucune erreur JS lors des parcours testés.
+- Deux pages Chromium indépendantes, comptes simulés propriétaire et membre : création de défi par le propriétaire, transmission des événements de snapshot simulés (cache puis serveur), apparition du badge et de l'annonce sans actualisation, accès au défi depuis la cloche, disparition du badge après consultation, soumission volontaire du score puis mise à jour du classement du propriétaire sans rechargement. Arrêt des abonnements lors du passage en arrière-plan, reprise au retour et arrêt à la déconnexion. Aucune erreur JS lors de ce scénario.
 
-## Non vérifiés / recette requise
-- Règles Firestore 6.4 : nouvelles collections de planning/défis non testées dans un émulateur ni sur le projet réel. Tester une écriture propriétaire et refus membre, lecture refusée à un non-membre, score sur son propre UID et refus d'écriture sur autre UID, score hors limites et défi expiré. Vérifier également tous les anciens accès.
-- Authentification réelle et synchronisation concurrente, déploiement GitHub Pages, Safari iPhone, service worker réel, liens ICS importés dans les calendriers, chargement réseau FSRS et Excel.
-- Création d'un défi et publication de plusieurs modules : syntaxe vérifiée, mais écritures réseau non testées.
-- Le score d'un défi est déclaratif : pas de validation des réponses côté serveur ni de dispositif anti-triche. Retrait du score autorisé. L'animation et le classement sont facultatifs à utiliser et ne sont pas destinés à des examens réels.
-- La charge quotidienne et les prévisions sont des estimations, pas des garanties de mémorisation. Pas de notifications push ni de duel temps réel.
+## Limites de validation
+- Les scénarios navigateur utilisent les scripts de l'application assemblés localement ; les événements Firestore sont simulés, pas produits par un véritable serveur. Les règles n'ont pas été exécutées dans un émulateur Firebase. La tentative de test du service worker sur un serveur HTTP local a été bloquée par la politique de navigation de l'environnement (ERR_BLOCKED_BY_ADMINISTRATOR). Aucun test réel Safari/iOS, Firebase, service worker ou déploiement GitHub Pages n'est affirmé.
+- Les notifications sont internes, lorsque l'application est au premier plan. La cloche suit au plus 8 groupes, les autres défis restent consultables en direct depuis leur écran. Le statut lu est local au compte/appareil. L'ouverture de l'application reçoit de nouveau les listes ; pas de push en arrière-plan ou application fermée.
+- Aucun Cloud Functions, Blaze, FCM ni stockage payant requis. Les abonnements Firestore consomment les quotas Spark, ainsi que les lectures de contrôle des règles. Les scores restent déclaratifs et non certifiés.
+- Les limitations déjà documentées pour les certifications, FSRS, Excel et la synchronisation réelle des versions précédentes demeurent ; cette livraison vise l'ergonomie et la collaboration en direct, pas une validation complète de la plateforme en production.
 
-## Correctif 6.4.1
-- Régression reproduite avec un document Firestore simulé sans champ id : group() retournait undefined pour l’identifiant.
-- Après correction : lecture/écriture planning, création/liste des défis, lecture/écriture du score et refus des identifiants invalides passent dans le test de l’adaptateur cloud réel avec API simulée.
-- Syntaxe de tous les scripts vérifiée. Règles Firestore et banque de questions strictement inchangées. Aucun test réseau réel.
-
-## Version 6.5 — contrôles exécutés
-- Syntaxe Node.js de tous les fichiers JS. Règles Firestore 6.4 et données inchangées.
-- Chromium / Playwright avec stockage et authentification simulés : écran de connexion obligatoire, réimport des deux banques originales, planning de deux modules, lancement et fin d’une séance de cartes, barre de progression et écran de réussite, étapes facultatives de l’accueil.
-- Création manuelle d’un module QCU, validation et enregistrement local ; bibliothèque simplifiée.
-- Adaptateur communautaire simulé : choix du groupe par nom pour une publication, lien de partage, affichage simplifié de groupe et gestion des membres repliée.
-- Planning de groupe à deux modules, lancement d’un défi simulé et soumission volontaire du score.
-- Affichage à 390 px : pas de débordement horizontal constaté sur l’accueil. Aucune erreur JavaScript pendant ces parcours.
-- Les opérations Firestore réelles, les règles dans un émulateur, Safari iPhone, le chargement externe de FSRS et Excel et le déploiement restent à vérifier. La création manuelle couvre les QCU ; les autres types restent disponibles via import.
+## Recette sur le projet existant (à exécuter avant diffusion large)
+1. Sauvegarder les historiques sur chaque appareil et conserver une copie du dépôt. Vérifier Spark et les règles Firestore 6.4.
+2. Importer à la racine du dépôt les fichiers du ZIP, commit, contrôler le déploiement Pages et la version 6.6. Tester une connexion avec chaque compte.
+3. Deux comptes distincts : propriétaire et membre du même groupe. Laisser le membre sur l'accueil, créer un défi chez le propriétaire ; la cloche du membre doit afficher le nouveau défi sans recharger. Ouvrir le défi et vérifier que le QCM est disponible.
+4. Publier volontairement un score chez le membre, laisser ouvert le classement chez le propriétaire ; vérifier la mise à jour sans recharger. Tester le retrait du score.
+5. Tester retour d'arrière-plan, déconnexion/reconnexion, refus d'accès à un compte non membre, Safari iPhone et cache PWA. Vérifier la consommation dans Firestore > Utilisation. Si problème, revenir au commit précédent (les règles et les données restent inchangées).
