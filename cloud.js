@@ -4,7 +4,7 @@ const bridge=()=>window.revisionBridge;
 const allowedId=id=>typeof id==='string'&&/^[a-zA-Z0-9_-]{1,120}$/.test(id)&&!['__proto__','constructor','prototype'].includes(id);
 const id6=()=>crypto.randomUUID().replaceAll('-','');
 const assert=(condition,msg)=>{if(!condition)throw Error(msg);};
-const requireUser=()=>{assert(user,'Connexion requise.');assert(window.cloudAllowed===true,'Ce compte doit être autorisé par un administrateur.');return user.uid;};
+const requireUser=()=>{assert(user,'Connexion requise.');assert(window.cloudAllowed===true,'Ton compte doit être vérifié et actif.');return user.uid;};
 const path=(...p)=>api.doc(db,...p);const col=(...p)=>api.collection(db,...p);
 const read=async(...p)=>{const s=await api.getDoc(path(...p));return s.exists()?s.data():null;};
 const write=(p,v)=>api.setDoc(path(...p),v);
@@ -73,6 +73,13 @@ function communityMethods(){return {
  async acceptFriend(code,name){const uid=requireUser();assert(allowedId(code),'Invitation invalide.');await api.runTransaction(db,async t=>{const ref=path('v63FriendInvites',code),s=await t.get(ref);assert(s.exists(),'Invitation introuvable.');const v=s.data();assert(v.owner!==uid&&!v.acceptedBy,'Invitation déjà utilisée ou personnelle.');t.update(ref,{acceptedBy:uid,acceptedName:validText(name,80)});});},
  async friends(){const uid=requireUser();const [out,inc]=await Promise.all([rows(api.query(col('v63FriendInvites'),api.where('owner','==',uid),api.limit(50))),rows(api.query(col('v63FriendInvites'),api.where('acceptedBy','==',uid),api.limit(50)))]);return [...out,...inc];},
  async removeFriend(code){assert(allowedId(code),'Lien invalide.');await api.deleteDoc(path('v63FriendInvites',code));},
+ async getGroupPlan(gid){assert(allowedId(gid),'Groupe invalide.');return read('v6Groups',gid,'v64Schedule','main');},
+ async setGroupPlan(gid,target,minutes){assert(allowedId(gid)&&typeof target==='string'&&(target===''||/^\d{4}-\d{2}-\d{2}$/.test(target))&&Number.isInteger(minutes)&&minutes>=5&&minutes<=240,'Objectif invalide.');await write(['v6Groups',gid,'v64Schedule','main'],{target,minutes,updatedAt:timestamp()});},
+ async createChallenge(gid,publication,title,total){assert(allowedId(gid)&&allowedId(publication)&&Number.isInteger(total)&&total>=1&&total<=10,'Défi invalide.');const id=id6();await write(['v6Groups',gid,'v64Challenges',id],{publication,title:validText(title,100),total,createdAt:timestamp(),expiresAt:api.Timestamp.fromMillis(Date.now()+7*86400000)});return id;},
+ async challenges(gid){assert(allowedId(gid),'Groupe invalide.');return rows(api.query(col('v6Groups',gid,'v64Challenges'),api.orderBy('createdAt','desc'),api.limit(30)));},
+ async challengeScores(gid,id){assert(allowedId(gid)&&allowedId(id),'Défi invalide.');return rows(api.query(col('v6Groups',gid,'v64Challenges',id,'scores'),api.orderBy('score','desc'),api.limit(100)));},
+ async submitScore(gid,id,name,score,total){assert(allowedId(gid)&&allowedId(id)&&Number.isInteger(score)&&Number.isInteger(total)&&score>=0&&score<=total&&total<=10,'Score invalide.');await write(['v6Groups',gid,'v64Challenges',id,'scores',requireUser()],{name:validText(name,80),score,total,createdAt:timestamp()});},
+ async removeScore(gid,id){assert(allowedId(gid)&&allowedId(id),'Défi invalide.');await api.deleteDoc(path('v6Groups',gid,'v64Challenges',id,'scores',requireUser()));},
  async requestCert(kind,domain,title,file){const owner=requireUser();domain=validText(domain,120);title=validText(title,200);let id=id6(),proofPath='';if(file){assert(file.size<=5*1024*1024&&['application/pdf','image/jpeg','image/png'].includes(file.type),'Justificatif invalide.');await proofStorage();proofPath=`v6Proofs/${owner}/${id}`;await storageApi.uploadBytes(storageApi.ref(storage,proofPath),file,{contentType:file.type});}await write(['v6CertRequests',id],{owner,kind,domain,title,proofPath,status:'pending',createdAt:timestamp()});},
  async myCert(){return read('v6Verified',requireUser());},
  async myRequests(){return rows(api.query(col('v6CertRequests'),api.where('owner','==',requireUser()),api.limit(50)));},

@@ -1,0 +1,1923 @@
+{
+  "schemaVersion": 1,
+  "id": "mmacro",
+  "name": "Macroéconomie",
+  "minutes": 30,
+  "examCount": null,
+  "extra": null,
+  "back": true,
+  "provenance": "ia",
+  "version": 1,
+  "lineage": "mmacro",
+  "description": "Banque originale Révisions L1 — questions et corrections conservées.",
+  "sources": [
+    "Cours fournis dans le projet Révisions L1"
+  ],
+  "resources": [],
+  "questions": [
+    {
+      "id": "mmacro-001",
+      "chapter": "C1 — Qu'est-ce que la macroéconomie ?",
+      "type": "S",
+      "q": "Quel est l'objet principal de la macroéconomie ?",
+      "exp": "Le cours étudie les agrégats et leurs interactions à l'échelle d'un pays ou d'une zone.",
+      "options": [
+        "Les grandes variables économiques et leurs interactions",
+        "Les préférences d'un seul consommateur",
+        "Les coûts d'une entreprise isolée",
+        "La seule comptabilité privée"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-002",
+      "chapter": "C1 — Qu'est-ce que la macroéconomie ?",
+      "type": "S",
+      "q": "Quel sujet appartient à la macroéconomie de long terme ?",
+      "exp": "Le long terme traite de la croissance, le court terme des cycles.",
+      "options": [
+        "La croissance économique",
+        "La seule variation quotidienne des cours boursiers",
+        "Le choix d'un panier individuel",
+        "Le prix d'un produit isolé"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-003",
+      "chapter": "C1 — Qu'est-ce que la macroéconomie ?",
+      "type": "S",
+      "q": "Que désigne le versant offre de l'analyse macroéconomique ?",
+      "exp": "L'offre concerne les capacités productives.",
+      "options": [
+        "Le potentiel de production de l'économie",
+        "Les seules dépenses des ménages",
+        "Les impôts nets",
+        "Le taux d'intérêt uniquement"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-004",
+      "chapter": "C1 — Qu'est-ce que la macroéconomie ?",
+      "type": "S",
+      "q": "Que désigne le versant demande ?",
+      "exp": "La demande provient notamment des ménages, entreprises et administrations.",
+      "options": [
+        "Les décisions de dépense des agents",
+        "La technologie seule",
+        "Le potentiel physique de production uniquement",
+        "La population inactive"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-005",
+      "chapter": "C1 — Qu'est-ce que la macroéconomie ?",
+      "type": "S",
+      "q": "Une analyse qui décrit et explique les phénomènes économiques est :",
+      "exp": "L'approche positive décrit, quantifie et explique ; la normative porte des jugements de valeur.",
+      "options": [
+        "Positive",
+        "Normative",
+        "Morale",
+        "Juridique"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-006",
+      "chapter": "C1 — Qu'est-ce que la macroéconomie ?",
+      "type": "S",
+      "q": "Une recommandation fondée sur un jugement de valeur relève principalement de l'approche :",
+      "exp": "L'approche normative évalue et recommande des politiques.",
+      "options": [
+        "Normative",
+        "Positive uniquement",
+        "Comptable",
+        "Historique uniquement"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-007",
+      "chapter": "C1 — Qu'est-ce que la macroéconomie ?",
+      "type": "S",
+      "q": "Quel économiste est associé dans le cours à la naissance de la macroéconomie moderne ?",
+      "exp": "Le cours situe cette naissance après la Grande Dépression et les travaux de Keynes.",
+      "options": [
+        "John Maynard Keynes",
+        "Adam Smith",
+        "David Ricardo",
+        "Milton Friedman"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-008",
+      "chapter": "C1 — Qu'est-ce que la macroéconomie ?",
+      "type": "S",
+      "q": "Quel concept la Théorie générale de Keynes de 1936 met-elle en avant ?",
+      "exp": "La demande effective est au fondement de la macroéconomie moderne dans le cours.",
+      "options": [
+        "La demande effective",
+        "Le siège social",
+        "La parité du pouvoir d'achat exclusivement",
+        "La masse salariale individuelle"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-009",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Le PIB est une variable :",
+      "exp": "Le PIB mesure une production pendant une période.",
+      "options": [
+        "De flux",
+        "De stock",
+        "De prix uniquement",
+        "Sans dimension temporelle"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-010",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Selon l'approche par la production, le PIB est :",
+      "exp": "La valeur ajoutée évite le double comptage des biens intermédiaires.",
+      "options": [
+        "La somme des valeurs ajoutées",
+        "La somme des patrimoines",
+        "Le total des dettes publiques",
+        "La somme des prix sans quantités"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-011",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Selon l'approche par les revenus, le PIB correspond à :",
+      "exp": "Les trois approches du PIB sont équivalentes dans le cours.",
+      "options": [
+        "La somme des revenus distribués pendant une période",
+        "La valeur du patrimoine à un instant",
+        "La seule masse monétaire",
+        "Les impôts uniquement"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-012",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Une entreprise fabrique de l'acier utilisé dans une voiture finale. Pour éviter le double comptage, l'approche par les biens finaux retient :",
+      "exp": "Le prix du bien final incorpore déjà celui du bien intermédiaire.",
+      "options": [
+        "La valeur de la voiture finale",
+        "La valeur de l'acier plus celle de la voiture",
+        "La valeur de l'acier seulement",
+        "Ni l'acier ni la voiture"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-013",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Comment calcule-t-on le PIB nominal ?",
+      "exp": "Le PIB nominal varie avec les quantités et les prix courants.",
+      "options": [
+        "Quantités produites multipliées par les prix courants",
+        "Quantités produites multipliées par les prix d'une année fixe",
+        "PIB réel divisé par la population active",
+        "Somme des salaires uniquement"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-014",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Le PIB réel utilise :",
+      "exp": "Le PIB réel neutralise l'effet de variation des prix.",
+      "options": [
+        "Les prix constants",
+        "Les prix courants",
+        "Le taux de chômage",
+        "Les taux d'intérêt"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-015",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "En 2019, 13 voitures sont produites à 13 000 € chacune. Quel est le PIB nominal ?",
+      "exp": "13 × 13 000 = 169 000 € (exemple du cours).",
+      "options": [
+        "169 000 €",
+        "156 000 €",
+        "144 000 €",
+        "130 000 €"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-016",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Avec 13 voitures produites et un prix de base 2018 de 12 000 €, quel est le PIB réel de 2019 ?",
+      "exp": "13 × 12 000 = 156 000 € en euros constants de 2018.",
+      "options": [
+        "156 000 €",
+        "169 000 €",
+        "144 000 €",
+        "120 000 €"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-017",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Le PIB réel passe de 144 000 à 156 000. Quel est le taux de croissance ?",
+      "exp": "(156 000 − 144 000) / 144 000 × 100 = 8,33 %.",
+      "options": [
+        "8,33 %",
+        "12 %",
+        "7,69 %",
+        "108,33 %"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-018",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Une période de croissance négative est appelée dans le cours :",
+      "exp": "Une croissance négative du PIB réel correspond à une contraction de l'activité.",
+      "options": [
+        "Récession",
+        "Expansion",
+        "Inflation",
+        "Désinflation"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-019",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Le taux de chômage est le rapport entre :",
+      "exp": "La population active regroupe les personnes en emploi et les chômeurs.",
+      "options": [
+        "Chômeurs et population active",
+        "Chômeurs et population totale",
+        "Actifs occupés et population active",
+        "Chômeurs et inactifs"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-020",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Une personne sans emploi, disponible sous 15 jours et en recherche active répond à quelle définition étudiée ?",
+      "exp": "Les critères du BIT comprennent absence d'emploi, disponibilité et recherche active (ou emploi trouvé débutant prochainement).",
+      "options": [
+        "Chômeur au sens du BIT",
+        "Inactif nécessairement",
+        "Salarié",
+        "Employeur"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-021",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Un chômeur découragé cesse de rechercher un emploi. Quel indicateur tend à diminuer selon le cours ?",
+      "exp": "La personne sort de la population active si elle devient inactive.",
+      "options": [
+        "Le taux de participation",
+        "Le niveau général des prix automatiquement",
+        "Le PIB nominal automatiquement",
+        "Le taux d'intérêt automatiquement"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-022",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Si le revenu nominal augmente de 3 % et les prix de 5 %, le pouvoir d'achat :",
+      "exp": "Le revenu augmente moins vite que le niveau général des prix.",
+      "options": [
+        "Diminue",
+        "Augmente de 8 %",
+        "Reste constant",
+        "Double"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-023",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Quel phénomène désigne une hausse générale et persistante des prix ?",
+      "exp": "L'inflation concerne le niveau général des prix et non un produit isolé.",
+      "options": [
+        "L'inflation",
+        "La déflation",
+        "Le chômage",
+        "La récession"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-024",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Que mesure l'IPC ?",
+      "exp": "L'indice des prix à la consommation utilise un panier représentatif.",
+      "options": [
+        "L'évolution du coût d'un panier représentatif consommé par les ménages",
+        "Le seul prix des biens intermédiaires",
+        "La valeur totale des actifs",
+        "Le volume d'emploi"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-025",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Le panier coûte 6,20 € l'année de base et 9,80 € ensuite. Quel est l'IPC de la seconde année ?",
+      "exp": "9,80 / 6,20 × 100 ≈ 158,06 (le cours arrondit à 158,10).",
+      "options": [
+        "158,06 environ",
+        "58,06 environ",
+        "100",
+        "63,27 environ"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-026",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Un IPC passe de 100 à 120. Quel est le taux d'inflation ?",
+      "exp": "Le taux est (120 − 100) / 100 × 100.",
+      "options": [
+        "20 %",
+        "120 %",
+        "−20 %",
+        "2 %"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-027",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Le PIB nominal vaut 169 000 et le PIB réel 156 000. Quel est le déflateur du PIB (base 100) ?",
+      "exp": "Le déflateur est le ratio nominal/réel multiplié par 100.",
+      "options": [
+        "108,33",
+        "92,31",
+        "13 000",
+        "8,33"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-028",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "L'inflation passe de 6 % à 2 %. Comment nommer cette situation ?",
+      "exp": "Les prix continuent à augmenter, mais moins vite.",
+      "options": [
+        "Désinflation",
+        "Déflation",
+        "Inflation nulle",
+        "Récession nécessairement"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-029",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Le niveau général des prix diminue. Il s'agit de :",
+      "exp": "La déflation implique une baisse du niveau des prix.",
+      "options": [
+        "Déflation",
+        "Désinflation uniquement",
+        "Expansion",
+        "Inflation positive"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-030",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Quelle relation décrit la loi d'Okun ?",
+      "exp": "La relation est empirique et moyenne, non mécanique.",
+      "options": [
+        "Une croissance plus forte est généralement associée à une baisse du chômage",
+        "Une hausse de la croissance augmente toujours le chômage",
+        "Le PIB réel égale le PIB nominal",
+        "L'inflation est toujours nulle"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-031",
+      "chapter": "C2 — Les grandeurs de la macroéconomie",
+      "type": "S",
+      "q": "Quelle relation de court terme illustre la courbe de Phillips dans le cours ?",
+      "exp": "Les tensions sur le recrutement et les salaires peuvent nourrir les pressions sur les prix.",
+      "options": [
+        "Un chômage plus faible est en moyenne associé à une inflation plus élevée",
+        "Un chômage faible entraîne toujours la déflation",
+        "Le chômage est égal au taux d'intérêt",
+        "L'inflation ne dépend jamais du chômage"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-032",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "Quel secteur institutionnel consomme principalement ?",
+      "exp": "Les ménages consomment, offrent du travail et perçoivent des revenus.",
+      "options": [
+        "Les ménages",
+        "Les sociétés financières",
+        "Les administrations publiques uniquement",
+        "Le reste du monde uniquement"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-033",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "Quel est le rôle principal des sociétés financières ?",
+      "exp": "Le cours les associe à l'intermédiation financière.",
+      "options": [
+        "Transformer l'épargne en financement",
+        "Produire exclusivement des biens industriels",
+        "Percevoir seulement les impôts",
+        "Fixer les salaires de tous"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-034",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "Les agents non résidents qui réalisent des transactions avec les résidents forment :",
+      "exp": "Le reste du monde regroupe les relations avec les non-résidents.",
+      "options": [
+        "Le reste du monde",
+        "Les ménages résidents",
+        "Les APU",
+        "Les ISBLSM"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-035",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "Hors variation de stocks, quelle identité est correcte en économie ouverte ?",
+      "exp": "Les importations sont soustraites de la demande de biens nationaux.",
+      "options": [
+        "Y = C + I + G + X − M",
+        "Y = C + I − G + M − X",
+        "Y = C + I + G + M − X",
+        "Y = C + T + X"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-036",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "Quel cas représente un excédent commercial ?",
+      "exp": "Les exportations nettes sont positives en cas d'excédent.",
+      "options": [
+        "X > M",
+        "X < M",
+        "X = 0 et M > 0",
+        "X − M < 0"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-037",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "En économie fermée, que vaut la demande de biens Z ?",
+      "exp": "Les échanges extérieurs sont nuls dans ce modèle.",
+      "options": [
+        "C + I + G",
+        "C + I + G + M",
+        "C + T",
+        "Y − T"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-038",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "Les dépenses publiques G dans le modèle incluent :",
+      "exp": "Les transferts ne sont pas inclus dans G.",
+      "options": [
+        "Les achats publics de biens et services",
+        "Les transferts uniquement",
+        "Tous les impôts perçus",
+        "La seule épargne publique"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-039",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "T désigne les impôts nets des transferts. Le revenu disponible est :",
+      "exp": "La consommation dépend principalement du revenu disponible.",
+      "options": [
+        "Y − T",
+        "Y + T",
+        "T − Y",
+        "Y − G"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-040",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "Quelle est la fonction linéaire de consommation du modèle ?",
+      "exp": "c₀ est la consommation autonome et c₁ la propension marginale à consommer.",
+      "options": [
+        "C = c₀ + c₁(Y − T)",
+        "C = c₀ − c₁(Y − T)",
+        "C = Y + G",
+        "C = I − T"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-041",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "Si c₁ = 0,6 et le revenu disponible augmente de 1 000, la consommation augmente de :",
+      "exp": "ΔC = c₁ × ΔYd = 600.",
+      "options": [
+        "600",
+        "1 000",
+        "400",
+        "1 600"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-042",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "Que représente c₀ dans la fonction de consommation ?",
+      "exp": "C = c₀ quand le revenu disponible est nul.",
+      "options": [
+        "La consommation autonome",
+        "Les impôts nets",
+        "Le taux d'intérêt",
+        "La propension marginale à épargner"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-043",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "Dans le modèle simple du chapitre 3, l'investissement I est :",
+      "exp": "Le chapitre 3 suppose I fixé ; le chapitre 5 endogénéise I.",
+      "options": [
+        "Exogène",
+        "Déterminé par le taux d'intérêt dans ce chapitre",
+        "Identiquement nul",
+        "Égal à la consommation"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-044",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "Une variable déterminée par le modèle est dite :",
+      "exp": "Une variable exogène est fixée en dehors du modèle.",
+      "options": [
+        "Endogène",
+        "Exogène",
+        "Nominale",
+        "Autonome nécessairement"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-045",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "Quelle condition caractérise l'équilibre du marché des biens ?",
+      "exp": "La production est égale à la demande.",
+      "options": [
+        "Y = Z",
+        "C = G",
+        "T = 0",
+        "I = 0"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-046",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "Dans le modèle simple, quel est le multiplicateur lorsque c₁ = 0,6 ?",
+      "exp": "k = 1/(1 − 0,6) = 2,5.",
+      "options": [
+        "2,5",
+        "0,4",
+        "1,6",
+        "0,6"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-047",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "Avec c₀=160, c₁=0,6, I=150, G=150 et T=100, quelle est la dépense autonome ?",
+      "exp": "A = c₀ + I + G − c₁T = 400.",
+      "options": [
+        "400",
+        "460",
+        "520",
+        "250"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-048",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "Si la dépense autonome est 400 et le multiplicateur 2,5, quelle est la production d'équilibre ?",
+      "exp": "Y = kA = 2,5 × 400.",
+      "options": [
+        "1 000",
+        "160",
+        "402,5",
+        "800"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-049",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "À c₁=0,6, une hausse de G de 20 augmente Y de combien, dans le modèle simple ?",
+      "exp": "ΔY = 2,5 × 20 = 50.",
+      "options": [
+        "50",
+        "20",
+        "12",
+        "−50"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-050",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "À c₁=0,6, une hausse de T de 20 modifie Y de combien, dans le modèle simple ?",
+      "exp": "ΔY = −c₁/(1−c₁) × ΔT = −1,5 × 20.",
+      "options": [
+        "−30",
+        "−50",
+        "+30",
+        "−12"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-051",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "Quelle est l'expression de l'épargne privée ?",
+      "exp": "L'épargne privée est le revenu disponible non consommé.",
+      "options": [
+        "S = Y − T − C",
+        "S = Y + T − C",
+        "S = G − T",
+        "S = C + I"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-052",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "À l'équilibre des biens, quelle relation épargne-investissement est correcte ?",
+      "exp": "L'investissement égale la somme de l'épargne privée et de l'épargne publique.",
+      "options": [
+        "I = S + (T − G)",
+        "I = S + (G − T)",
+        "I = C − S",
+        "I = Y + T"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-053",
+      "chapter": "C3 — Le marché des biens",
+      "type": "S",
+      "q": "Si G = T à l'équilibre du marché des biens, alors :",
+      "exp": "L'épargne publique est nulle : l'investissement égale l'épargne privée.",
+      "options": [
+        "I = S",
+        "I = 0",
+        "S = 0",
+        "C = T"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-054",
+      "chapter": "C4 — Les marchés financiers",
+      "type": "S",
+      "q": "Laquelle est une fonction de la monnaie ?",
+      "exp": "Les trois fonctions sont moyen d'échange, unité de compte et réserve de valeur.",
+      "options": [
+        "Unité de compte",
+        "Création automatique de richesse réelle",
+        "Fixation des salaires individuels",
+        "Suppression de l'inflation"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-055",
+      "chapter": "C4 — Les marchés financiers",
+      "type": "S",
+      "q": "Pourquoi la monnaie est-elle une réserve de valeur ?",
+      "exp": "On peut conserver un revenu aujourd'hui pour dépenser demain ; l'inflation réduit éventuellement son pouvoir d'achat.",
+      "options": [
+        "Elle permet de transférer du pouvoir d'achat dans le temps",
+        "Elle garantit un rendement élevé",
+        "Elle empêche toujours la hausse des prix",
+        "Elle est la totalité du patrimoine"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-056",
+      "chapter": "C4 — Les marchés financiers",
+      "type": "S",
+      "q": "Quel arbitrage motive la répartition du portefeuille ?",
+      "exp": "La monnaie est liquide mais rapporte peu ; les actifs rémunérés offrent un rendement.",
+      "options": [
+        "Liquidité contre rendement",
+        "Production contre population",
+        "Impôts contre PIB nominal uniquement",
+        "Chômage contre salaire uniquement"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-057",
+      "chapter": "C4 — Les marchés financiers",
+      "type": "S",
+      "q": "Le coût d'opportunité de détenir de la monnaie plutôt qu'un actif rémunéré est :",
+      "exp": "Le taux d'intérêt mesure le rendement abandonné.",
+      "options": [
+        "Le rendement auquel on renonce",
+        "Le montant du PIB",
+        "Le niveau des impôts",
+        "Le coût de fabrication des billets"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-058",
+      "chapter": "C4 — Les marchés financiers",
+      "type": "S",
+      "q": "À un taux de 10 %, quel rendement annuel abandonne-t-on en conservant 1 000 € en monnaie non rémunérée ?",
+      "exp": "1 000 × 0,10 = 100 €.",
+      "options": [
+        "100 €",
+        "10 €",
+        "1 000 €",
+        "110 €"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-059",
+      "chapter": "C4 — Les marchés financiers",
+      "type": "S",
+      "q": "À taux d'intérêt fixé, une hausse du revenu Y entraîne :",
+      "exp": "L'activité accrue entraîne davantage de transactions et de besoins de liquidité.",
+      "options": [
+        "Une hausse de la demande de monnaie",
+        "Une baisse de la demande de monnaie",
+        "Une offre de monnaie nulle",
+        "Une demande de monnaie inchangée nécessairement"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-060",
+      "chapter": "C4 — Les marchés financiers",
+      "type": "S",
+      "q": "À revenu donné, une hausse du taux i entraîne :",
+      "exp": "Les actifs rémunérés deviennent plus attractifs.",
+      "options": [
+        "Une baisse de la demande de monnaie",
+        "Une hausse de la demande de monnaie",
+        "Un PIB réel égal à zéro",
+        "Une hausse automatique de l'offre de monnaie"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-061",
+      "chapter": "C4 — Les marchés financiers",
+      "type": "S",
+      "q": "Dans le modèle à offre de monnaie fixée, la courbe d'offre de monnaie est :",
+      "exp": "La quantité de monnaie offerte est donnée.",
+      "options": [
+        "Verticale",
+        "Horizontale",
+        "Décroissante",
+        "Identique à la demande"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-062",
+      "chapter": "C4 — Les marchés financiers",
+      "type": "S",
+      "q": "Quelle condition caractérise l'équilibre du marché monétaire ?",
+      "exp": "L'offre de monnaie égale la demande de monnaie.",
+      "options": [
+        "Md = Ms",
+        "I = G",
+        "Y = T",
+        "C = S"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-063",
+      "chapter": "C4 — Les marchés financiers",
+      "type": "S",
+      "q": "Si i est supérieur au taux d'équilibre i*, quel déséquilibre apparaît ?",
+      "exp": "À un taux élevé, la demande de monnaie est plus faible que l'offre.",
+      "options": [
+        "Excès d'offre de monnaie",
+        "Excès de demande de monnaie",
+        "Équilibre exact",
+        "Excès d'offre de travail"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-064",
+      "chapter": "C4 — Les marchés financiers",
+      "type": "S",
+      "q": "Si i est inférieur à i*, dans le modèle à offre fixée, le taux tend à :",
+      "exp": "La demande excède l'offre, le taux monte jusqu'à l'équilibre.",
+      "options": [
+        "Augmenter",
+        "Diminuer",
+        "Rester constant",
+        "Devenir nécessairement négatif"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-065",
+      "chapter": "C4 — Les marchés financiers",
+      "type": "S",
+      "q": "À demande inchangée, une hausse de l'offre de monnaie fait :",
+      "exp": "L'excès d'offre initial conduit à une baisse du taux.",
+      "options": [
+        "Baisser le taux d'intérêt d'équilibre",
+        "Monter le taux d'intérêt d'équilibre",
+        "Baisser automatiquement le niveau des prix",
+        "Disparaître la demande de monnaie"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-066",
+      "chapter": "C4 — Les marchés financiers",
+      "type": "S",
+      "q": "À offre de monnaie fixée, une hausse de Y fait :",
+      "exp": "La demande de monnaie se déplace vers la droite.",
+      "options": [
+        "Augmenter le taux d'équilibre",
+        "Diminuer le taux d'équilibre",
+        "Ne jamais varier le taux",
+        "Annuler l'offre de monnaie"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-067",
+      "chapter": "C5 — Le modèle IS/LM",
+      "type": "S",
+      "q": "La courbe IS représente :",
+      "exp": "IS provient de la condition Y = C + I + G.",
+      "options": [
+        "Les couples (Y,i) qui équilibrent le marché des biens",
+        "Les couples qui équilibrent uniquement le travail",
+        "L'offre de monnaie fixée",
+        "Le taux d'inflation en fonction du chômage"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-068",
+      "chapter": "C5 — Le modèle IS/LM",
+      "type": "S",
+      "q": "Quelle est la fonction d'investissement utilisée dans le cours IS/LM ?",
+      "exp": "b₁ et b₂ sont positifs : I augmente avec Y et baisse avec i.",
+      "options": [
+        "I = b₀ + b₁Y − b₂i",
+        "I = b₀ − b₁Y + b₂i",
+        "I = c₀ + c₁T",
+        "I = G − T"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-069",
+      "chapter": "C5 — Le modèle IS/LM",
+      "type": "S",
+      "q": "Si I = 100 + 0,1Y − 1 000i, Y = 1 000 et i = 5 %, alors I vaut :",
+      "exp": "i = 0,05, donc 100 + 100 − 50 = 150.",
+      "options": [
+        "150",
+        "200",
+        "195",
+        "−4 800"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-070",
+      "chapter": "C5 — Le modèle IS/LM",
+      "type": "S",
+      "q": "Quelle expression du multiplicateur correspond au modèle IS avec investissement endogène ?",
+      "exp": "La consommation et l'investissement réagissent tous deux à Y.",
+      "options": [
+        "1/(1 − c₁ − b₁)",
+        "1/(1 + c₁ + b₁)",
+        "1/(1 − b₂)",
+        "1/(c₁ + b₁)"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-071",
+      "chapter": "C5 — Le modèle IS/LM",
+      "type": "S",
+      "q": "Si c₁ = 0,6 et b₁ = 0,1, le multiplicateur IS vaut environ :",
+      "exp": "1/(1 − 0,6 − 0,1) = 1/0,3.",
+      "options": [
+        "3,33",
+        "2,5",
+        "1,43",
+        "0,3"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-072",
+      "chapter": "C5 — Le modèle IS/LM",
+      "type": "S",
+      "q": "Une hausse du taux i, toutes choses égales par ailleurs, provoque sur IS :",
+      "exp": "La hausse du coût du financement réduit I et la demande ; c'est un mouvement le long de IS.",
+      "options": [
+        "Une baisse de la production d'équilibre",
+        "Une hausse de la production d'équilibre",
+        "Un déplacement de IS dû à i",
+        "Une hausse de G"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-073",
+      "chapter": "C5 — Le modèle IS/LM",
+      "type": "S",
+      "q": "Quelle est la pente de la courbe IS dans le plan (Y,i) ?",
+      "exp": "Plus le taux est haut, plus la production d'équilibre est faible.",
+      "options": [
+        "Décroissante",
+        "Croissante",
+        "Horizontale toujours",
+        "Verticale toujours"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-074",
+      "chapter": "C5 — Le modèle IS/LM",
+      "type": "S",
+      "q": "Une hausse des impôts T déplace IS :",
+      "exp": "La baisse du revenu disponible réduit la demande de biens.",
+      "options": [
+        "Vers la gauche",
+        "Vers la droite",
+        "Verticalement vers le haut seulement",
+        "Elle ne déplace jamais IS"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-075",
+      "chapter": "C5 — Le modèle IS/LM",
+      "type": "S",
+      "q": "La relation LM traditionnelle suppose :",
+      "exp": "À offre réelle fixée, le taux s'ajuste pour équilibrer le marché monétaire.",
+      "options": [
+        "Une offre de monnaie réelle fixée",
+        "Un taux d'intérêt fixé par la banque centrale",
+        "Un investissement nul",
+        "Un taux de chômage constant"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-076",
+      "chapter": "C5 — Le modèle IS/LM",
+      "type": "S",
+      "q": "La courbe LM traditionnelle est :",
+      "exp": "Une hausse de Y augmente la demande de monnaie, donc le taux d'équilibre à offre donnée.",
+      "options": [
+        "Croissante",
+        "Décroissante",
+        "Horizontale par définition",
+        "Identique à IS"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-077",
+      "chapter": "C5 — Le modèle IS/LM",
+      "type": "S",
+      "q": "Dans la suite du cours, lorsque la banque centrale cible directement i, LM est :",
+      "exp": "Le professeur retient LM horizontale au taux ciblé.",
+      "options": [
+        "Horizontale",
+        "Croissante",
+        "Décroissante",
+        "Verticale"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-078",
+      "chapter": "C5 — Le modèle IS/LM",
+      "type": "S",
+      "q": "Si la banque centrale fixe i et que Y augmente, l'offre de monnaie doit :",
+      "exp": "La banque centrale ajuste l'offre pour satisfaire la demande supplémentaire.",
+      "options": [
+        "Augmenter",
+        "Diminuer",
+        "Rester fixe par définition",
+        "Devenir nulle"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-079",
+      "chapter": "C5 — Le modèle IS/LM",
+      "type": "S",
+      "q": "Quand la banque centrale fixe le taux, l'offre de monnaie devient :",
+      "exp": "Elle s'ajuste à la demande au taux ciblé.",
+      "options": [
+        "Endogène",
+        "Toujours exogène",
+        "Toujours nulle",
+        "Sans rapport avec Y"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-080",
+      "chapter": "C5 — Le modèle IS/LM",
+      "type": "S",
+      "q": "L'offre réelle vaut 35 et Md/P = 0,5Y − 2i. Pour Y = 100, quel taux i équilibre ce marché (unités du cours) ?",
+      "exp": "35 = 50 − 2i donc i = 7,5.",
+      "options": [
+        "7,5",
+        "15",
+        "32,5",
+        "35"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-081",
+      "chapter": "C5 — Le modèle IS/LM",
+      "type": "S",
+      "q": "Avec IS : Y = (350 − 1 000i)/0,3 et LM : i = 5 %, quel est Y ?",
+      "exp": "Y = (350 − 50)/0,3 = 1 000.",
+      "options": [
+        "1 000",
+        "1 166,7",
+        "933,3",
+        "300"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-082",
+      "chapter": "C5 — Le modèle IS/LM",
+      "type": "S",
+      "q": "À l'intersection de IS et LM :",
+      "exp": "Le modèle détermine conjointement la production et le taux d'intérêt.",
+      "options": [
+        "Les marchés des biens et de la monnaie sont simultanément en équilibre",
+        "Seul le marché du travail est en équilibre",
+        "Le PIB est nécessairement nul",
+        "Le chômage est forcément nul"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-083",
+      "chapter": "C6 — Équilibre IS/LM et policy mix",
+      "type": "S",
+      "q": "Dans la version à LM horizontale du cours, une hausse des dépenses publiques G déplace :",
+      "exp": "G intervient dans l'équilibre des biens, pas dans la règle de taux fixé.",
+      "options": [
+        "IS vers la droite",
+        "LM vers le bas",
+        "IS vers la gauche",
+        "LM vers le haut"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-084",
+      "chapter": "C6 — Équilibre IS/LM et policy mix",
+      "type": "S",
+      "q": "Avec LM horizontale, une expansion budgétaire par hausse de G fait varier Y et i comment ?",
+      "exp": "L'équilibre se déplace le long de LM à taux fixé.",
+      "options": [
+        "Y augmente, i reste constant",
+        "Y baisse, i augmente",
+        "Y reste constant, i augmente",
+        "Y et i diminuent"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-085",
+      "chapter": "C6 — Équilibre IS/LM et policy mix",
+      "type": "S",
+      "q": "Une hausse des impôts T est une politique :",
+      "exp": "Elle réduit le revenu disponible et la demande.",
+      "options": [
+        "Budgétaire restrictive",
+        "Monétaire expansionniste",
+        "Budgétaire expansionniste",
+        "Monétaire restrictive uniquement"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-086",
+      "chapter": "C6 — Équilibre IS/LM et policy mix",
+      "type": "S",
+      "q": "À taux fixé, une hausse de T réduit directement :",
+      "exp": "Le revenu disponible est Y − T, ce qui réduit la consommation.",
+      "options": [
+        "Le revenu disponible",
+        "Le taux d'intérêt cible",
+        "La productivité du travail",
+        "La marge des entreprises"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-087",
+      "chapter": "C6 — Équilibre IS/LM et policy mix",
+      "type": "S",
+      "q": "Une politique budgétaire modifie G ou T. Dans le modèle du cours, elle :",
+      "exp": "Le taux ciblé ne dépend pas directement de G ou T.",
+      "options": [
+        "Déplace IS, mais pas LM",
+        "Déplace LM, mais pas IS",
+        "Déplace nécessairement les deux",
+        "Ne déplace aucune courbe"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-088",
+      "chapter": "C6 — Équilibre IS/LM et policy mix",
+      "type": "S",
+      "q": "Une expansion monétaire par baisse du taux ciblé déplace :",
+      "exp": "IS reste fixe ; le nouvel équilibre se trouve le long de IS.",
+      "options": [
+        "LM vers le bas",
+        "IS vers la droite",
+        "LM vers le haut",
+        "IS vers la gauche"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-089",
+      "chapter": "C6 — Équilibre IS/LM et policy mix",
+      "type": "S",
+      "q": "Dans le modèle étudié, une baisse du taux ciblé entraîne généralement :",
+      "exp": "L'investissement réagit au taux puis la hausse de Y stimule C et I.",
+      "options": [
+        "Une hausse de I, C et Y",
+        "Une baisse de I, C et Y",
+        "Une baisse de I et hausse de Y",
+        "Aucun changement de Y"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-090",
+      "chapter": "C6 — Équilibre IS/LM et policy mix",
+      "type": "S",
+      "q": "Dans l'exemple du cours, G augmente de 150 à 200 avec un multiplicateur de 3,33. Quelle est la variation de Y ?",
+      "exp": "ΔY = 50 × 3,33 ≈ 166,7.",
+      "options": [
+        "+166,7 environ",
+        "+50",
+        "+125",
+        "−166,7"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-091",
+      "chapter": "C6 — Équilibre IS/LM et policy mix",
+      "type": "S",
+      "q": "Si c₁ = 0,6, k = 3,33 et T augmente de 50, de combien Y baisse-t-il environ ?",
+      "exp": "ΔY = −k × c₁ × 50 ≈ −100.",
+      "options": [
+        "100",
+        "50",
+        "166,7",
+        "30"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-092",
+      "chapter": "C6 — Équilibre IS/LM et policy mix",
+      "type": "S",
+      "q": "Si IS : Y = (350 − 1 000i)/0,3 et i baisse de 5 % à 3 %, Y passe de 1 000 à :",
+      "exp": "(350 − 30)/0,3 = 1 066,7.",
+      "options": [
+        "1 066,7",
+        "933,3",
+        "1 000",
+        "1 166,7"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-093",
+      "chapter": "C6 — Équilibre IS/LM et policy mix",
+      "type": "S",
+      "q": "Le policy mix désigne :",
+      "exp": "Les deux politiques peuvent agir dans le même sens ou en sens opposés.",
+      "options": [
+        "L'utilisation combinée des politiques budgétaire et monétaire",
+        "La seule hausse des impôts",
+        "La combinaison chômage-inflation",
+        "Le choix du panier de consommation"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-094",
+      "chapter": "C6 — Équilibre IS/LM et policy mix",
+      "type": "S",
+      "q": "Pour soutenir l'activité lors d'une récession, quel policy mix est expansionniste dans les deux dimensions ?",
+      "exp": "IS se déplace à droite et LM vers le bas.",
+      "options": [
+        "G augmente et i diminue",
+        "G diminue et i augmente",
+        "T augmente et i augmente",
+        "G baisse et T augmente"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-095",
+      "chapter": "C6 — Équilibre IS/LM et policy mix",
+      "type": "S",
+      "q": "Une consolidation budgétaire accompagnée d'une expansion monétaire peut :",
+      "exp": "La baisse du taux peut compenser l'effet restrictif du budget si elle est suffisante.",
+      "options": [
+        "Compenser la baisse de demande et maintenir Y",
+        "Toujours réduire Y quelle que soit l'ampleur des mesures",
+        "Déplacer IS à droite et LM en haut",
+        "Ne modifier aucune courbe"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-096",
+      "chapter": "C6 — Équilibre IS/LM et policy mix",
+      "type": "S",
+      "q": "Une hausse de G et une hausse du taux ciblé déplacent :",
+      "exp": "Les effets sur Y sont opposés et le résultat dépend de leur ampleur.",
+      "options": [
+        "IS vers la droite et LM vers le haut",
+        "IS vers la gauche et LM vers le bas",
+        "IS et LM vers le bas",
+        "Uniquement IS"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-097",
+      "chapter": "C6 — Équilibre IS/LM et policy mix",
+      "type": "S",
+      "q": "Quelle limite du modèle est explicitement discutée dans le cours ?",
+      "exp": "Les effets des politiques économiques peuvent prendre du temps à se matérialiser.",
+      "options": [
+        "L'hypothèse d'ajustement instantané",
+        "L'impossibilité d'étudier la politique budgétaire",
+        "L'absence de toute relation d'investissement",
+        "L'obligation que LM soit toujours croissante"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-098",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Qui offre du travail sur le marché du travail ?",
+      "exp": "Les ménages proposent du travail, les entreprises le demandent.",
+      "options": [
+        "Les ménages",
+        "Les entreprises uniquement",
+        "La banque centrale",
+        "Le reste du monde exclusivement"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-099",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Quel est le prix du travail dans l'analyse concurrentielle du cours ?",
+      "exp": "Le salaire réel mesure le pouvoir d'achat du salaire nominal.",
+      "options": [
+        "Le salaire réel W/P",
+        "Le salaire nominal divisé par le chômage",
+        "La marge m",
+        "Le taux de participation"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-100",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Si le salaire nominal vaut 120 et le niveau des prix 1,2, le salaire réel vaut :",
+      "exp": "W/P = 120/1,2 = 100.",
+      "options": [
+        "100",
+        "144",
+        "120",
+        "1,44"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-101",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "L'offre de travail est généralement :",
+      "exp": "Le travail devient plus rémunérateur lorsque le salaire réel augmente.",
+      "options": [
+        "Croissante avec le salaire réel",
+        "Décroissante avec le salaire réel",
+        "Indépendante de tout facteur",
+        "Égale aux prix"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-102",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "La demande de travail des entreprises est généralement :",
+      "exp": "Le salaire réel représente un coût pour l'entreprise.",
+      "options": [
+        "Décroissante avec le salaire réel",
+        "Croissante avec le salaire réel",
+        "Verticale par définition",
+        "Égale à la population totale"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-103",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Un salaire réel supérieur à l'équilibre concurrentiel implique :",
+      "exp": "À ce salaire, les ménages offrent davantage de travail que les entreprises n'en demandent.",
+      "options": [
+        "Un excès d'offre de travail",
+        "Un excès de demande de travail",
+        "Un équilibre exact",
+        "Une disparition de la population active"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-104",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Le processus de rencontre entre travailleurs et emplois est appelé :",
+      "exp": "La rencontre n'est pas instantanée, notamment à cause de délais et d'informations imparfaites.",
+      "options": [
+        "Appariement",
+        "Déflation",
+        "Multiplicateur",
+        "Intermédiation monétaire"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-105",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Le chômage lié au temps nécessaire pour trouver un poste adapté est :",
+      "exp": "Il existe même dans un marché du travail relativement efficace.",
+      "options": [
+        "Frictionnel",
+        "Conjoncturel",
+        "Structurel uniquement",
+        "Monétaire"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-106",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Une inadéquation durable des compétences aux emplois disponibles correspond au chômage :",
+      "exp": "Le chômage structurel peut résulter de mutations sectorielles et de rigidités.",
+      "options": [
+        "Structurel",
+        "Frictionnel uniquement",
+        "Conjoncturel uniquement",
+        "Volontaire nécessairement"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-107",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Le chômage qui augmente lors d'un ralentissement de la demande et de la production est :",
+      "exp": "Il est lié aux fluctuations de l'activité économique.",
+      "options": [
+        "Conjoncturel",
+        "Structurel nécessairement",
+        "Frictionnel uniquement",
+        "Inexistant"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-108",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Quand le chômage est élevé, le pouvoir de négociation des salariés tend à :",
+      "exp": "Les possibilités d'emploi sont plus rares.",
+      "options": [
+        "Diminuer",
+        "Augmenter",
+        "Rester forcément constant",
+        "Devenir infini"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-109",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Pourquoi une entreprise peut-elle verser un salaire d'efficience ?",
+      "exp": "Un salaire supérieur au minimum nécessaire peut améliorer l'effort et limiter les départs.",
+      "options": [
+        "Pour motiver les salariés et réduire le turnover",
+        "Pour augmenter nécessairement l'absentéisme",
+        "Pour supprimer toute productivité",
+        "Pour réduire le salaire réel à zéro"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-110",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Dans la relation WS, quels sont les déterminants du salaire nominal ?",
+      "exp": "Le cours présente W = Pᵉ F(u,z).",
+      "options": [
+        "Pᵉ, u et z",
+        "G, T et i exclusivement",
+        "M, X et C",
+        "Uniquement le PIB nominal"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-111",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "La relation WS dans le plan (u, W/Pᵉ) est :",
+      "exp": "Une hausse du chômage réduit le salaire réel négocié.",
+      "options": [
+        "Décroissante",
+        "Croissante",
+        "Horizontale par définition",
+        "Verticale"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-112",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Avec Y = AE, que désigne A ?",
+      "exp": "E représente les personnes en emploi.",
+      "options": [
+        "La productivité du travail",
+        "La population active",
+        "Le taux de chômage",
+        "La marge de profit"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-113",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Si le salaire nominal est W et la productivité A, quel est le coût salarial unitaire ?",
+      "exp": "Une unité de production requiert 1/A unité de travail.",
+      "options": [
+        "W/A",
+        "A/W",
+        "W × A",
+        "W + A"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-114",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Quelle équation de fixation des prix PS est utilisée ?",
+      "exp": "Les entreprises appliquent une marge au coût salarial unitaire.",
+      "options": [
+        "P = (1 + m)W/A",
+        "P = W/(1 + m)A",
+        "P = A/(W + m)",
+        "P = W − A"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-115",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Quelle est l'expression du salaire réel compatible avec PS ?",
+      "exp": "La relation résulte de P = (1+m)W/A.",
+      "options": [
+        "W/P = A/(1 + m)",
+        "W/P = A(1 + m)",
+        "W/P = m/A",
+        "W/P = W/A"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-116",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Si A = 1,2 et m = 20 %, quel salaire réel est compatible avec PS ?",
+      "exp": "1,2/(1+0,2) = 1.",
+      "options": [
+        "1",
+        "1,44",
+        "0,24",
+        "6"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-117",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "À A et m donnés, PS dans le plan (u,W/P) est :",
+      "exp": "Le salaire réel issu de la fixation des prix ne dépend pas directement de u.",
+      "options": [
+        "Horizontale",
+        "Décroissante",
+        "Croissante",
+        "Verticale"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-118",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Si la marge m augmente à productivité constante, PS :",
+      "exp": "A/(1+m) diminue.",
+      "options": [
+        "Se déplace vers le bas",
+        "Se déplace vers le haut",
+        "Reste inchangée",
+        "Devient forcément verticale"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mmacro-119",
+      "chapter": "C7 — Le marché du travail",
+      "type": "S",
+      "q": "Si la productivité A augmente à marge constante, le salaire réel compatible avec PS :",
+      "exp": "A/(1+m) augmente.",
+      "options": [
+        "Augmente",
+        "Diminue",
+        "Reste forcément constant",
+        "Devient nul"
+      ],
+      "correct": [
+        0
+      ]
+    }
+  ]
+}

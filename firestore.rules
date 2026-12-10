@@ -31,6 +31,37 @@ service cloud.firestore {
     allow get: if member(g) || admin();
     allow list: if allowed() && request.query.limit<=50 && resource.data.owner==request.auth.uid;
     allow create: if allowed() && exact(['owner','name','createdAt']) && request.resource.data.owner==request.auth.uid && txt(request.resource.data.name,120) && request.resource.data.createdAt==request.time;
+    // Objectif commun : seul le propriétaire le modifie, les membres le lisent.
+    match /v64Schedule/{id} {
+      allow get: if id=='main' && member(g);
+      allow create,update: if id=='main' && groupOwner(g) && exact(['target','minutes','updatedAt'])
+        && request.resource.data.target is string
+        && (request.resource.data.target=='' || request.resource.data.target.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$'))
+        && request.resource.data.minutes is int && request.resource.data.minutes>=5 && request.resource.data.minutes<=240
+        && request.resource.data.updatedAt==request.time;
+    }
+    match /v64Challenges/{c} {
+      allow get: if member(g);
+      allow list: if member(g) && request.query.limit<=30;
+      allow create: if groupOwner(g) && exact(['publication','title','total','createdAt','expiresAt'])
+        && request.resource.data.publication is string && txt(request.resource.data.title,100)
+        && request.resource.data.total is int && request.resource.data.total>=1 && request.resource.data.total<=10
+        && request.resource.data.createdAt==request.time && request.resource.data.expiresAt is timestamp
+        && request.resource.data.expiresAt>request.time && request.resource.data.expiresAt<=request.time+duration.value(8,'d')
+        && groupPublication(g,request.resource.data.publication);
+      match /scores/{uid} {
+        allow get: if member(g);
+        allow list: if member(g) && request.query.limit<=100;
+        // Scores déclaratifs : une écriture par compte, bornes contrôlées, aucun historique privé exposé.
+        allow create: if member(g) && own(uid) && exact(['name','score','total','createdAt'])
+          && txt(request.resource.data.name,80) && request.resource.data.score is int && request.resource.data.total is int
+          && request.resource.data.score>=0 && request.resource.data.score<=request.resource.data.total
+          && request.resource.data.createdAt==request.time
+          && get(/databases/$(database)/documents/v6Groups/$(g)/v64Challenges/$(c)).data.expiresAt>request.time
+          && request.resource.data.total==get(/databases/$(database)/documents/v6Groups/$(g)/v64Challenges/$(c)).data.total;
+        allow delete: if own(uid) || groupOwner(g);
+      }
+    }
     match /members/{uid} {
       allow get: if own(uid) || groupOwner(g);
       allow list: if groupOwner(g) && request.query.limit<=100;
@@ -41,6 +72,7 @@ service cloud.firestore {
       allow delete: if groupOwner(g) || own(uid);
     }
   }
+  function groupPublication(g,p){return exists(/databases/$(database)/documents/v6Publications/$(p)) && get(/databases/$(database)/documents/v6Publications/$(p)).data.visibility=='group' && get(/databases/$(database)/documents/v6Publications/$(p)).data.groupId==g;}
   function validGroupInvite(g,code){return exists(/databases/$(database)/documents/v63GroupInvites/$(code)) && get(/databases/$(database)/documents/v63GroupInvites/$(code)).data.groupId==g && get(/databases/$(database)/documents/v63GroupInvites/$(code)).data.expiresAt>request.time;}
   match /v63GroupInvites/{code} {
     allow get: if allowed() && (resource.data.expiresAt>request.time || groupOwner(resource.data.groupId));
