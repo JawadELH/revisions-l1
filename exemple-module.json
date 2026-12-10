@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"mexemple","name":"Exemple","minutes":30,"examCount":1,"extra":null,"back":true,"provenance":"ia","questions":[{"id":"mexemple-001","chapter":"Introduction","type":"S","q":"Combien font 2 + 2 ?","options":["3","4","5"],"correct":[1],"exp":"2 + 2 = 4."}]}
