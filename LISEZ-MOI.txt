@@ -46,3 +46,15 @@ Cette livraison est utilisable pour la recette du pilote, pas un certificat de c
 Le forfait Spark ne doit pas être associé à un compte de facturation. L’accès peut être limité en cas de dépassement des quotas ; aucun engagement de capacité commerciale.
 Avant ouverture publique : tester règles Firestore dans l’émulateur puis dans le vrai projet, vérifier App Check et limitations d’abus, procédure de suppression/export des données, droits des contenus, confidentialité, gestion des comptes mineurs le cas échéant, modération et certification. Les preuves documentaires sont désactivées et les scores des défis sont déclaratifs. Aucun paiement, abonnement ni système de facturation n’est implémenté.
 Références : https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits ; https://firebase.google.com/docs/projects/billing/firebase-pricing-plans ; https://firebase.google.com/docs/firestore/quotas
+
+MISE À JOUR 7.1
+----------------
+Conserver le dépôt et l'adresse existants. Sauvegarder les historiques avant la mise à jour. Importer tous les fichiers de cette archive à la racine du dépôt. Les règles Firestore sont identiques à celles de la version 7.0 / 6.4 : ne rien changer dans Firebase si elles sont déjà publiées. Rester sur Spark.
+
+Mes modules > Ajouter un module > Importer des fichiers : sélectionner jusqu'à 30 JSON ou XLSX (1,5 Mo chacun, 15 Mo au total). Confirmer la sélection après vérification. Les fichiers ZIP doivent être décompressés avant import. Un module identique est ignoré ; un identifiant identique avec contenu différent est signalé, sans écrasement. Les banques originales de droit et macro sont reconnues et réactivées avec leurs identifiants historiques.
+
+Menu ⋯ du module : modifier via nouvelle version, exporter, partager, dupliquer, archiver ou supprimer de la bibliothèque. Archives et corbeille : restaurer. La suppression est réversible et conserve les données et l'historique ; elle n'efface pas les copies partagées ni les documents Firestore. Pas de purge définitive ni de réinitialisation de progression dans cette version. Les états de bibliothèque sont synchronisés dans des documents profile/module_<id> propres au compte, avec fusion par date de modification. Tous les appareils doivent être sur la 7.1 et avoir la synchronisation activée pour prendre en compte ces états.
+
+Guide de prise en main : proposé une fois par compte sur chaque navigateur après connexion ; accessible de nouveau depuis Mes modules > Comment ajouter mes cours ? et le lien Aide et confidentialité en pied de page.
+
+Recette réelle restante : tester Google, Firestore, synchronisation sur deux appareils, Excel avec la bibliothèque CDN et Safari. Le stockage local du navigateur a une capacité limitée, indépendante des quotas Firebase ; exporter régulièrement les sauvegardes. Si la sélection ne tient pas en stockage local, l'import est annulé et il faut réduire la sélection ou libérer de l'espace sans supprimer les sauvegardes.

@@ -3,10 +3,11 @@ const BANK=window.BANK, root=document.getElementById('app');
 const LABEL={droit:'Droit',macro:'Macroéconomie'}, TYPES={S:'Choix unique',M:'Choix multiples',F:'Vrai / Faux',W:'Un mot à compléter'};
 let KEY='revisions-v6:guest'; let memory={records:{},history:[],session:null};let storageOK=true;
 // L’ancien espace invité reste sur l’appareil pour migration explicite ; ne pas le charger avant connexion.
-function initMemory(){memory.modules??={};memory.cards??={};memory.profile??={};memory.events??={};memory.baseline??=JSON.parse(JSON.stringify(memory.records||{}));memory.practice??={};}initMemory();
+function initMemory(){memory.moduleStates??={};memory.modules??={};memory.cards??={};memory.profile??={};memory.events??={};memory.baseline??=JSON.parse(JSON.stringify(memory.records||{}));memory.practice??={};}initMemory();
 const MOD={droit:{name:'Droit',minutes:40,examCount:74,extra:54,back:false,provenance:'ia'},macro:{name:'Macroéconomie',minutes:30,examCount:null,back:true,provenance:'ia'}};
 const BASE_IDS=Object.keys(MOD);
-function visibleModuleIds(){return Object.keys(MOD).filter(id=>!BASE_IDS.includes(id)||memory.profile.showExamples===true||(Array.isArray(memory.profile.examples64)&&memory.profile.examples64.includes(id))||all(id).some(q=>memory.records[q.id]||memory.cards[q.id])||memory.history.some(h=>h.subject===id)||session?.subject===id);}
+function visibleModuleIds(){return Object.keys(MOD).filter(id=>!moduleHidden71(id)).filter(id=>memory.moduleStates?.[id]?.state==='active'||!BASE_IDS.includes(id)||memory.profile.showExamples===true||(Array.isArray(memory.profile.examples64)&&memory.profile.examples64.includes(id))||all(id).some(q=>memory.records[q.id]||memory.cards[q.id])||memory.history.some(h=>h.subject===id)||session?.subject===id);}
+function moduleHidden71(id){return ['archived','removed'].includes(memory.moduleStates?.[id]?.state);}
 function installModules(){for(const [id,m] of Object.entries(memory.modules||{})){BANK[id]=m.questions;LABEL[id]=m.name;MOD[id]=m;}}installModules();
 let session=memory.session,subject='droit',mode='learn',chapter='all',count=30,extra=false,interval=null;
 const $=id=>document.getElementById(id); const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

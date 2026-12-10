@@ -18,3 +18,15 @@
 3. Vérifier connexion, historique, quiz, planning, import JSON et XLSX, synchronisation Mac/iPhone. Tester FSRS et PWA Safari.
 4. Deux comptes distincts, même groupe : créer un défi chez le propriétaire ; vérifier la cloche et la liste du membre sans recharger ; publier un score, vérifier le classement côté propriétaire ; tester retrait, déconnexion et accès refusé pour un non-membre. Vérifier l’utilisation Firestore.
 5. Avant lancement large : règles dans l’émulateur, App Check, limites d’abus, confidentialité, droits des contenus, modération, suppression des comptes et migration vers un hébergement compatible avec l’usage commercial.
+
+## 7.1 – tests de cette livraison
+- Vérification syntaxique Node de tous les scripts (cloud.js en module ES).
+- Chromium via injection HTML/CSS/JS avec authentification et stockage local simulés (navigation HTTP/fichier bloquée par l'environnement).
+- Guide en quatre étapes et non-réapparition après confirmation : OK.
+- Import groupé du catalogue réel : 15 modules validés et importés, 2 927 944 caractères sérialisés au total (stockage simulé, pas un test de quota réel).
+- Réimport de deux fichiers identiques : ignorés. JSON invalide : signalé, confirmation désactivée.
+- Suppression logique d'un module et restauration : OK. Ancien état reçu ignoré, restauration plus récente acceptée : OK.
+- Réimport des banques originales droit et macro : réactivation des identifiants droit/macro ; aucun doublon.
+- Aucune erreur JavaScript dans ces parcours.
+- Règles Firestore, configuration Firebase et data.js identiques à 7.0.
+- Non testé en conditions réelles : Firebase, authentification, quotas navigateur, synchronisation réseau, Excel CDN, service worker, Safari. Pas de suppression physique des documents ou de réinitialisation des résultats.
