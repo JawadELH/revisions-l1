@@ -2,7 +2,8 @@ rules_version = '2';
 service cloud.firestore {
  match /databases/{database}/documents {
   function signed(){return request.auth != null;}
-  function allowed(){return signed() && exists(/databases/$(database)/documents/allowedUsers/$(request.auth.uid)) && get(/databases/$(database)/documents/allowedUsers/$(request.auth.uid)).data.enabled == true;}
+  function allowed(){return signed() && (exists(/databases/$(database)/documents/allowedUsers/$(request.auth.uid)) ? get(/databases/$(database)/documents/allowedUsers/$(request.auth.uid)).data.enabled == true : request.auth.token.email_verified == true);}
+  function oldAllowed(uid){return signed() && request.auth.uid==uid && exists(/databases/$(database)/documents/allowedUsers/$(uid)) && get(/databases/$(database)/documents/allowedUsers/$(uid)).data.enabled==true;}
   function own(uid){return allowed() && request.auth.uid == uid;}
   function admin(){return allowed() && exists(/databases/$(database)/documents/v6Admins/$(request.auth.uid)) && get(/databases/$(database)/documents/v6Admins/$(request.auth.uid)).data.enabled == true;}
   function exact(keys){return request.resource.data.keys().hasOnly(keys) && request.resource.data.keys().hasAll(keys);}
@@ -17,8 +18,8 @@ service cloud.firestore {
   match /v6Admins/{uid} { allow get: if own(uid); }
   // Compatibilité V2 : conserve les anciennes sauvegardes et les mêmes contrôles d’accès.
   match /users/{uid}/private/snapshot {
-    allow read, delete: if own(uid);
-    allow create,update: if own(uid) && exact(['payload','updatedAt']) && request.resource.data.payload is string && request.resource.data.payload.size()<=850000 && request.resource.data.updatedAt==request.time;
+    allow read, delete: if oldAllowed(uid);
+    allow create,update: if oldAllowed(uid) && exact(['payload','updatedAt']) && request.resource.data.payload is string && request.resource.data.payload.size()<=850000 && request.resource.data.updatedAt==request.time;
   }
   match /v6Users/{uid}/{kind}/{id} {
     allow read: if own(uid) && kind in ['modules','baseline','events','cards','practice','history','profile'];
@@ -28,19 +29,43 @@ service cloud.firestore {
   }
   match /v6Groups/{g} {
     allow get: if member(g) || admin();
+    allow list: if allowed() && request.query.limit<=50 && resource.data.owner==request.auth.uid;
     allow create: if allowed() && exact(['owner','name','createdAt']) && request.resource.data.owner==request.auth.uid && txt(request.resource.data.name,120) && request.resource.data.createdAt==request.time;
     match /members/{uid} {
       allow get: if own(uid) || groupOwner(g);
-      allow list: if groupOwner(g);
-      allow create,update: if groupOwner(g) && exact(['addedAt']) && request.resource.data.addedAt==request.time;
-      allow delete: if groupOwner(g);
+      allow list: if groupOwner(g) && request.query.limit<=100;
+      allow create: if (groupOwner(g) && exact(['addedAt']) && request.resource.data.addedAt==request.time)
+        || (own(uid) && exact(['addedAt','inviteCode','displayName']) && txt(request.resource.data.displayName,80) && request.resource.data.addedAt==request.time
+            && request.resource.data.inviteCode is string && validGroupInvite(g,request.resource.data.inviteCode));
+      allow update: if groupOwner(g) && exact(['addedAt']) && request.resource.data.addedAt==request.time;
+      allow delete: if groupOwner(g) || own(uid);
     }
+  }
+  function validGroupInvite(g,code){return exists(/databases/$(database)/documents/v63GroupInvites/$(code)) && get(/databases/$(database)/documents/v63GroupInvites/$(code)).data.groupId==g && get(/databases/$(database)/documents/v63GroupInvites/$(code)).data.expiresAt>request.time;}
+  match /v63GroupInvites/{code} {
+    allow get: if allowed() && (resource.data.expiresAt>request.time || groupOwner(resource.data.groupId));
+    allow list: if allowed() && request.query.limit<=50 && groupOwner(resource.data.groupId);
+    allow create: if allowed() && exact(['groupId','groupName','createdBy','createdAt','expiresAt']) && request.resource.data.groupId is string && groupOwner(request.resource.data.groupId) && request.resource.data.createdBy==request.auth.uid && txt(request.resource.data.groupName,120) && request.resource.data.createdAt==request.time && request.resource.data.expiresAt is timestamp && request.resource.data.expiresAt>request.time && request.resource.data.expiresAt<=request.time+duration.value(8,'d');
+    allow delete: if groupOwner(resource.data.groupId);
+  }
+  match /v63Memberships/{uid}/groups/{g} {
+    allow get,list: if own(uid);
+    allow create,update: if own(uid) && exact(['groupId']) && request.resource.data.groupId==g && (groupOwner(g) || getAfter(/databases/$(database)/documents/v6Groups/$(g)/members/$(uid)).data.addedAt is timestamp);
+    allow delete: if own(uid) || groupOwner(g);
+  }
+  match /v63FriendInvites/{id} {
+    function participant(){return resource.data.owner==request.auth.uid || resource.data.acceptedBy==request.auth.uid;}
+    allow get: if allowed() && (participant() || (resource.data.acceptedBy=='' && resource.data.expiresAt>request.time));
+    allow list: if allowed() && request.query.limit<=50 && participant();
+    allow create: if allowed() && exact(['owner','ownerName','acceptedBy','acceptedName','createdAt','expiresAt']) && request.resource.data.owner==request.auth.uid && txt(request.resource.data.ownerName,80) && request.resource.data.acceptedBy=='' && request.resource.data.acceptedName=='' && request.resource.data.createdAt==request.time && request.resource.data.expiresAt is timestamp && request.resource.data.expiresAt>request.time && request.resource.data.expiresAt<=request.time+duration.value(8,'d');
+    allow update: if allowed() && resource.data.owner!=request.auth.uid && resource.data.acceptedBy=='' && resource.data.expiresAt>request.time && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['acceptedBy','acceptedName']) && request.resource.data.acceptedBy==request.auth.uid && txt(request.resource.data.acceptedName,80);
+    allow delete: if allowed() && participant();
   }
   match /v6Publications/{id} {
     allow get: if canRead(resource.data) || admin();
     allow list: if request.query.limit<=50 && canList(resource.data);
     allow create: if allowed() && exact(['owner','name','version','provenance','visibility','groupId','payload','createdAt']) && request.resource.data.owner==request.auth.uid && txt(request.resource.data.name,120) && request.resource.data.version is int && request.resource.data.version>=1 && request.resource.data.provenance in ['ia','humaine','mixte','inconnue'] && request.resource.data.visibility in ['public','link','group'] && request.resource.data.groupId is string && (request.resource.data.visibility=='group' ? member(request.resource.data.groupId) : request.resource.data.groupId=='') && txt(request.resource.data.payload,650000) && request.resource.data.createdAt==request.time;
-    allow delete: if own(resource.data.owner) || admin();
+    allow delete: if own(resource.data.owner) || admin() || (resource.data.visibility=='group' && groupOwner(resource.data.groupId));
     match /ratings/{uid} {
       allow get: if own(uid) || admin();
       allow create,update: if own(uid) && publicationReadable(id) && exact(['rating','updatedAt']) && request.resource.data.rating is int && request.resource.data.rating>=1 && request.resource.data.rating<=5 && request.resource.data.updatedAt==request.time;

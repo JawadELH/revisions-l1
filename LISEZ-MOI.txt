@@ -1,58 +1,29 @@
-RÉVISIONS STUDIO — VERSION 6.1
-Guide de mise à jour et de mise en service
-===========================================
+RÉVISIONS STUDIO — 6.3
+======================
+Interface responsive et collaboration
 
-Projet existant : revisions-app-ecdf6
-Dépôt : jawadelh/revisions-l1
-Adresse : https://jawadelh.github.io/revisions-l1/
-Cette version conserve le forfait Spark et les 256 questions. Elle est destinée au lancement restreint après validation sur le projet réel, pas à une ouverture sans contrôle au public. La configuration Firebase Web est déjà renseignée. Les tests réseau réels et Safari restent à faire (voir TESTS.md).
+DÉPLOIEMENT SUR LE DÉPÔT EXISTANT
+1. Avant mise à jour, sauvegarder les historiques sur chaque appareil (Profil et sauvegarde > Exporter la sauvegarde) et télécharger le dépôt actuel en ZIP. Ne pas supprimer le dépôt, ni les collections Firebase, ni les données Safari/Chrome.
+2. Dans Firebase > Firestore > Règles, conserver une copie des règles actuelles, puis publier le contenu INTÉGRAL de firestore.rules. Si Firebase refuse la compilation, ne pas déployer le code 6.3 : conserver la version précédente et corriger l'erreur.
+3. Vérifier Firebase Authentication : Google et E-mail/Mot de passe activés, domaine jawadelh.github.io autorisé. Le fichier firebase-config.js contient déjà la configuration publique du projet revisions-app-ecdf6. Aucun secret serveur ni service account ne doit être publié.
+4. Décompresser le ZIP. Dans le dépôt jawadelh/revisions-l1, ajouter/remplacer les fichiers du dossier revisions-studio-6.3 à la racine (pas le dossier lui-même). Le fichier index.html doit rester à la racine. Commit conseillé : Release 6.3 — responsive workspace and collaboration. Attendre la fin de la publication GitHub Pages et actualiser la page. Vérifier le pied de page « Version 6.3 ».
+5. Tester avec deux comptes distincts avant diffusion. Si un problème apparaît, restaurer le commit précédent et, si nécessaire, les règles sauvegardées. Les nouveaux documents restent dans Firestore ; ne rien supprimer à l'aveugle.
 
-1. AVANT LA MISE À JOUR
-- Sur chaque appareil utilisé, terminer les examens en cours, puis ouvrir Profil et sauvegarde > Exporter mon historique. Garder les fichiers JSON privés, hors GitHub.
-- Télécharger le ZIP du dépôt actuel et noter le commit. Copier les anciennes règles Firestore dans un fichier de sauvegarde.
-- Ne pas effacer les données du navigateur, ni supprimer la PWA ou les collections. Les clés locales revisions-v6:<UID>, revisions-v6:guest et revision-l1-v1 sont conservées.
-- Conserver Google et e-mail dans Authentication, le domaine jawadelh.github.io, ainsi que les documents allowedUsers et v6Admins existants.
+ACCÈS ET RÔLES
+- La page de connexion est obligatoire. Google ou e-mail/mot de passe. Les nouveaux comptes e-mail doivent confirmer leur adresse avant d'accéder à l'espace. Une nouvelle vérification serveur est nécessaire après ouverture ; hors connexion, l'espace ne s'ouvre pas si l'autorisation ne peut être vérifiée.
+- IMPORTANT : nouvelle politique d'accès. Un compte avec adresse vérifiée peut accéder sans inscription manuelle dans allowedUsers. Un document allowedUsers/UID avec enabled=true conserve l'accès des comptes précédemment autorisés ; enabled=false le bloque. Pour une diffusion strictement sur invitation, il faudra rétablir une politique d'admission dédiée dans les règles et l'interface.
+- Administrateur de la plateforme : seul un UID présent dans v6Admins avec enabled (boolean) = true ET ayant accès au service dispose des outils de modération et de qualification. Les comptes normaux ne peuvent pas créer ces documents depuis l'application.
+- Administrateur de groupe : tout utilisateur qui crée un groupe en devient propriétaire. Il peut créer/révoquer des liens, retirer des membres et retirer des publications de son groupe. Les membres peuvent publier des modules et quitter le groupe. Ils ne peuvent pas administrer la plateforme ni consulter les historiques des autres. Un propriétaire ne peut pas quitter son propre groupe (transfert/suppression à développer).
+- Les invitations de groupe sont des liens transmissibles valides 7 jours, révocables par leur propriétaire. Un membre retiré peut revenir si un lien valide circule ; révoquer les liens si nécessaire. Les invitations d'amis sont à usage unique et valides 7 jours ; les deux comptes retrouvent le contact après acceptation. Les noms affichés, mais pas les adresses e-mail, sont présentés aux contacts.
 
-2. DÉPLOIEMENT (MÊME INFRASTRUCTURE)
-- Firebase > Firestore > Règles : copier intégralement le fichier firestore.rules du ZIP et publier. Cette mise à jour est nécessaire même si les règles V6.0.1 ont déjà été installées : elle autorise notamment la lecture de sa propre autorisation et de son propre statut administrateur, mais jamais leur modification par un utilisateur. Le chemin V2 est conservé.
-- GitHub > dépôt revisions-l1 > Add file > Upload files : importer les 19 fichiers à la racine du dossier revisions-studio-6.1, pas le ZIP lui-même. Remplacer les fichiers homonymes, commit sur main. Ne pas importer de sauvegarde ni de justificatif.
-- GitHub Pages reste sur main / (root). Lorsque le déploiement est réussi, actualiser la page, fermer et rouvrir si nécessaire. Vérifier « Version 6.1 » dans le pied de page. Ne pas effacer les données du site.
-- Ne pas créer un nouveau projet Firebase. Ne pas activer de facturation pour ce déploiement.
+RÉVISIONS ET DONNÉES
+- L'accueil d'un nouveau compte ne contient aucune matière imposée. Dans Mes modules > Découvrir les modules d'exemple, on peut afficher Droit et Macroéconomie. Les 256 questions intégrées ont leurs identifiants d'origine. Si la progression correspondante est détectée, le module apparaît automatiquement.
+- La 6.3 reprend la clé de stockage par compte de la V6. Aucune suppression des historiques V1/V2/V6. Pour V1/V2, ouvrir Mon profil > Migration & confidentialité et importer les anciennes données du bon compte. Faire la même chose sur les deux appareils si nécessaire, puis activer Synchroniser. Les examens en cours des anciennes versions ne sont pas migrés.
+- Les modules personnels sont privés tant qu'ils ne sont pas partagés. Une publication est une copie figée ; retirer une publication ne supprime pas les copies déjà importées. Les groupes et amis ne donnent pas accès aux résultats personnels.
+- La synchronisation personnelle reste activable depuis le profil. Les groupes et invitations sont des données cloud indépendantes de cette préférence.
+- GitHub Pages est un hébergement statique public : la page de connexion masque l'interface, pas les fichiers HTML/JS ou les banques d'exemple incluses dans le code. Ne pas publier de documents de cours originaux, de sauvegardes personnelles ou de secrets. Les données privées Firestore doivent être protégées par les règles serveur.
 
-3. COMPTES ET DROITS
-- Connecter le compte Google à l'application ; son UID apparaît dans Firebase > Authentication > Utilisateurs. Pour l'authentification par e-mail, l'administrateur crée le compte dans Authentication si nécessaire. Le bouton Mot de passe oublié permet la récupération par e-mail. La connexion seule ne suffit pas pour accéder au cloud.
-- Pour chaque compte autorisé, Firestore > Données : collection allowedUsers, document dont l'ID est exactement l'UID, champ enabled de type boolean = true. Pour l'administrateur uniquement : même structure dans v6Admins. Les utilisateurs ne peuvent pas écrire dans ces collections. Le bouton Synchroniser permet de revérifier une nouvelle autorisation.
-- Après une première synchronisation confirmée, la préférence est mémorisée par compte et appareil. Les changements de progression déclenchent une synchronisation différée ; une reprise est tentée à la réouverture et au retour au premier plan. La synchronisation n'est pas instantanée ni garantie hors connexion. Un clic sur Synchroniser force une vérification.
-- Les sessions en cours restent sur l'appareil. Les profils et cartes ont une stratégie de dernière modification ; les nouvelles tentatives sont immuables et fusionnées par identifiant. Les anciens compteurs agrégés sont fusionnés par maximum et peuvent être sous-estimés. Le moteur relit les collections au cours d'une synchronisation : surveiller les quotas avant une montée en charge.
-
-4. HISTORIQUE EXISTANT
-- Si la V6.0.1 est déjà utilisée, son historique du même compte est lu directement. Pas de nouvelle migration nécessaire.
-- Si des données V1/V2 restent à importer : se connecter au bon compte, ouvrir Profil et sauvegarde, puis utiliser Importer depuis V1/V2 sur cet appareil, Importer la sauvegarde Firebase V2 de mon compte, ou le fichier JSON sauvegardé. Les anciennes données restent intactes. Les nouveaux exports sont associés à leur UID ; l'import d'un ancien espace local non associé nécessite une confirmation de propriété et lie cet espace au compte destinataire dans ce navigateur. Un fichier V1/V2 sans propriétaire explicite doit rester sur un appareil personnel de confiance.
-- Vérifier les résultats, puis cliquer sur Synchroniser. Répéter sur l'autre appareil, puis resynchroniser le premier. Exporter une nouvelle sauvegarde V6.1.
-- Retour arrière : réimporter les anciens fichiers du dépôt ou restaurer le commit précédent. Les nouvelles règles conservent les chemins V2/V6. Les données de la V6 ne sont pas automatiquement rétroconverties en V2. Ne supprimer aucune collection. Garder les exports.
-
-5. FONCTIONNALITÉS ET UTILISATION
-- Tableau de bord, QCM, examens blancs, corrections, historique, erreurs. Droit : 74 questions/40 min, 54 min tiers temps et pas de retour. Macro : 30 min, nombre réglable et retour autorisé pour cet entraînement (modalités non communiquées par l'enseignant). Les 256 questions et leurs identifiants sont inchangés.
-- Flashcards dédiées lorsqu'un module en contient, sinon dérivées des questions ; feuille blanche, auto-explication, associations, schémas/cartes conceptuelles à compléter et exercices progressifs. Les activités dérivées sont signalées ; elles ne constituent pas une carte complète du cours. Les réponses ouvertes sont auto-évaluées.
-- Planning, répétition espacée, FSRS via ts-fsrs 5.4.2 si accessible et compatible, repli par paliers en cas d'échec. Pas de notification push distante ; rappels au format ICS à importer dans le calendrier.
-- Kit IA, prompt à copier, exemple JSON, schéma, modèle XLSX. Import/export XLSX avec SheetJS 0.20.3 en ligne. Contrôle de la structure du ZIP et des tailles déclarées avant lecture ; rejet des macros, liens externes et formules. Ces contrôles ne sont pas une analyse antivirus. N'importer que des fichiers fiables. Le JSON reste utilisable hors ligne. Maximum 1,5 Mo de fichier, 650 Ko par module, 1000 questions et 1000 ressources. Pas de vérification automatique de la vérité des réponses.
-- Éditeur JSON, version par copie indépendante ; export et import, partage par lien/code, bibliothèque accessible aux comptes autorisés, liste de ses publications, groupes enregistrés, gestion des membres par UID, favoris, avis individuels et signalements. Les copies importées ne peuvent pas être révoquées. La bibliothèque et les requêtes ont des limites (50 publications par liste, 100 membres affichés). Les droits sont contrôlés par les règles Firestore, pas uniquement par l'interface.
-- Demande de qualification, suivi de la demande, décision administrateur, qualification vérifiée et relecture de publication. Une qualification active par compte ; vérification indépendante par administrateur, pas nécessairement expert. L'origine IA/humaine est déclarative. Aucune attribution automatique.
-- L'aide intégrée explique les fonctionnalités et la confidentialité. L'application n'envoie pas de documents de cours à une IA. Les deux banques d'origine sont publiques sur GitHub.
-
-6. PROTECTION ET LIMITES
-- App Check : le code permet désormais une configuration optionnelle de reCAPTCHA Enterprise. La clé publique de site APP_CHECK_SITE_KEY reste vide. Si tu décides de le configurer, inscrire l'application Web auprès d'App Check, créer/configurer la clé et le domaine selon la documentation Firebase, renseigner la clé publique, publier le client, vérifier les métriques et les appareils, puis seulement activer l'application forcée sur les services concernés. Ne jamais coller une clé privée ni un jeton de debug dans GitHub. Vérifier les coûts/quotas du fournisseur. App Check ne remplace ni Authentication ni les règles Firestore.
-- Justificatifs : ENABLE_PROOF_UPLOAD=false. Le stockage de vrais justificatifs nécessite Blaze, règles Storage, gestion des accès et de la conservation, contrôle de fichiers malveillants et vérification humaine. Ne pas recevoir de documents sensibles via GitHub ou dans les modules. Le statut de certification ne doit être accordé qu'après contrôle réel, même si ce contrôle est organisé séparément.
-- La communauté reste limitée aux comptes autorisés. Pour une ouverture publique : tests des règles avec émulateur et deux comptes, App Check, revue des dépendances, modération, sauvegardes, politique de confidentialité et de conservation adaptée, suppression de compte et de données, maîtrise des quotas. Il reste à développer les notifications push, abonnements aux mises à jour, rôles contributeurs, invitations automatiques, certification multiple avec expiration, réputation avancée, revue multi-experts et suppression automatisée des données.
-- Pas de promesse de gratuité à toute échelle. Aucune collecte de justificatifs n'est activée par ce ZIP.
-
-7. RECETTE
-Lire TESTS.md. En particulier, valider la vraie connexion Google, les droits avec deux comptes, la synchronisation Mac/iPhone, les tests de sécurité des groupes, les imports Excel et l'installation PWA. La vérification locale ne remplace pas ces tests. Si un test échoue, ne pas élargir l'accès ; conserver la sauvegarde et corriger avant publication publique.
-
-Documentation :
-https://firebase.google.com/docs/firestore/security/rules-conditions
-https://firebase.google.com/docs/firestore/security/rules-query
-https://firebase.google.com/docs/app-check/web/recaptcha-enterprise-provider
-https://firebase.google.com/docs/storage/faqs-storage-changes-announced-sept-2024
-https://open-spaced-repetition.github.io/ts-fsrs/
-https://docs.sheetjs.com/docs/getting-started/installation/standalone/
+LIMITES AVANT DIFFUSION PUBLIQUE
+- Les tests locaux utilisent un SDK Firebase simulé. Ils ne valident pas la compilation des règles Firestore ni la sécurité réelle du backend. Suivre TESTS.md avec deux comptes et des données fictives.
+- L'envoi de justificatifs reste désactivé. Ne jamais valider une qualification sans avoir contrôlé une preuve par un canal sécurisé. Les notifications push, le transfert de propriété et la suppression automatisée des comptes ne sont pas implémentés. La recherche communautaire porte sur les 50 publications chargées, pas sur un index global. Les bibliothèques externes Excel et FSRS et Safari iPhone restent à valider en conditions réelles.
+- Le forfait Spark a des quotas ; ouvrir les inscriptions augmente la consommation potentielle et le risque d'abus. Avant de promouvoir le site publiquement : vérifier App Check et les quotas, la politique de confidentialité et de modération, les procédures de suppression des données et la validité des règles.
