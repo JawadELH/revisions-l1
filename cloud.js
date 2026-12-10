@@ -56,7 +56,7 @@ function communityMethods(){return {
  async report(id,text){assert(allowedId(id),'Code invalide.');await write(['v6Reports',id6()],{owner:requireUser(),publication:id,text:validText(text,1000),status:'pending',createdAt:timestamp()});},
  async remove(id){await api.deleteDoc(path('v6Publications',id));},
  async createGroup(name){let id=id6();await write(['v6Groups',id],{owner:requireUser(),name:validText(name,120),createdAt:timestamp()});return id;},
- async group(id){assert(allowedId(id),'ID invalide.');const g=await read('v6Groups',id);assert(g,'Groupe introuvable.');return g;},
+ async group(id){assert(allowedId(id),'ID invalide.');const g=await read('v6Groups',id);assert(g,'Groupe introuvable.');return {...g,id};},
  async groupLibrary(id){return rows(api.query(col('v6Publications'),api.where('visibility','==','group'),api.where('groupId','==',id),api.limit(50)));},
  async members(id){assert(allowedId(id),'ID invalide.');return rows(api.query(col('v6Groups',id,'members'),api.limit(100)));},
  async member(id,uid,add){assert(allowedId(id)&&allowedId(uid),'ID invalide.');if(add)await write(['v6Groups',id,'members',uid],{addedAt:timestamp()});else await api.deleteDoc(path('v6Groups',id,'members',uid));},
