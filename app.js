@@ -3,7 +3,7 @@ const BANK=window.BANK, root=document.getElementById('app');
 const LABEL={droit:'Droit',macro:'Macroéconomie'}, TYPES={S:'Choix unique',M:'Choix multiples',F:'Vrai / Faux',W:'Un mot à compléter'};
 let KEY='revisions-v6:guest'; let memory={records:{},history:[],session:null};let storageOK=true;
 // L’ancien espace invité reste sur l’appareil pour migration explicite ; ne pas le charger avant connexion.
-function initMemory(){memory.moduleStates??={};memory.modules??={};memory.cards??={};memory.profile??={};memory.events??={};memory.baseline??=JSON.parse(JSON.stringify(memory.records||{}));memory.practice??={};}initMemory();
+function initMemory(){memory.questionNotes8??={};memory.moduleStates??={};memory.modules??={};memory.cards??={};memory.profile??={};memory.events??={};memory.baseline??=JSON.parse(JSON.stringify(memory.records||{}));memory.practice??={};}initMemory();
 const MOD={droit:{name:'Droit',minutes:40,examCount:74,extra:54,back:false,provenance:'ia'},macro:{name:'Macroéconomie',minutes:30,examCount:null,back:true,provenance:'ia'}};
 const BASE_IDS=Object.keys(MOD);
 function visibleModuleIds(){return Object.keys(MOD).filter(id=>!moduleHidden71(id)).filter(id=>memory.moduleStates?.[id]?.state==='active'||!BASE_IDS.includes(id)||memory.profile.showExamples===true||(Array.isArray(memory.profile.examples64)&&memory.profile.examples64.includes(id))||all(id).some(q=>memory.records[q.id]||memory.cards[q.id])||memory.history.some(h=>h.subject===id)||session?.subject===id);}

@@ -1,32 +1,28 @@
-# Révisions Studio 7.0 — recette de livraison
+# Révisions Studio 8.0 — Bêta de consolidation
 
-## Tests effectués pour cette version
-- Analyse syntaxique Node.js de tous les scripts, y compris cloud.js en mode module.
-- Contrôle des ressources précachées : toutes les entrées du service worker sont présentes, versions et nom du cache actualisés.
-- Identité octet pour octet avec la 6.6 : data.js, droit-module.json, macro-module.json, firestore.rules, firebase-config.js, cloud.js et realtime.js. Les 256 questions d’origine, les identifiants historiques et les règles de sécurité sont conservés.
-- Chromium / Playwright, avec authentification, stockage local et API Firebase simulés : verrouillage avant connexion ; import des modules originaux sans doublon ; création manuelle ; recherche locale ; ouverture de la boîte de dialogue Ajouter ; accès direct au quiz court (10 questions, ou moins si le module est petit) ; pause et reprise ; examen de droit (74 questions, 40 min / tiers temps 54 min, sans bouton précédent) ; macroéconomie 30 min ; planning multi-modules ; flashcards et résultat ; création et publication volontaire d’un score de défi ; partage par groupe ; paramètres repliés ; aucun débordement horizontal constaté sur l’accueil à 390 et 320 px ; aucune erreur JavaScript dans les parcours concluants.
-- Deux pages Chromium indépendantes : création et transmission simulée d’un défi, événement cache/serveur, badge de notification, ouverture du défi, publication volontaire d’un score et actualisation du classement sans rechargement. Interruption et reprise des abonnements selon la visibilité, arrêt à la déconnexion. Tests simulés, pas un serveur Firebase réel.
+## Périmètre et contrôles réellement exécutés
 
-## Limites de validation
-- Les tests navigateur ont assemblé les scripts localement. Pas de test Firebase réel, pas de test des règles dans un émulateur, pas de test Safari/iOS, pas de validation du service worker en conditions HTTP réelles. Excel et FSRS ne sont pas revalidés dans cette livraison. Le déploiement GitHub n’a pas été réalisé par l’assistant.
-- Les règles, le modèle de données et la synchronisation sont inchangés. Le code de synchronisation reste distinct de la collaboration en direct, et doit être testé avec deux appareils physiques. Les abonnements de défis sont limités à 8 groupes dans la cloche ; pas de push lorsque l’application est fermée. Les scores sont déclaratifs. Justificatifs désactivés ; pas de paiement ni abonnement.
-- Spark sans facturation ; quotas et disponibilité à surveiller. Ce paquet améliore l’expérience du pilote et ne constitue pas une garantie de sécurité ni une autorisation de commercialisation. Pour vendre un SaaS, changer d’hébergement : GitHub Pages n’autorise pas cet usage. Voir LISEZ-MOI.txt.
+Base : archive V7.1, avec les fichiers originaux de droit et de macroéconomie et les 15 JSON du catalogue. Comparaison binaire (`cmp`) : data.js, droit-module.json, macro-module.json, firestore.rules, storage.rules et firebase-config.js sont identiques à V7.1. Les 256 questions d'origine ne sont pas modifiées. L'index du catalogue comporte 15 banques et 4 450 questions. Aucun changement de plan Firebase ni de configuration distante.
 
-## Recette sur le projet existant
-1. Exporter les sauvegardes des appareils et conserver une copie du dépôt. Vérifier Spark et les règles Firestore 6.4.
-2. Importer à la racine du dépôt les fichiers du ZIP. Commit ; vérifier Pages et la version 7.0. Ne pas effacer le stockage.
-3. Vérifier connexion, historique, quiz, planning, import JSON et XLSX, synchronisation Mac/iPhone. Tester FSRS et PWA Safari.
-4. Deux comptes distincts, même groupe : créer un défi chez le propriétaire ; vérifier la cloche et la liste du membre sans recharger ; publier un score, vérifier le classement côté propriétaire ; tester retrait, déconnexion et accès refusé pour un non-membre. Vérifier l’utilisation Firestore.
-5. Avant lancement large : règles dans l’émulateur, App Check, limites d’abus, confidentialité, droits des contenus, modération, suppression des comptes et migration vers un hébergement compatible avec l’usage commercial.
+- Node.js : analyse syntaxique de tous les scripts, y compris cloud.js en module ES. Vérification des chemins précachés dans le service worker.
+- Chromium/Playwright : HTML, CSS et scripts applicatifs réels injectés dans une page ; Auth, API Firebase, chargement des JSON statiques et adaptateur de persistance IndexedDB simulés. Le navigateur de cet environnement refuse la navigation HTTP/HTTPS locale (ERR_BLOCKED_BY_ADMINISTRATOR). Le test n'est donc pas une validation native d'IndexedDB, de la PWA ou du réseau.
+- Migration simulée d'une ancienne sauvegarde V7.1 : pseudonyme conservé, ancienne copie LocalStorage inchangée, nouveaux imports écrits dans le nouvel adaptateur, changement de compte puis retour avec données distinctes.
+- Catalogue : recherche, sélection des 15 modules, prévisualisation, validation et import des 15 fichiers réels. Import du véritable ZIP de 15 modules avec DecompressionStream natif et CRC32 ; détection des doublons ; rejet d'un ZIP invalide.
+- Corbeille : retrait et restauration d'un module ; conservation de la bibliothèque après changement de compte.
+- Séance ciblée : dix cartes distinctes, affichage de la réponse, quatre niveaux d'auto-évaluation. Le moteur FSRS distant n'a pas été revalidé.
+- Notes et favoris : ajout en quiz libre, consultation dans la bibliothèque. Éditeur de question : nouvelle version importée, question modifiée présente et original conservé. Pas d'outil de note dans un examen.
+- Progression : affichage de l'activité et des accomplissements ; quatre onglets ; aucune largeur excédentaire constatée sur l'accueil à 320, 390 et 1280 px.
+- Banques originales : import avec identifiants droit et macro ; examen droit 74 questions, 40 min, pas de retour arrière ; macro 30 min. Les résultats restent attachés aux identifiants existants. Le tiers-temps est resté disponible dans le formulaire, sa durée n'a pas été mesurée dans ce test.
+- Deux pages Chromium avec comptes et API simulés : création d'un défi, réception après événement cache puis serveur, cloche, ouverture, score volontaire, classement actualisé, suspension/reprise des abonnements selon visibilité et arrêt à la déconnexion.
+- Node.js avec API Firestore simulée : premier pull complet de sept collections ; requêtes delta par updatedAt ; note synchronisable sous document profile/note_<qid> ; nouvelle carte écrite ; carte distante plus récente retenue ; synchronisation manuelle complète.
+- Aucune erreur JavaScript dans ces parcours concluants. Un premier test a été corrigé parce qu'il cliquait sur un onglet mobile masqué après redimensionnement vers ordinateur.
 
-## 7.1 – tests de cette livraison
-- Vérification syntaxique Node de tous les scripts (cloud.js en module ES).
-- Chromium via injection HTML/CSS/JS avec authentification et stockage local simulés (navigation HTTP/fichier bloquée par l'environnement).
-- Guide en quatre étapes et non-réapparition après confirmation : OK.
-- Import groupé du catalogue réel : 15 modules validés et importés, 2 927 944 caractères sérialisés au total (stockage simulé, pas un test de quota réel).
-- Réimport de deux fichiers identiques : ignorés. JSON invalide : signalé, confirmation désactivée.
-- Suppression logique d'un module et restauration : OK. Ancien état reçu ignoré, restauration plus récente acceptée : OK.
-- Réimport des banques originales droit et macro : réactivation des identifiants droit/macro ; aucun doublon.
-- Aucune erreur JavaScript dans ces parcours.
-- Règles Firestore, configuration Firebase et data.js identiques à 7.0.
-- Non testé en conditions réelles : Firebase, authentification, quotas navigateur, synchronisation réseau, Excel CDN, service worker, Safari. Pas de suppression physique des documents ou de réinitialisation des résultats.
+## Limites / décisions à vérifier
+
+- IndexedDB : un instantané transactionnel par compte, pas encore un stockage granulaire par question. Migration de la copie LocalStorage sans la supprimer, verrouillage optimiste sur révision. Si un autre onglet modifie l'instantané, l'enregistrement est bloqué et l'utilisateur invité à exporter. Ne pas utiliser deux anciennes/nouvelles versions simultanément. Pas de test natif d'IndexedDB, de quota ou d'éviction sur Safari/Chrome.
+- Firestore : même schéma personnel et mêmes règles 6.4 ; les nouvelles notes sont de petits documents profile. Les contenus du catalogue sont statiques pour la découverte, mais les modules sélectionnés sont toujours stockés dans l'espace personnel et synchronisés en entier si la synchronisation est activée. La réduction des lectures delta dépend des index et du volume ; aucun benchmark réel. Les conflits immuables sont conservateurs et la fusion profil reste horodatée. La synchronisation réelle, les courses entre appareils et les règles doivent être vérifiées sur un projet de test et un émulateur.
+- L'import ZIP accepte les archives standard non chiffrées, méthodes stockée ou deflate, 30 fichiers / 15 Mo décompressés, contrôles de taille et CRC. Les navigateurs sans DecompressionStream deflate-raw doivent décompresser manuellement. ZIP64 non pris en charge. Excel dépend toujours du CDN SheetJS, non revalidé.
+- Séance ciblée : algorithme local de priorisation (erreurs, cartes dues, nouveautés, consolidation), pas un moteur adaptatif validé scientifiquement. Les accomplissements reflètent l'activité, pas une certification. Les cartes de rappel peuvent utiliser le moteur FSRS ou les paliers existants ; non revalidés ici.
+- Les contenus du catalogue sont générés avec IA, avec variantes et références thématiques ; pas de relecture experte individuelle. L'éditeur crée une nouvelle version avec nouveaux identifiants, sans transférer l'historique à la nouvelle copie. Les ressources d'une question corrigée doivent être relues.
+- La suppression physique des modules et du compte, la réinitialisation synchronisée, la protection contre les abus, la modération avancée, les vérifications RGPD, l'accessibilité complète, les scores anti-triche, la notification push et la PWA réelle ne sont pas finalisés. La cloche reste limitée à huit groupes suivis. Pas de service payant ni de paiement intégré.
+- Cette bêta n'est pas la V9.0 commercial-ready. Ne pas déployer sur le compte principal sans sauvegarde et recette préalable. Le paquet n'a pas été publié sur GitHub ou Firebase par l'assistant.
