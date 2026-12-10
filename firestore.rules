@@ -10,8 +10,11 @@ service cloud.firestore {
   function groupOwner(g){return allowed() && exists(/databases/$(database)/documents/v6Groups/$(g)) && get(/databases/$(database)/documents/v6Groups/$(g)).data.owner == request.auth.uid;}
   function member(g){return groupOwner(g) || (allowed() && exists(/databases/$(database)/documents/v6Groups/$(g)/members/$(request.auth.uid)));}
   function canRead(p){return allowed() && (p.owner==request.auth.uid || p.visibility=='public' || p.visibility=='link' || (p.visibility=='group' && member(p.groupId)));}
-  function canList(p){return allowed() && (p.visibility=='public' || (p.visibility=='group' && member(p.groupId)));}
+  function canList(p){return allowed() && (p.owner==request.auth.uid || p.visibility=='public' || (p.visibility=='group' && member(p.groupId)));}
   function publicationReadable(id){return exists(/databases/$(database)/documents/v6Publications/$(id)) && canRead(get(/databases/$(database)/documents/v6Publications/$(id)).data);}
+  // Un compte ne peut lire que sa propre autorisation, jamais la modifier.
+  match /allowedUsers/{uid} { allow get: if signed() && request.auth.uid==uid; }
+  match /v6Admins/{uid} { allow get: if own(uid); }
   // Compatibilité V2 : conserve les anciennes sauvegardes et les mêmes contrôles d’accès.
   match /users/{uid}/private/snapshot {
     allow read, delete: if own(uid);
@@ -51,7 +54,7 @@ service cloud.firestore {
   match /v6CertRequests/{id} {
     allow create: if allowed() && exact(['owner','kind','domain','title','proofPath','status','createdAt']) && request.resource.data.owner==request.auth.uid && request.resource.data.kind in ['Étudiant','Diplômé','Professionnel','Professionnel certifié','Enseignant','Enseignant habilité'] && txt(request.resource.data.domain,120) && txt(request.resource.data.title,200) && (request.resource.data.proofPath=='' || request.resource.data.proofPath=='v6Proofs/'+request.auth.uid+'/'+id) && request.resource.data.status=='pending' && request.resource.data.createdAt==request.time;
     allow get: if own(resource.data.owner) || admin();
-    allow list: if admin();
+    allow list: if admin() || (request.query.limit<=50 && own(resource.data.owner));
     allow update: if admin() && resource.data.status=='pending' && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status','decidedAt']) && request.resource.data.status in ['verified','rejected'] && request.resource.data.decidedAt==request.time;
   }
   match /v6Verified/{uid} {

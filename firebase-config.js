@@ -8,5 +8,9 @@ window.FIREBASE_CONFIG = {
   appId: "1:835140384882:web:83cb7ac2d594df5d51eaeb"
 };
 
-// Ne pas collecter de justificatifs dans ce pilote.
+// Ne pas collecter de justificatifs dans la configuration actuelle.
 window.ENABLE_PROOF_UPLOAD = false;
+
+// Optionnel : clé PUBLIQUE de site reCAPTCHA Enterprise, après inscription dans App Check.
+// Ne pas activer l’application forcée des contrôles avant la vérification des métriques.
+window.APP_CHECK_SITE_KEY = "";
