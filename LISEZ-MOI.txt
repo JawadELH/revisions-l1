@@ -1,3 +1,4 @@
-Révisions Studio 8.0 — bêta de consolidation.
-Lire GUIDE-PILOTE.md avant de mettre à jour. TESTS.md détaille les vérifications et leurs limites ; RECETTE-9.md liste les conditions restantes pour un lancement commercial.
-Tous les fichiers d'application sont à la racine de l'archive. Conserver le dossier catalogue/ intact. Ne pas activer la facturation Firebase ; règles et configuration inchangées par rapport à la V7.1. Ne pas effacer les sauvegardes locales.
+Révisions Studio 9.0 RC1 — version candidate au lancement
+Dézipper à la racine du dépôt de pilote. Garder catalogue/ intact.
+Avant publication : GUIDE-PILOTE.md ; tests : TESTS.md ; conditions de lancement : RECETTE-9.md.
+Firebase Spark, règles et configuration inchangées. Aucun service payant ajouté. Ne pas considérer les tests simulés comme une validation commerciale.

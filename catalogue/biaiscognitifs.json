@@ -1,0 +1,4168 @@
+{
+  "schemaVersion": 1,
+  "id": "mbiaiscognitifs",
+  "name": "Biais cognitifs",
+  "minutes": 30,
+  "examCount": 30,
+  "extra": 40,
+  "back": true,
+  "version": 1,
+  "lineage": "mbiaiscognitifs",
+  "provenance": "ia",
+  "description": "Heuristiques, biais de jugement, décision et cognition sociale. Séance standard proposée : 30 questions / 30 minutes. Contenu généré avec IA, à relire avant publication ; sources de référence et exemples pédagogiques originaux, sans validation indépendante.",
+  "sources": [
+    "https://dictionary.apa.org/",
+    "https://dictionary.apa.org/anchoring-bias",
+    "https://dictionary.apa.org/confirmation-bias",
+    "https://dictionary.apa.org/availability-heuristic",
+    "https://dictionary.apa.org/cognitive-dissonance"
+  ],
+  "questions": [
+    {
+      "id": "mbiaiscognitifs-q0190",
+      "chapter": "Jugements sociaux",
+      "concept": "Effet de corne",
+      "type": "F",
+      "q": "Vrai ou faux ? « Effet de corne » correspond à : Tendance à surestimer les dispositions personnelles et négliger la situation dans l'explication du comportement d'autrui.",
+      "exp": "Faux. Effet de corne désigne : Extension d'une impression négative à d'autres caractéristiques non établies.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0158",
+      "chapter": "Jugements sociaux",
+      "concept": "Biais de projection",
+      "type": "S",
+      "q": "Que désigne « Biais de projection » ?",
+      "exp": "Biais de projection : Tendance à projeter ses préférences ou états actuels sur d'autres personnes ou sur son futur.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Tendance à attribuer ses succès à soi-même et ses échecs à des causes externes",
+        "Tendance à projeter ses préférences ou états actuels sur d'autres personnes ou sur son futur",
+        "Acceptation d'une description vague et générale comme particulièrement personnelle",
+        "Modification d'un jugement ou comportement sous l'influence d'un groupe"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0087",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Effet de primauté",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Une première information sur une personne influence durablement son jugement.",
+      "exp": "Effet de primauté : Influence accrue des éléments présentés en premier sur certaines impressions ou certains souvenirs.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Biais rétrospectif",
+        "Effet de primauté",
+        "Dissonance cognitive",
+        "Effet de récence"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0004",
+      "chapter": "Jugements et probabilités",
+      "concept": "Biais de confirmation",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Biais de confirmation » ?",
+      "exp": "Biais de confirmation : Tendance à privilégier les éléments favorables à une croyance déjà formée. Exemple : Un lecteur ne consulte que les articles qui soutiennent son opinion initiale.",
+      "source": "https://dictionary.apa.org/confirmation-bias",
+      "options": [
+        "Une personne renonce à un bénéfice futur plus important pour un avantage immédiat.",
+        "Un lecteur ne consulte que les articles qui soutiennent son opinion initiale.",
+        "Une équipe prévoit un délai très court malgré des retards réguliers sur des projets similaires.",
+        "Une rumeur paraît plus plausible après avoir été lue plusieurs fois."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0148",
+      "chapter": "Jugements sociaux",
+      "concept": "Biais d'autorité",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Biais d'autorité » ?",
+      "exp": "Biais d'autorité : Tendance à accorder trop de poids à une affirmation en raison du statut de son émetteur. Exemple : Une information est acceptée uniquement parce qu'une personnalité prestigieuse l'affirme hors de son domaine.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Après cinq piles, un joueur pense que face doit nécessairement arriver bientôt.",
+        "Une équipe prévoit un délai très court malgré des retards réguliers sur des projets similaires.",
+        "Une personne demande plus pour vendre un objet que ce qu'elle aurait accepté de payer pour l'acquérir.",
+        "Une information est acceptée uniquement parce qu'une personnalité prestigieuse l'affirme hors de son domaine."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0005",
+      "chapter": "Jugements et probabilités",
+      "concept": "Ancrage",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Influence excessive d'une valeur initiale sur une estimation ultérieure.",
+      "exp": "Ancrage : Influence excessive d'une valeur initiale sur une estimation ultérieure.",
+      "source": "https://dictionary.apa.org/anchoring-bias",
+      "options": [
+        "Ancrage",
+        "Biais de confirmation",
+        "Heuristique de disponibilité",
+        "Négligence du taux de base"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0086",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Effet de primauté",
+      "type": "S",
+      "q": "Que désigne « Effet de primauté » ?",
+      "exp": "Effet de primauté : Influence accrue des éléments présentés en premier sur certaines impressions ou certains souvenirs.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Tendance possible à apprécier davantage un stimulus devenu familier par répétition",
+        "Influence accrue des éléments présentés en premier sur certaines impressions ou certains souvenirs",
+        "Augmentation de la crédibilité perçue d'une affirmation répétée, même sans nouvelle preuve",
+        "Poids disproportionné que peuvent prendre certaines informations négatives"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0165",
+      "chapter": "Jugements et probabilités",
+      "concept": "Négligence du taux de base",
+      "type": "F",
+      "q": "Vrai ou faux ? « Négligence du taux de base » correspond à : Sous-utilisation des fréquences préalables lors d'un jugement probabiliste.",
+      "exp": "Vrai. Sous-utilisation des fréquences préalables lors d'un jugement probabiliste.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0127",
+      "chapter": "Jugements sociaux",
+      "concept": "Biais d'autocomplaisance",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Une réussite est expliquée par son talent et un échec uniquement par la malchance.",
+      "exp": "Biais d'autocomplaisance : Tendance à attribuer ses succès à soi-même et ses échecs à des causes externes.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Effet de faux consensus",
+        "Biais d'autocomplaisance",
+        "Biais d'autorité",
+        "Erreur fondamentale d'attribution"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0064",
+      "chapter": "Choix et évaluation",
+      "concept": "Biais du coût irrécupérable",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Biais du coût irrécupérable » ?",
+      "exp": "Biais du coût irrécupérable : Prise en compte de coûts passés impossibles à récupérer dans une décision qui devrait porter sur les coûts et bénéfices futurs. Exemple : Un projet est maintenu uniquement parce qu'une somme importante a déjà été dépensée.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Un portrait de personnalité applicable à beaucoup de gens semble décrire précisément son lecteur.",
+        "Une personne voit une stratégie cachée dans une série de lancers indépendants.",
+        "Un projet est maintenu uniquement parce qu'une somme importante a déjà été dépensée.",
+        "Un comité tait les objections pour préserver une apparente unanimité."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0111",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Dissonance cognitive",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Après une action contraire à ses valeurs, une personne cherche à justifier son choix.",
+      "exp": "Dissonance cognitive : Tension pouvant résulter de cognitions ou comportements incompatibles.",
+      "source": "https://dictionary.apa.org/cognitive-dissonance",
+      "options": [
+        "Dissonance cognitive",
+        "Effet de simple exposition",
+        "Effet de récence",
+        "Effet de vérité illusoire"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0153",
+      "chapter": "Jugements sociaux",
+      "concept": "Effet du témoin",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Réduction possible de la probabilité d'intervention individuelle lorsque d'autres témoins sont présents.",
+      "exp": "Effet du témoin : Réduction possible de la probabilité d'intervention individuelle lorsque d'autres témoins sont présents.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Biais d'autocomplaisance",
+        "Effet de corne",
+        "Effet de faux consensus",
+        "Effet du témoin"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0140",
+      "chapter": "Jugements sociaux",
+      "concept": "Conformisme",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Conformisme » ?",
+      "exp": "Conformisme : Modification d'un jugement ou comportement sous l'influence d'un groupe. Exemple : Un membre adopte l'avis majoritaire malgré ses réserves initiales.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Un test positif est interprété sans considérer la rareté initiale de l'événement.",
+        "Les derniers mots d'une liste sont souvent plus faciles à rappeler immédiatement.",
+        "Un membre adopte l'avis majoritaire malgré ses réserves initiales.",
+        "Après une action contraire à ses valeurs, une personne cherche à justifier son choix."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0113",
+      "chapter": "Jugements sociaux",
+      "concept": "Effet de halo",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Extension d'une impression positive globale ou d'une qualité à d'autres caractéristiques non établies.",
+      "exp": "Effet de halo : Extension d'une impression positive globale ou d'une qualité à d'autres caractéristiques non établies.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Biais de projection",
+        "Effet du témoin",
+        "Conformisme",
+        "Effet de halo"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0141",
+      "chapter": "Jugements sociaux",
+      "concept": "Pensée de groupe",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Dynamique collective où la recherche d'accord peut empêcher l'examen critique des alternatives.",
+      "exp": "Pensée de groupe : Dynamique collective où la recherche d'accord peut empêcher l'examen critique des alternatives.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Biais d'autorité",
+        "Effet Barnum",
+        "Erreur fondamentale d'attribution",
+        "Pensée de groupe"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0082",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Biais rétrospectif",
+      "type": "S",
+      "q": "Que désigne « Biais rétrospectif » ?",
+      "exp": "Biais rétrospectif : Tendance à considérer un événement connu après coup comme plus prévisible qu'il ne l'était.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Tendance possible à apprécier davantage un stimulus devenu familier par répétition",
+        "Évaluation d'une décision principalement d'après son résultat connu plutôt que les informations disponibles au moment du choix",
+        "Tension pouvant résulter de cognitions ou comportements incompatibles",
+        "Tendance à considérer un événement connu après coup comme plus prévisible qu'il ne l'était"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0198",
+      "chapter": "Jugements sociaux",
+      "concept": "Effet Barnum",
+      "type": "F",
+      "q": "Vrai ou faux ? « Effet Barnum » correspond à : Surestimation du degré auquel les autres partagent nos opinions ou comportements.",
+      "exp": "Faux. Effet Barnum désigne : Acceptation d'une description vague et générale comme particulièrement personnelle.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0007",
+      "chapter": "Jugements et probabilités",
+      "concept": "Ancrage",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Un premier prix affiché influence le montant qu'un acheteur juge raisonnable.",
+      "exp": "Ancrage : Influence excessive d'une valeur initiale sur une estimation ultérieure.",
+      "source": "https://dictionary.apa.org/anchoring-bias",
+      "options": [
+        "Ancrage",
+        "Biais de confirmation",
+        "Négligence du taux de base",
+        "Biais de survie"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0095",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Effet de vérité illusoire",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Une rumeur paraît plus plausible après avoir été lue plusieurs fois.",
+      "exp": "Effet de vérité illusoire : Augmentation de la crédibilité perçue d'une affirmation répétée, même sans nouvelle preuve.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Effet de vérité illusoire",
+        "Effet de primauté",
+        "Effet de simple exposition",
+        "Biais de résultat"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0185",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Effet de simple exposition",
+      "type": "F",
+      "q": "Vrai ou faux ? « Effet de simple exposition » correspond à : Tendance possible à apprécier davantage un stimulus devenu familier par répétition.",
+      "exp": "Vrai. Tendance possible à apprécier davantage un stimulus devenu familier par répétition.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0015",
+      "chapter": "Jugements et probabilités",
+      "concept": "Heuristique de représentativité",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Une description de personnalité conduit à négliger la fréquence réelle des professions proposées.",
+      "exp": "Heuristique de représentativité : Jugement de probabilité fondé sur la ressemblance avec un prototype.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Heuristique de disponibilité",
+        "Biais de survie",
+        "Heuristique de représentativité",
+        "Erreur de conjonction"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0081",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Biais rétrospectif",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Tendance à considérer un événement connu après coup comme plus prévisible qu'il ne l'était.",
+      "exp": "Biais rétrospectif : Tendance à considérer un événement connu après coup comme plus prévisible qu'il ne l'était.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Dissonance cognitive",
+        "Effet de simple exposition",
+        "Effet de primauté",
+        "Biais rétrospectif"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0181",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Biais rétrospectif",
+      "type": "F",
+      "q": "Vrai ou faux ? « Biais rétrospectif » correspond à : Tendance à considérer un événement connu après coup comme plus prévisible qu'il ne l'était.",
+      "exp": "Vrai. Tendance à considérer un événement connu après coup comme plus prévisible qu'il ne l'était.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0194",
+      "chapter": "Jugements sociaux",
+      "concept": "Effet de faux consensus",
+      "type": "F",
+      "q": "Vrai ou faux ? « Effet de faux consensus » correspond à : Tendance à attribuer ses succès à soi-même et ses échecs à des causes externes.",
+      "exp": "Faux. Effet de faux consensus désigne : Surestimation du degré auquel les autres partagent nos opinions ou comportements.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0010",
+      "chapter": "Jugements et probabilités",
+      "concept": "Heuristique de disponibilité",
+      "type": "S",
+      "q": "Que désigne « Heuristique de disponibilité » ?",
+      "exp": "Heuristique de disponibilité : Estimation de fréquence ou probabilité à partir de la facilité de rappeler des exemples.",
+      "source": "https://dictionary.apa.org/availability-heuristic",
+      "options": [
+        "Analyse limitée aux cas qui ont franchi un filtre de sélection",
+        "Tendance à privilégier les éléments favorables à une croyance déjà formée",
+        "Croyance qu'une suite d'événements indépendants rend un résultat opposé plus probable",
+        "Estimation de fréquence ou probabilité à partir de la facilité de rappeler des exemples"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0091",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Effet de récence",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Les derniers mots d'une liste sont souvent plus faciles à rappeler immédiatement.",
+      "exp": "Effet de récence : Meilleure disponibilité de certains éléments présentés récemment.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Effet de vérité illusoire",
+        "Effet de récence",
+        "Dissonance cognitive",
+        "Effet de primauté"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0100",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Effet de simple exposition",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Effet de simple exposition » ?",
+      "exp": "Effet de simple exposition : Tendance possible à apprécier davantage un stimulus devenu familier par répétition. Exemple : Une mélodie initialement neutre devient plus agréable à force de l'entendre.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Une mélodie initialement neutre devient plus agréable à force de l'entendre.",
+        "Une information est acceptée uniquement parce qu'une personnalité prestigieuse l'affirme hors de son domaine.",
+        "Une description de personnalité conduit à négliger la fréquence réelle des professions proposées.",
+        "Une équipe prévoit un délai très court malgré des retards réguliers sur des projets similaires."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0003",
+      "chapter": "Jugements et probabilités",
+      "concept": "Biais de confirmation",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Un lecteur ne consulte que les articles qui soutiennent son opinion initiale.",
+      "exp": "Biais de confirmation : Tendance à privilégier les éléments favorables à une croyance déjà formée.",
+      "source": "https://dictionary.apa.org/confirmation-bias",
+      "options": [
+        "Erreur du joueur",
+        "Biais de confirmation",
+        "Heuristique de disponibilité",
+        "Illusion des séries"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0146",
+      "chapter": "Jugements sociaux",
+      "concept": "Biais d'autorité",
+      "type": "S",
+      "q": "Que désigne « Biais d'autorité » ?",
+      "exp": "Biais d'autorité : Tendance à accorder trop de poids à une affirmation en raison du statut de son émetteur.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Tendance à accorder trop de poids à une affirmation en raison du statut de son émetteur",
+        "Dynamique collective où la recherche d'accord peut empêcher l'examen critique des alternatives",
+        "Tendance à projeter ses préférences ou états actuels sur d'autres personnes ou sur son futur",
+        "Surestimation du degré auquel les autres partagent nos opinions ou comportements"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0155",
+      "chapter": "Jugements sociaux",
+      "concept": "Effet du témoin",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Dans une situation ambiguë, chacun attend que quelqu'un d'autre prenne l'initiative.",
+      "exp": "Effet du témoin : Réduction possible de la probabilité d'intervention individuelle lorsque d'autres témoins sont présents.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Effet du témoin",
+        "Biais d'endogroupe",
+        "Biais d'autocomplaisance",
+        "Erreur fondamentale d'attribution"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0012",
+      "chapter": "Jugements et probabilités",
+      "concept": "Heuristique de disponibilité",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Heuristique de disponibilité » ?",
+      "exp": "Heuristique de disponibilité : Estimation de fréquence ou probabilité à partir de la facilité de rappeler des exemples. Exemple : Après un reportage marquant, une personne surestime la fréquence de l'événement présenté.",
+      "source": "https://dictionary.apa.org/availability-heuristic",
+      "options": [
+        "Un produit semble peu cher juste après avoir vu un produit exceptionnellement coûteux.",
+        "Après un reportage marquant, une personne surestime la fréquence de l'événement présenté.",
+        "Un comité tait les objections pour préserver une apparente unanimité.",
+        "Les derniers mots d'une liste sont souvent plus faciles à rappeler immédiatement."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0161",
+      "chapter": "Jugements et probabilités",
+      "concept": "Biais de confirmation",
+      "type": "F",
+      "q": "Vrai ou faux ? « Biais de confirmation » correspond à : Tendance à privilégier les éléments favorables à une croyance déjà formée.",
+      "exp": "Vrai. Tendance à privilégier les éléments favorables à une croyance déjà formée.",
+      "source": "https://dictionary.apa.org/confirmation-bias",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0046",
+      "chapter": "Choix et évaluation",
+      "concept": "Effet de cadrage",
+      "type": "S",
+      "q": "Que désigne « Effet de cadrage » ?",
+      "exp": "Effet de cadrage : Modification d'une décision selon la présentation d'informations équivalentes.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Préférence pour la situation actuelle indépendamment des mérites des alternatives",
+        "Modification d'une décision selon la présentation d'informations équivalentes",
+        "Influence de l'option présélectionnée sur les décisions",
+        "Tendance à valoriser davantage un objet parce qu'on le possède"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0126",
+      "chapter": "Jugements sociaux",
+      "concept": "Biais d'autocomplaisance",
+      "type": "S",
+      "q": "Que désigne « Biais d'autocomplaisance » ?",
+      "exp": "Biais d'autocomplaisance : Tendance à attribuer ses succès à soi-même et ses échecs à des causes externes.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Tendance à projeter ses préférences ou états actuels sur d'autres personnes ou sur son futur",
+        "Acceptation d'une description vague et générale comme particulièrement personnelle",
+        "Réduction possible de la probabilité d'intervention individuelle lorsque d'autres témoins sont présents",
+        "Tendance à attribuer ses succès à soi-même et ses échecs à des causes externes"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0177",
+      "chapter": "Choix et évaluation",
+      "concept": "Biais du présent",
+      "type": "F",
+      "q": "Vrai ou faux ? « Biais du présent » correspond à : Préférence disproportionnée pour les récompenses immédiates par rapport aux récompenses différées.",
+      "exp": "Vrai. Préférence disproportionnée pour les récompenses immédiates par rapport aux récompenses différées.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0108",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Biais de résultat",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Biais de résultat » ?",
+      "exp": "Biais de résultat : Évaluation d'une décision principalement d'après son résultat connu plutôt que les informations disponibles au moment du choix. Exemple : Un pari chanceux est jugé excellent malgré un raisonnement initial faible.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Un projet est maintenu uniquement parce qu'une somme importante a déjà été dépensée.",
+        "Un portrait de personnalité applicable à beaucoup de gens semble décrire précisément son lecteur.",
+        "Une option présentée comme 90 % de succès est préférée à la même option décrite comme 10 % d'échec.",
+        "Un pari chanceux est jugé excellent malgré un raisonnement initial faible."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0145",
+      "chapter": "Jugements sociaux",
+      "concept": "Biais d'autorité",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Tendance à accorder trop de poids à une affirmation en raison du statut de son émetteur.",
+      "exp": "Biais d'autorité : Tendance à accorder trop de poids à une affirmation en raison du statut de son émetteur.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Biais d'autorité",
+        "Effet de halo",
+        "Biais de projection",
+        "Erreur fondamentale d'attribution"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0184",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Effet de vérité illusoire",
+      "type": "F",
+      "q": "Vrai ou faux ? « Effet de vérité illusoire » correspond à : Tension pouvant résulter de cognitions ou comportements incompatibles.",
+      "exp": "Faux. Effet de vérité illusoire désigne : Augmentation de la crédibilité perçue d'une affirmation répétée, même sans nouvelle preuve.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0011",
+      "chapter": "Jugements et probabilités",
+      "concept": "Heuristique de disponibilité",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Après un reportage marquant, une personne surestime la fréquence de l'événement présenté.",
+      "exp": "Heuristique de disponibilité : Estimation de fréquence ou probabilité à partir de la facilité de rappeler des exemples.",
+      "source": "https://dictionary.apa.org/availability-heuristic",
+      "options": [
+        "Excès de confiance",
+        "Heuristique de disponibilité",
+        "Ancrage",
+        "Erreur du joueur"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0169",
+      "chapter": "Jugements et probabilités",
+      "concept": "Biais de survie",
+      "type": "F",
+      "q": "Vrai ou faux ? « Biais de survie » correspond à : Analyse limitée aux cas qui ont franchi un filtre de sélection.",
+      "exp": "Vrai. Analyse limitée aux cas qui ont franchi un filtre de sélection.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0053",
+      "chapter": "Choix et évaluation",
+      "concept": "Biais de statu quo",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Préférence pour la situation actuelle indépendamment des mérites des alternatives.",
+      "exp": "Biais de statu quo : Préférence pour la situation actuelle indépendamment des mérites des alternatives.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Biais de statu quo",
+        "Biais d'optimisme",
+        "Erreur de planification",
+        "Effet de dotation"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0101",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Biais de négativité",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Poids disproportionné que peuvent prendre certaines informations négatives.",
+      "exp": "Biais de négativité : Poids disproportionné que peuvent prendre certaines informations négatives.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Effet de primauté",
+        "Biais rétrospectif",
+        "Effet de récence",
+        "Biais de négativité"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0071",
+      "chapter": "Choix et évaluation",
+      "concept": "Biais d'optimisme",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Un individu croit être moins exposé qu'autrui à un risque comparable sans justification.",
+      "exp": "Biais d'optimisme : Tendance à sous-estimer certains risques personnels ou surestimer les résultats favorables.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Biais d'optimisme",
+        "Effet de cadrage",
+        "Effet de défaut",
+        "Erreur de planification"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0084",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Biais rétrospectif",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Biais rétrospectif » ?",
+      "exp": "Biais rétrospectif : Tendance à considérer un événement connu après coup comme plus prévisible qu'il ne l'était. Exemple : Après un résultat électoral, une personne affirme qu'il était évident depuis le départ.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Une personne demande plus pour vendre un objet que ce qu'elle aurait accepté de payer pour l'acquérir.",
+        "Une personne voit une stratégie cachée dans une série de lancers indépendants.",
+        "Après un résultat électoral, une personne affirme qu'il était évident depuis le départ.",
+        "Une personne suppose que son envie actuelle restera identique demain malgré un contexte différent."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0018",
+      "chapter": "Jugements et probabilités",
+      "concept": "Négligence du taux de base",
+      "type": "S",
+      "q": "Que désigne « Négligence du taux de base » ?",
+      "exp": "Négligence du taux de base : Sous-utilisation des fréquences préalables lors d'un jugement probabiliste.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Confiance dans ses jugements supérieure à leur exactitude ou précision effective",
+        "Sous-utilisation des fréquences préalables lors d'un jugement probabiliste",
+        "Analyse limitée aux cas qui ont franchi un filtre de sélection",
+        "Estimation de fréquence ou probabilité à partir de la facilité de rappeler des exemples"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0154",
+      "chapter": "Jugements sociaux",
+      "concept": "Effet du témoin",
+      "type": "S",
+      "q": "Que désigne « Effet du témoin » ?",
+      "exp": "Effet du témoin : Réduction possible de la probabilité d'intervention individuelle lorsque d'autres témoins sont présents.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Tendance à surestimer les dispositions personnelles et négliger la situation dans l'explication du comportement d'autrui",
+        "Extension d'une impression négative à d'autres caractéristiques non établies",
+        "Tendance à accorder trop de poids à une affirmation en raison du statut de son émetteur",
+        "Réduction possible de la probabilité d'intervention individuelle lorsque d'autres témoins sont présents"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0109",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Dissonance cognitive",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Tension pouvant résulter de cognitions ou comportements incompatibles.",
+      "exp": "Dissonance cognitive : Tension pouvant résulter de cognitions ou comportements incompatibles.",
+      "source": "https://dictionary.apa.org/cognitive-dissonance",
+      "options": [
+        "Effet de simple exposition",
+        "Biais rétrospectif",
+        "Effet de récence",
+        "Dissonance cognitive"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0117",
+      "chapter": "Jugements sociaux",
+      "concept": "Effet de corne",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Extension d'une impression négative à d'autres caractéristiques non établies.",
+      "exp": "Effet de corne : Extension d'une impression négative à d'autres caractéristiques non établies.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Effet de halo",
+        "Biais d'endogroupe",
+        "Effet de corne",
+        "Conformisme"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0029",
+      "chapter": "Jugements et probabilités",
+      "concept": "Erreur du joueur",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Croyance qu'une suite d'événements indépendants rend un résultat opposé plus probable.",
+      "exp": "Erreur du joueur : Croyance qu'une suite d'événements indépendants rend un résultat opposé plus probable.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Erreur du joueur",
+        "Erreur de conjonction",
+        "Ancrage",
+        "Heuristique de disponibilité"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0176",
+      "chapter": "Choix et évaluation",
+      "concept": "Biais du coût irrécupérable",
+      "type": "F",
+      "q": "Vrai ou faux ? « Biais du coût irrécupérable » correspond à : Tendance à valoriser davantage un objet parce qu'on le possède.",
+      "exp": "Faux. Biais du coût irrécupérable désigne : Prise en compte de coûts passés impossibles à récupérer dans une décision qui devrait porter sur les coûts et bénéfices futurs.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0104",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Biais de négativité",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Biais de négativité » ?",
+      "exp": "Biais de négativité : Poids disproportionné que peuvent prendre certaines informations négatives. Exemple : Un commentaire défavorable domine l'impression laissée par de nombreux retours positifs.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Un commentaire défavorable domine l'impression laissée par de nombreux retours positifs.",
+        "Un portrait de personnalité applicable à beaucoup de gens semble décrire précisément son lecteur.",
+        "Une information est acceptée uniquement parce qu'une personnalité prestigieuse l'affirme hors de son domaine.",
+        "On étudie les entreprises prospères sans examiner les entreprises ayant disparu."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0002",
+      "chapter": "Jugements et probabilités",
+      "concept": "Biais de confirmation",
+      "type": "S",
+      "q": "Que désigne « Biais de confirmation » ?",
+      "exp": "Biais de confirmation : Tendance à privilégier les éléments favorables à une croyance déjà formée.",
+      "source": "https://dictionary.apa.org/confirmation-bias",
+      "options": [
+        "Sous-utilisation des fréquences préalables lors d'un jugement probabiliste",
+        "Jugement attribuant à deux événements conjoints une probabilité supérieure à celle de l'un d'eux",
+        "Analyse limitée aux cas qui ont franchi un filtre de sélection",
+        "Tendance à privilégier les éléments favorables à une croyance déjà formée"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0159",
+      "chapter": "Jugements sociaux",
+      "concept": "Biais de projection",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Une personne suppose que son envie actuelle restera identique demain malgré un contexte différent.",
+      "exp": "Biais de projection : Tendance à projeter ses préférences ou états actuels sur d'autres personnes ou sur son futur.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Effet de faux consensus",
+        "Biais de projection",
+        "Effet Barnum",
+        "Effet de corne"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0125",
+      "chapter": "Jugements sociaux",
+      "concept": "Biais d'autocomplaisance",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Tendance à attribuer ses succès à soi-même et ses échecs à des causes externes.",
+      "exp": "Biais d'autocomplaisance : Tendance à attribuer ses succès à soi-même et ses échecs à des causes externes.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Biais de projection",
+        "Biais d'autocomplaisance",
+        "Effet du témoin",
+        "Effet de corne"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0168",
+      "chapter": "Jugements et probabilités",
+      "concept": "Erreur du joueur",
+      "type": "F",
+      "q": "Vrai ou faux ? « Erreur du joueur » correspond à : Confiance dans ses jugements supérieure à leur exactitude ou précision effective.",
+      "exp": "Faux. Erreur du joueur désigne : Croyance qu'une suite d'événements indépendants rend un résultat opposé plus probable.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0047",
+      "chapter": "Choix et évaluation",
+      "concept": "Effet de cadrage",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Une option présentée comme 90 % de succès est préférée à la même option décrite comme 10 % d'échec.",
+      "exp": "Effet de cadrage : Modification d'une décision selon la présentation d'informations équivalentes.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Biais du coût irrécupérable",
+        "Erreur de planification",
+        "Biais d'optimisme",
+        "Effet de cadrage"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0058",
+      "chapter": "Choix et évaluation",
+      "concept": "Effet de défaut",
+      "type": "S",
+      "q": "Que désigne « Effet de défaut » ?",
+      "exp": "Effet de défaut : Influence de l'option présélectionnée sur les décisions.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Influence de l'option présélectionnée sur les décisions",
+        "Modification d'une décision selon la présentation d'informations équivalentes",
+        "Tendance à valoriser davantage un objet parce qu'on le possède",
+        "Préférence pour la situation actuelle indépendamment des mérites des alternatives"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0017",
+      "chapter": "Jugements et probabilités",
+      "concept": "Négligence du taux de base",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Sous-utilisation des fréquences préalables lors d'un jugement probabiliste.",
+      "exp": "Négligence du taux de base : Sous-utilisation des fréquences préalables lors d'un jugement probabiliste.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Négligence du taux de base",
+        "Illusion des séries",
+        "Erreur de conjonction",
+        "Biais de confirmation"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0163",
+      "chapter": "Jugements et probabilités",
+      "concept": "Heuristique de disponibilité",
+      "type": "F",
+      "q": "Vrai ou faux ? « Heuristique de disponibilité » correspond à : Estimation de fréquence ou probabilité à partir de la facilité de rappeler des exemples.",
+      "exp": "Vrai. Estimation de fréquence ou probabilité à partir de la facilité de rappeler des exemples.",
+      "source": "https://dictionary.apa.org/availability-heuristic",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0182",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Effet de primauté",
+      "type": "F",
+      "q": "Vrai ou faux ? « Effet de primauté » correspond à : Meilleure disponibilité de certains éléments présentés récemment.",
+      "exp": "Faux. Effet de primauté désigne : Influence accrue des éléments présentés en premier sur certaines impressions ou certains souvenirs.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0089",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Effet de récence",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Meilleure disponibilité de certains éléments présentés récemment.",
+      "exp": "Effet de récence : Meilleure disponibilité de certains éléments présentés récemment.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Biais de négativité",
+        "Dissonance cognitive",
+        "Biais de résultat",
+        "Effet de récence"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0042",
+      "chapter": "Choix et évaluation",
+      "concept": "Aversion aux pertes",
+      "type": "S",
+      "q": "Que désigne « Aversion aux pertes » ?",
+      "exp": "Aversion aux pertes : Tendance, dans certains cadres de décision, à ressentir plus fortement une perte qu'un gain équivalent.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Modification d'une évaluation sous l'influence d'un élément de comparaison récent",
+        "Tendance à valoriser davantage un objet parce qu'on le possède",
+        "Préférence disproportionnée pour les récompenses immédiates par rapport aux récompenses différées",
+        "Tendance, dans certains cadres de décision, à ressentir plus fortement une perte qu'un gain équivalent"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0105",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Biais de résultat",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Évaluation d'une décision principalement d'après son résultat connu plutôt que les informations disponibles au moment du choix.",
+      "exp": "Biais de résultat : Évaluation d'une décision principalement d'après son résultat connu plutôt que les informations disponibles au moment du choix.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Effet de vérité illusoire",
+        "Biais rétrospectif",
+        "Effet de récence",
+        "Biais de résultat"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0103",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Biais de négativité",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Un commentaire défavorable domine l'impression laissée par de nombreux retours positifs.",
+      "exp": "Biais de négativité : Poids disproportionné que peuvent prendre certaines informations négatives.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Biais rétrospectif",
+        "Biais de négativité",
+        "Effet de simple exposition",
+        "Effet de vérité illusoire"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0028",
+      "chapter": "Jugements et probabilités",
+      "concept": "Illusion des séries",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Illusion des séries » ?",
+      "exp": "Illusion des séries : Perception de motifs significatifs dans des suites aléatoires. Exemple : Une personne voit une stratégie cachée dans une série de lancers indépendants.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Un retard est attribué au caractère d'une personne sans considérer un incident de transport.",
+        "Une mélodie initialement neutre devient plus agréable à force de l'entendre.",
+        "Une personne voit une stratégie cachée dans une série de lancers indépendants.",
+        "Une première information sur une personne influence durablement son jugement."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0020",
+      "chapter": "Jugements et probabilités",
+      "concept": "Négligence du taux de base",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Négligence du taux de base » ?",
+      "exp": "Négligence du taux de base : Sous-utilisation des fréquences préalables lors d'un jugement probabiliste. Exemple : Un test positif est interprété sans considérer la rareté initiale de l'événement.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Les utilisateurs acceptent souvent un réglage activé par défaut sans le comparer aux autres.",
+        "Un test positif est interprété sans considérer la rareté initiale de l'événement.",
+        "Une rumeur paraît plus plausible après avoir été lue plusieurs fois.",
+        "Un produit semble peu cher juste après avoir vu un produit exceptionnellement coûteux."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0023",
+      "chapter": "Jugements et probabilités",
+      "concept": "Erreur de conjonction",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Une description détaillée rend deux caractéristiques simultanées plus plausibles qu'une seule.",
+      "exp": "Erreur de conjonction : Jugement attribuant à deux événements conjoints une probabilité supérieure à celle de l'un d'eux.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Erreur de conjonction",
+        "Illusion des séries",
+        "Heuristique de disponibilité",
+        "Ancrage"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0136",
+      "chapter": "Jugements sociaux",
+      "concept": "Effet de faux consensus",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Effet de faux consensus » ?",
+      "exp": "Effet de faux consensus : Surestimation du degré auquel les autres partagent nos opinions ou comportements. Exemple : Une personne pense que presque tout le monde préfère son mode de travail.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Après un résultat électoral, une personne affirme qu'il était évident depuis le départ.",
+        "Une personne pense que presque tout le monde préfère son mode de travail.",
+        "Un commentaire défavorable domine l'impression laissée par de nombreux retours positifs.",
+        "Une mélodie initialement neutre devient plus agréable à force de l'entendre."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0099",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Effet de simple exposition",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Une mélodie initialement neutre devient plus agréable à force de l'entendre.",
+      "exp": "Effet de simple exposition : Tendance possible à apprécier davantage un stimulus devenu familier par répétition.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Effet de primauté",
+        "Effet de vérité illusoire",
+        "Effet de simple exposition",
+        "Effet de récence"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0157",
+      "chapter": "Jugements sociaux",
+      "concept": "Biais de projection",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Tendance à projeter ses préférences ou états actuels sur d'autres personnes ou sur son futur.",
+      "exp": "Biais de projection : Tendance à projeter ses préférences ou états actuels sur d'autres personnes ou sur son futur.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Biais d'autorité",
+        "Pensée de groupe",
+        "Effet de halo",
+        "Biais de projection"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0006",
+      "chapter": "Jugements et probabilités",
+      "concept": "Ancrage",
+      "type": "S",
+      "q": "Que désigne « Ancrage » ?",
+      "exp": "Ancrage : Influence excessive d'une valeur initiale sur une estimation ultérieure.",
+      "source": "https://dictionary.apa.org/anchoring-bias",
+      "options": [
+        "Confiance dans ses jugements supérieure à leur exactitude ou précision effective",
+        "Influence excessive d'une valeur initiale sur une estimation ultérieure",
+        "Analyse limitée aux cas qui ont franchi un filtre de sélection",
+        "Perception de motifs significatifs dans des suites aléatoires"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0076",
+      "chapter": "Choix et évaluation",
+      "concept": "Erreur de planification",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Erreur de planification » ?",
+      "exp": "Erreur de planification : Sous-estimation du temps, des coûts ou difficultés nécessaires à une tâche future. Exemple : Une équipe prévoit un délai très court malgré des retards réguliers sur des projets similaires.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Une équipe prévoit un délai très court malgré des retards réguliers sur des projets similaires.",
+        "Une maladresse isolée conduit à juger une personne mauvaise dans tous les domaines.",
+        "On étudie les entreprises prospères sans examiner les entreprises ayant disparu.",
+        "Un lecteur ne consulte que les articles qui soutiennent son opinion initiale."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0031",
+      "chapter": "Jugements et probabilités",
+      "concept": "Erreur du joueur",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Après cinq piles, un joueur pense que face doit nécessairement arriver bientôt.",
+      "exp": "Erreur du joueur : Croyance qu'une suite d'événements indépendants rend un résultat opposé plus probable.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Erreur du joueur",
+        "Biais de confirmation",
+        "Excès de confiance",
+        "Erreur de conjonction"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0088",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Effet de primauté",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Effet de primauté » ?",
+      "exp": "Effet de primauté : Influence accrue des éléments présentés en premier sur certaines impressions ou certains souvenirs. Exemple : Une première information sur une personne influence durablement son jugement.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Un retard est attribué au caractère d'une personne sans considérer un incident de transport.",
+        "Un premier prix affiché influence le montant qu'un acheteur juge raisonnable.",
+        "Une option présentée comme 90 % de succès est préférée à la même option décrite comme 10 % d'échec.",
+        "Une première information sur une personne influence durablement son jugement."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0061",
+      "chapter": "Choix et évaluation",
+      "concept": "Biais du coût irrécupérable",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Prise en compte de coûts passés impossibles à récupérer dans une décision qui devrait porter sur les coûts et bénéfices futurs.",
+      "exp": "Biais du coût irrécupérable : Prise en compte de coûts passés impossibles à récupérer dans une décision qui devrait porter sur les coûts et bénéfices futurs.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Biais de statu quo",
+        "Effet de contraste",
+        "Effet de défaut",
+        "Biais du coût irrécupérable"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0129",
+      "chapter": "Jugements sociaux",
+      "concept": "Biais d'endogroupe",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Tendance à favoriser les personnes appartenant à son propre groupe.",
+      "exp": "Biais d'endogroupe : Tendance à favoriser les personnes appartenant à son propre groupe.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Conformisme",
+        "Biais d'endogroupe",
+        "Effet Barnum",
+        "Pensée de groupe"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0164",
+      "chapter": "Jugements et probabilités",
+      "concept": "Heuristique de représentativité",
+      "type": "F",
+      "q": "Vrai ou faux ? « Heuristique de représentativité » correspond à : Perception de motifs significatifs dans des suites aléatoires.",
+      "exp": "Faux. Heuristique de représentativité désigne : Jugement de probabilité fondé sur la ressemblance avec un prototype.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0035",
+      "chapter": "Jugements et probabilités",
+      "concept": "Biais de survie",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? On étudie les entreprises prospères sans examiner les entreprises ayant disparu.",
+      "exp": "Biais de survie : Analyse limitée aux cas qui ont franchi un filtre de sélection.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Ancrage",
+        "Erreur du joueur",
+        "Heuristique de représentativité",
+        "Biais de survie"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0009",
+      "chapter": "Jugements et probabilités",
+      "concept": "Heuristique de disponibilité",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Estimation de fréquence ou probabilité à partir de la facilité de rappeler des exemples.",
+      "exp": "Heuristique de disponibilité : Estimation de fréquence ou probabilité à partir de la facilité de rappeler des exemples.",
+      "source": "https://dictionary.apa.org/availability-heuristic",
+      "options": [
+        "Ancrage",
+        "Heuristique de représentativité",
+        "Heuristique de disponibilité",
+        "Excès de confiance"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0152",
+      "chapter": "Jugements sociaux",
+      "concept": "Effet Barnum",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Effet Barnum » ?",
+      "exp": "Effet Barnum : Acceptation d'une description vague et générale comme particulièrement personnelle. Exemple : Un portrait de personnalité applicable à beaucoup de gens semble décrire précisément son lecteur.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Un projet est maintenu uniquement parce qu'une somme importante a déjà été dépensée.",
+        "Une personne voit une stratégie cachée dans une série de lancers indépendants.",
+        "Un pari chanceux est jugé excellent malgré un raisonnement initial faible.",
+        "Un portrait de personnalité applicable à beaucoup de gens semble décrire précisément son lecteur."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0170",
+      "chapter": "Jugements et probabilités",
+      "concept": "Excès de confiance",
+      "type": "F",
+      "q": "Vrai ou faux ? « Excès de confiance » correspond à : Croyance qu'une suite d'événements indépendants rend un résultat opposé plus probable.",
+      "exp": "Faux. Excès de confiance désigne : Confiance dans ses jugements supérieure à leur exactitude ou précision effective.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0137",
+      "chapter": "Jugements sociaux",
+      "concept": "Conformisme",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Modification d'un jugement ou comportement sous l'influence d'un groupe.",
+      "exp": "Conformisme : Modification d'un jugement ou comportement sous l'influence d'un groupe.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Conformisme",
+        "Erreur fondamentale d'attribution",
+        "Effet de faux consensus",
+        "Effet Barnum"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0128",
+      "chapter": "Jugements sociaux",
+      "concept": "Biais d'autocomplaisance",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Biais d'autocomplaisance » ?",
+      "exp": "Biais d'autocomplaisance : Tendance à attribuer ses succès à soi-même et ses échecs à des causes externes. Exemple : Une réussite est expliquée par son talent et un échec uniquement par la malchance.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Une réussite est expliquée par son talent et un échec uniquement par la malchance.",
+        "Une description de personnalité conduit à négliger la fréquence réelle des professions proposées.",
+        "Un commentaire défavorable domine l'impression laissée par de nombreux retours positifs.",
+        "Une mélodie initialement neutre devient plus agréable à force de l'entendre."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0075",
+      "chapter": "Choix et évaluation",
+      "concept": "Erreur de planification",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Une équipe prévoit un délai très court malgré des retards réguliers sur des projets similaires.",
+      "exp": "Erreur de planification : Sous-estimation du temps, des coûts ou difficultés nécessaires à une tâche future.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Erreur de planification",
+        "Effet de défaut",
+        "Biais d'optimisme",
+        "Effet de contraste"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0030",
+      "chapter": "Jugements et probabilités",
+      "concept": "Erreur du joueur",
+      "type": "S",
+      "q": "Que désigne « Erreur du joueur » ?",
+      "exp": "Erreur du joueur : Croyance qu'une suite d'événements indépendants rend un résultat opposé plus probable.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Influence excessive d'une valeur initiale sur une estimation ultérieure",
+        "Jugement de probabilité fondé sur la ressemblance avec un prototype",
+        "Estimation de fréquence ou probabilité à partir de la facilité de rappeler des exemples",
+        "Croyance qu'une suite d'événements indépendants rend un résultat opposé plus probable"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0068",
+      "chapter": "Choix et évaluation",
+      "concept": "Biais du présent",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Biais du présent » ?",
+      "exp": "Biais du présent : Préférence disproportionnée pour les récompenses immédiates par rapport aux récompenses différées. Exemple : Une personne renonce à un bénéfice futur plus important pour un avantage immédiat.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Un premier prix affiché influence le montant qu'un acheteur juge raisonnable.",
+        "Une personne suppose que son envie actuelle restera identique demain malgré un contexte différent.",
+        "Une mélodie initialement neutre devient plus agréable à force de l'entendre.",
+        "Une personne renonce à un bénéfice futur plus important pour un avantage immédiat."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0162",
+      "chapter": "Jugements et probabilités",
+      "concept": "Ancrage",
+      "type": "F",
+      "q": "Vrai ou faux ? « Ancrage » correspond à : Jugement de probabilité fondé sur la ressemblance avec un prototype.",
+      "exp": "Faux. Ancrage désigne : Influence excessive d'une valeur initiale sur une estimation ultérieure.",
+      "source": "https://dictionary.apa.org/anchoring-bias",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0183",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Effet de récence",
+      "type": "F",
+      "q": "Vrai ou faux ? « Effet de récence » correspond à : Meilleure disponibilité de certains éléments présentés récemment.",
+      "exp": "Vrai. Meilleure disponibilité de certains éléments présentés récemment.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0200",
+      "chapter": "Jugements sociaux",
+      "concept": "Biais de projection",
+      "type": "F",
+      "q": "Vrai ou faux ? « Biais de projection » correspond à : Modification d'un jugement ou comportement sous l'influence d'un groupe.",
+      "exp": "Faux. Biais de projection désigne : Tendance à projeter ses préférences ou états actuels sur d'autres personnes ou sur son futur.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0195",
+      "chapter": "Jugements sociaux",
+      "concept": "Conformisme",
+      "type": "F",
+      "q": "Vrai ou faux ? « Conformisme » correspond à : Modification d'un jugement ou comportement sous l'influence d'un groupe.",
+      "exp": "Vrai. Modification d'un jugement ou comportement sous l'influence d'un groupe.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0072",
+      "chapter": "Choix et évaluation",
+      "concept": "Biais d'optimisme",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Biais d'optimisme » ?",
+      "exp": "Biais d'optimisme : Tendance à sous-estimer certains risques personnels ou surestimer les résultats favorables. Exemple : Un individu croit être moins exposé qu'autrui à un risque comparable sans justification.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Après un résultat électoral, une personne affirme qu'il était évident depuis le départ.",
+        "Les derniers mots d'une liste sont souvent plus faciles à rappeler immédiatement.",
+        "Un individu croit être moins exposé qu'autrui à un risque comparable sans justification.",
+        "Un lecteur ne consulte que les articles qui soutiennent son opinion initiale."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0056",
+      "chapter": "Choix et évaluation",
+      "concept": "Biais de statu quo",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Biais de statu quo » ?",
+      "exp": "Biais de statu quo : Préférence pour la situation actuelle indépendamment des mérites des alternatives. Exemple : Une option reste choisie principalement parce qu'elle est celle utilisée depuis longtemps.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Une option reste choisie principalement parce qu'elle est celle utilisée depuis longtemps.",
+        "Un test positif est interprété sans considérer la rareté initiale de l'événement.",
+        "Une personne pense que presque tout le monde préfère son mode de travail.",
+        "Une personne suppose que son envie actuelle restera identique demain malgré un contexte différent."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0098",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Effet de simple exposition",
+      "type": "S",
+      "q": "Que désigne « Effet de simple exposition » ?",
+      "exp": "Effet de simple exposition : Tendance possible à apprécier davantage un stimulus devenu familier par répétition.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Augmentation de la crédibilité perçue d'une affirmation répétée, même sans nouvelle preuve",
+        "Tendance possible à apprécier davantage un stimulus devenu familier par répétition",
+        "Influence accrue des éléments présentés en premier sur certaines impressions ou certains souvenirs",
+        "Évaluation d'une décision principalement d'après son résultat connu plutôt que les informations disponibles au moment du choix"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0188",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Dissonance cognitive",
+      "type": "F",
+      "q": "Vrai ou faux ? « Dissonance cognitive » correspond à : Meilleure disponibilité de certains éléments présentés récemment.",
+      "exp": "Faux. Dissonance cognitive désigne : Tension pouvant résulter de cognitions ou comportements incompatibles.",
+      "source": "https://dictionary.apa.org/cognitive-dissonance",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0001",
+      "chapter": "Jugements et probabilités",
+      "concept": "Biais de confirmation",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Tendance à privilégier les éléments favorables à une croyance déjà formée.",
+      "exp": "Biais de confirmation : Tendance à privilégier les éléments favorables à une croyance déjà formée.",
+      "source": "https://dictionary.apa.org/confirmation-bias",
+      "options": [
+        "Biais de confirmation",
+        "Négligence du taux de base",
+        "Erreur du joueur",
+        "Biais de survie"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0062",
+      "chapter": "Choix et évaluation",
+      "concept": "Biais du coût irrécupérable",
+      "type": "S",
+      "q": "Que désigne « Biais du coût irrécupérable » ?",
+      "exp": "Biais du coût irrécupérable : Prise en compte de coûts passés impossibles à récupérer dans une décision qui devrait porter sur les coûts et bénéfices futurs.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Préférence disproportionnée pour les récompenses immédiates par rapport aux récompenses différées",
+        "Influence de l'option présélectionnée sur les décisions",
+        "Prise en compte de coûts passés impossibles à récupérer dans une décision qui devrait porter sur les coûts et bénéfices futurs",
+        "Sous-estimation du temps, des coûts ou difficultés nécessaires à une tâche future"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0078",
+      "chapter": "Choix et évaluation",
+      "concept": "Effet de contraste",
+      "type": "S",
+      "q": "Que désigne « Effet de contraste » ?",
+      "exp": "Effet de contraste : Modification d'une évaluation sous l'influence d'un élément de comparaison récent.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Influence de l'option présélectionnée sur les décisions",
+        "Prise en compte de coûts passés impossibles à récupérer dans une décision qui devrait porter sur les coûts et bénéfices futurs",
+        "Modification d'une évaluation sous l'influence d'un élément de comparaison récent",
+        "Tendance à sous-estimer certains risques personnels ou surestimer les résultats favorables"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0041",
+      "chapter": "Choix et évaluation",
+      "concept": "Aversion aux pertes",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Tendance, dans certains cadres de décision, à ressentir plus fortement une perte qu'un gain équivalent.",
+      "exp": "Aversion aux pertes : Tendance, dans certains cadres de décision, à ressentir plus fortement une perte qu'un gain équivalent.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Aversion aux pertes",
+        "Biais du présent",
+        "Biais d'optimisme",
+        "Biais de statu quo"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0116",
+      "chapter": "Jugements sociaux",
+      "concept": "Effet de halo",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Effet de halo » ?",
+      "exp": "Effet de halo : Extension d'une impression positive globale ou d'une qualité à d'autres caractéristiques non établies. Exemple : Un candidat jugé sympathique est supposé compétent sans évaluation de ses compétences.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Un test positif est interprété sans considérer la rareté initiale de l'événement.",
+        "Une option reste choisie principalement parce qu'elle est celle utilisée depuis longtemps.",
+        "Un candidat jugé sympathique est supposé compétent sans évaluation de ses compétences.",
+        "Une personne renonce à un bénéfice futur plus important pour un avantage immédiat."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0131",
+      "chapter": "Jugements sociaux",
+      "concept": "Biais d'endogroupe",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? À qualifications égales, une personne favorise systématiquement les membres de son club.",
+      "exp": "Biais d'endogroupe : Tendance à favoriser les personnes appartenant à son propre groupe.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Biais d'autorité",
+        "Biais d'endogroupe",
+        "Effet de faux consensus",
+        "Effet du témoin"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0107",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Biais de résultat",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Un pari chanceux est jugé excellent malgré un raisonnement initial faible.",
+      "exp": "Biais de résultat : Évaluation d'une décision principalement d'après son résultat connu plutôt que les informations disponibles au moment du choix.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Effet de simple exposition",
+        "Biais de négativité",
+        "Biais de résultat",
+        "Effet de récence"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0139",
+      "chapter": "Jugements sociaux",
+      "concept": "Conformisme",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Un membre adopte l'avis majoritaire malgré ses réserves initiales.",
+      "exp": "Conformisme : Modification d'un jugement ou comportement sous l'influence d'un groupe.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Pensée de groupe",
+        "Effet de faux consensus",
+        "Biais de projection",
+        "Conformisme"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0149",
+      "chapter": "Jugements sociaux",
+      "concept": "Effet Barnum",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Acceptation d'une description vague et générale comme particulièrement personnelle.",
+      "exp": "Effet Barnum : Acceptation d'une description vague et générale comme particulièrement personnelle.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Effet Barnum",
+        "Biais de projection",
+        "Effet de corne",
+        "Pensée de groupe"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0172",
+      "chapter": "Choix et évaluation",
+      "concept": "Effet de cadrage",
+      "type": "F",
+      "q": "Vrai ou faux ? « Effet de cadrage » correspond à : Tendance à sous-estimer certains risques personnels ou surestimer les résultats favorables.",
+      "exp": "Faux. Effet de cadrage désigne : Modification d'une décision selon la présentation d'informations équivalentes.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0171",
+      "chapter": "Choix et évaluation",
+      "concept": "Aversion aux pertes",
+      "type": "F",
+      "q": "Vrai ou faux ? « Aversion aux pertes » correspond à : Tendance, dans certains cadres de décision, à ressentir plus fortement une perte qu'un gain équivalent.",
+      "exp": "Vrai. Tendance, dans certains cadres de décision, à ressentir plus fortement une perte qu'un gain équivalent.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0050",
+      "chapter": "Choix et évaluation",
+      "concept": "Effet de dotation",
+      "type": "S",
+      "q": "Que désigne « Effet de dotation » ?",
+      "exp": "Effet de dotation : Tendance à valoriser davantage un objet parce qu'on le possède.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Tendance à valoriser davantage un objet parce qu'on le possède",
+        "Prise en compte de coûts passés impossibles à récupérer dans une décision qui devrait porter sur les coûts et bénéfices futurs",
+        "Préférence pour la situation actuelle indépendamment des mérites des alternatives",
+        "Tendance, dans certains cadres de décision, à ressentir plus fortement une perte qu'un gain équivalent"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0119",
+      "chapter": "Jugements sociaux",
+      "concept": "Effet de corne",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Une maladresse isolée conduit à juger une personne mauvaise dans tous les domaines.",
+      "exp": "Effet de corne : Extension d'une impression négative à d'autres caractéristiques non établies.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Effet du témoin",
+        "Effet Barnum",
+        "Biais d'endogroupe",
+        "Effet de corne"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0121",
+      "chapter": "Jugements sociaux",
+      "concept": "Erreur fondamentale d'attribution",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Tendance à surestimer les dispositions personnelles et négliger la situation dans l'explication du comportement d'autrui.",
+      "exp": "Erreur fondamentale d'attribution : Tendance à surestimer les dispositions personnelles et négliger la situation dans l'explication du comportement d'autrui.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Conformisme",
+        "Effet de corne",
+        "Biais de projection",
+        "Erreur fondamentale d'attribution"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0186",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Biais de négativité",
+      "type": "F",
+      "q": "Vrai ou faux ? « Biais de négativité » correspond à : Évaluation d'une décision principalement d'après son résultat connu plutôt que les informations disponibles au moment du choix.",
+      "exp": "Faux. Biais de négativité désigne : Poids disproportionné que peuvent prendre certaines informations négatives.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0123",
+      "chapter": "Jugements sociaux",
+      "concept": "Erreur fondamentale d'attribution",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Un retard est attribué au caractère d'une personne sans considérer un incident de transport.",
+      "exp": "Erreur fondamentale d'attribution : Tendance à surestimer les dispositions personnelles et négliger la situation dans l'explication du comportement d'autrui.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Biais d'autocomplaisance",
+        "Effet de corne",
+        "Biais de projection",
+        "Erreur fondamentale d'attribution"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0199",
+      "chapter": "Jugements sociaux",
+      "concept": "Effet du témoin",
+      "type": "F",
+      "q": "Vrai ou faux ? « Effet du témoin » correspond à : Réduction possible de la probabilité d'intervention individuelle lorsque d'autres témoins sont présents.",
+      "exp": "Vrai. Réduction possible de la probabilité d'intervention individuelle lorsque d'autres témoins sont présents.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0077",
+      "chapter": "Choix et évaluation",
+      "concept": "Effet de contraste",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Modification d'une évaluation sous l'influence d'un élément de comparaison récent.",
+      "exp": "Effet de contraste : Modification d'une évaluation sous l'influence d'un élément de comparaison récent.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Effet de cadrage",
+        "Effet de défaut",
+        "Biais du présent",
+        "Effet de contraste"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0054",
+      "chapter": "Choix et évaluation",
+      "concept": "Biais de statu quo",
+      "type": "S",
+      "q": "Que désigne « Biais de statu quo » ?",
+      "exp": "Biais de statu quo : Préférence pour la situation actuelle indépendamment des mérites des alternatives.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Préférence disproportionnée pour les récompenses immédiates par rapport aux récompenses différées",
+        "Modification d'une évaluation sous l'influence d'un élément de comparaison récent",
+        "Préférence pour la situation actuelle indépendamment des mérites des alternatives",
+        "Tendance à sous-estimer certains risques personnels ou surestimer les résultats favorables"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0045",
+      "chapter": "Choix et évaluation",
+      "concept": "Effet de cadrage",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Modification d'une décision selon la présentation d'informations équivalentes.",
+      "exp": "Effet de cadrage : Modification d'une décision selon la présentation d'informations équivalentes.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Biais d'optimisme",
+        "Aversion aux pertes",
+        "Effet de cadrage",
+        "Biais de statu quo"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0059",
+      "chapter": "Choix et évaluation",
+      "concept": "Effet de défaut",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Les utilisateurs acceptent souvent un réglage activé par défaut sans le comparer aux autres.",
+      "exp": "Effet de défaut : Influence de l'option présélectionnée sur les décisions.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Effet de défaut",
+        "Biais d'optimisme",
+        "Effet de cadrage",
+        "Effet de dotation"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0019",
+      "chapter": "Jugements et probabilités",
+      "concept": "Négligence du taux de base",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Un test positif est interprété sans considérer la rareté initiale de l'événement.",
+      "exp": "Négligence du taux de base : Sous-utilisation des fréquences préalables lors d'un jugement probabiliste.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Heuristique de disponibilité",
+        "Biais de survie",
+        "Négligence du taux de base",
+        "Ancrage"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0033",
+      "chapter": "Jugements et probabilités",
+      "concept": "Biais de survie",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Analyse limitée aux cas qui ont franchi un filtre de sélection.",
+      "exp": "Biais de survie : Analyse limitée aux cas qui ont franchi un filtre de sélection.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Biais de survie",
+        "Ancrage",
+        "Négligence du taux de base",
+        "Illusion des séries"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0044",
+      "chapter": "Choix et évaluation",
+      "concept": "Aversion aux pertes",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Aversion aux pertes » ?",
+      "exp": "Aversion aux pertes : Tendance, dans certains cadres de décision, à ressentir plus fortement une perte qu'un gain équivalent. Exemple : Une personne refuse un échange par crainte de perdre une somme égale au gain possible.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Une mélodie initialement neutre devient plus agréable à force de l'entendre.",
+        "À qualifications égales, une personne favorise systématiquement les membres de son club.",
+        "Une personne pense que presque tout le monde préfère son mode de travail.",
+        "Une personne refuse un échange par crainte de perdre une somme égale au gain possible."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0114",
+      "chapter": "Jugements sociaux",
+      "concept": "Effet de halo",
+      "type": "S",
+      "q": "Que désigne « Effet de halo » ?",
+      "exp": "Effet de halo : Extension d'une impression positive globale ou d'une qualité à d'autres caractéristiques non établies.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Tendance à surestimer les dispositions personnelles et négliger la situation dans l'explication du comportement d'autrui",
+        "Extension d'une impression positive globale ou d'une qualité à d'autres caractéristiques non établies",
+        "Tendance à favoriser les personnes appartenant à son propre groupe",
+        "Modification d'un jugement ou comportement sous l'influence d'un groupe"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0025",
+      "chapter": "Jugements et probabilités",
+      "concept": "Illusion des séries",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Perception de motifs significatifs dans des suites aléatoires.",
+      "exp": "Illusion des séries : Perception de motifs significatifs dans des suites aléatoires.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Illusion des séries",
+        "Heuristique de disponibilité",
+        "Ancrage",
+        "Heuristique de représentativité"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0024",
+      "chapter": "Jugements et probabilités",
+      "concept": "Erreur de conjonction",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Erreur de conjonction » ?",
+      "exp": "Erreur de conjonction : Jugement attribuant à deux événements conjoints une probabilité supérieure à celle de l'un d'eux. Exemple : Une description détaillée rend deux caractéristiques simultanées plus plausibles qu'une seule.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Un comité tait les objections pour préserver une apparente unanimité.",
+        "Une première information sur une personne influence durablement son jugement.",
+        "Une description détaillée rend deux caractéristiques simultanées plus plausibles qu'une seule.",
+        "Un produit semble peu cher juste après avoir vu un produit exceptionnellement coûteux."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0110",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Dissonance cognitive",
+      "type": "S",
+      "q": "Que désigne « Dissonance cognitive » ?",
+      "exp": "Dissonance cognitive : Tension pouvant résulter de cognitions ou comportements incompatibles.",
+      "source": "https://dictionary.apa.org/cognitive-dissonance",
+      "options": [
+        "Évaluation d'une décision principalement d'après son résultat connu plutôt que les informations disponibles au moment du choix",
+        "Tendance possible à apprécier davantage un stimulus devenu familier par répétition",
+        "Tension pouvant résulter de cognitions ou comportements incompatibles",
+        "Poids disproportionné que peuvent prendre certaines informations négatives"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0174",
+      "chapter": "Choix et évaluation",
+      "concept": "Biais de statu quo",
+      "type": "F",
+      "q": "Vrai ou faux ? « Biais de statu quo » correspond à : Sous-estimation du temps, des coûts ou difficultés nécessaires à une tâche future.",
+      "exp": "Faux. Biais de statu quo désigne : Préférence pour la situation actuelle indépendamment des mérites des alternatives.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0039",
+      "chapter": "Jugements et probabilités",
+      "concept": "Excès de confiance",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Une personne donne des estimations très certaines qui se révèlent souvent fausses.",
+      "exp": "Excès de confiance : Confiance dans ses jugements supérieure à leur exactitude ou précision effective.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Erreur de conjonction",
+        "Biais de confirmation",
+        "Excès de confiance",
+        "Erreur du joueur"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0093",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Effet de vérité illusoire",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Augmentation de la crédibilité perçue d'une affirmation répétée, même sans nouvelle preuve.",
+      "exp": "Effet de vérité illusoire : Augmentation de la crédibilité perçue d'une affirmation répétée, même sans nouvelle preuve.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Biais de négativité",
+        "Effet de vérité illusoire",
+        "Biais de résultat",
+        "Effet de primauté"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0055",
+      "chapter": "Choix et évaluation",
+      "concept": "Biais de statu quo",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Une option reste choisie principalement parce qu'elle est celle utilisée depuis longtemps.",
+      "exp": "Biais de statu quo : Préférence pour la situation actuelle indépendamment des mérites des alternatives.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Biais de statu quo",
+        "Effet de contraste",
+        "Biais du coût irrécupérable",
+        "Effet de dotation"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0016",
+      "chapter": "Jugements et probabilités",
+      "concept": "Heuristique de représentativité",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Heuristique de représentativité » ?",
+      "exp": "Heuristique de représentativité : Jugement de probabilité fondé sur la ressemblance avec un prototype. Exemple : Une description de personnalité conduit à négliger la fréquence réelle des professions proposées.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Une rumeur paraît plus plausible après avoir été lue plusieurs fois.",
+        "Un pari chanceux est jugé excellent malgré un raisonnement initial faible.",
+        "À qualifications égales, une personne favorise systématiquement les membres de son club.",
+        "Une description de personnalité conduit à négliger la fréquence réelle des professions proposées."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0150",
+      "chapter": "Jugements sociaux",
+      "concept": "Effet Barnum",
+      "type": "S",
+      "q": "Que désigne « Effet Barnum » ?",
+      "exp": "Effet Barnum : Acceptation d'une description vague et générale comme particulièrement personnelle.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Tendance à attribuer ses succès à soi-même et ses échecs à des causes externes",
+        "Acceptation d'une description vague et générale comme particulièrement personnelle",
+        "Tendance à surestimer les dispositions personnelles et négliger la situation dans l'explication du comportement d'autrui",
+        "Modification d'un jugement ou comportement sous l'influence d'un groupe"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0178",
+      "chapter": "Choix et évaluation",
+      "concept": "Biais d'optimisme",
+      "type": "F",
+      "q": "Vrai ou faux ? « Biais d'optimisme » correspond à : Sous-estimation du temps, des coûts ou difficultés nécessaires à une tâche future.",
+      "exp": "Faux. Biais d'optimisme désigne : Tendance à sous-estimer certains risques personnels ou surestimer les résultats favorables.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0008",
+      "chapter": "Jugements et probabilités",
+      "concept": "Ancrage",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Ancrage » ?",
+      "exp": "Ancrage : Influence excessive d'une valeur initiale sur une estimation ultérieure. Exemple : Un premier prix affiché influence le montant qu'un acheteur juge raisonnable.",
+      "source": "https://dictionary.apa.org/anchoring-bias",
+      "options": [
+        "Un pari chanceux est jugé excellent malgré un raisonnement initial faible.",
+        "Un portrait de personnalité applicable à beaucoup de gens semble décrire précisément son lecteur.",
+        "Un premier prix affiché influence le montant qu'un acheteur juge raisonnable.",
+        "Une option présentée comme 90 % de succès est préférée à la même option décrite comme 10 % d'échec."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0022",
+      "chapter": "Jugements et probabilités",
+      "concept": "Erreur de conjonction",
+      "type": "S",
+      "q": "Que désigne « Erreur de conjonction » ?",
+      "exp": "Erreur de conjonction : Jugement attribuant à deux événements conjoints une probabilité supérieure à celle de l'un d'eux.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Sous-utilisation des fréquences préalables lors d'un jugement probabiliste",
+        "Jugement attribuant à deux événements conjoints une probabilité supérieure à celle de l'un d'eux",
+        "Influence excessive d'une valeur initiale sur une estimation ultérieure",
+        "Analyse limitée aux cas qui ont franchi un filtre de sélection"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0147",
+      "chapter": "Jugements sociaux",
+      "concept": "Biais d'autorité",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Une information est acceptée uniquement parce qu'une personnalité prestigieuse l'affirme hors de son domaine.",
+      "exp": "Biais d'autorité : Tendance à accorder trop de poids à une affirmation en raison du statut de son émetteur.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Biais d'autorité",
+        "Effet de corne",
+        "Effet du témoin",
+        "Biais de projection"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0040",
+      "chapter": "Jugements et probabilités",
+      "concept": "Excès de confiance",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Excès de confiance » ?",
+      "exp": "Excès de confiance : Confiance dans ses jugements supérieure à leur exactitude ou précision effective. Exemple : Une personne donne des estimations très certaines qui se révèlent souvent fausses.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "À qualifications égales, une personne favorise systématiquement les membres de son club.",
+        "Une option reste choisie principalement parce qu'elle est celle utilisée depuis longtemps.",
+        "Un pari chanceux est jugé excellent malgré un raisonnement initial faible.",
+        "Une personne donne des estimations très certaines qui se révèlent souvent fausses."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0097",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Effet de simple exposition",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Tendance possible à apprécier davantage un stimulus devenu familier par répétition.",
+      "exp": "Effet de simple exposition : Tendance possible à apprécier davantage un stimulus devenu familier par répétition.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Effet de simple exposition",
+        "Biais rétrospectif",
+        "Effet de vérité illusoire",
+        "Effet de primauté"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0102",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Biais de négativité",
+      "type": "S",
+      "q": "Que désigne « Biais de négativité » ?",
+      "exp": "Biais de négativité : Poids disproportionné que peuvent prendre certaines informations négatives.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Tendance possible à apprécier davantage un stimulus devenu familier par répétition",
+        "Tendance à considérer un événement connu après coup comme plus prévisible qu'il ne l'était",
+        "Poids disproportionné que peuvent prendre certaines informations négatives",
+        "Évaluation d'une décision principalement d'après son résultat connu plutôt que les informations disponibles au moment du choix"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0134",
+      "chapter": "Jugements sociaux",
+      "concept": "Effet de faux consensus",
+      "type": "S",
+      "q": "Que désigne « Effet de faux consensus » ?",
+      "exp": "Effet de faux consensus : Surestimation du degré auquel les autres partagent nos opinions ou comportements.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Surestimation du degré auquel les autres partagent nos opinions ou comportements",
+        "Tendance à projeter ses préférences ou états actuels sur d'autres personnes ou sur son futur",
+        "Extension d'une impression positive globale ou d'une qualité à d'autres caractéristiques non établies",
+        "Tendance à attribuer ses succès à soi-même et ses échecs à des causes externes"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0179",
+      "chapter": "Choix et évaluation",
+      "concept": "Erreur de planification",
+      "type": "F",
+      "q": "Vrai ou faux ? « Erreur de planification » correspond à : Sous-estimation du temps, des coûts ou difficultés nécessaires à une tâche future.",
+      "exp": "Vrai. Sous-estimation du temps, des coûts ou difficultés nécessaires à une tâche future.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0166",
+      "chapter": "Jugements et probabilités",
+      "concept": "Erreur de conjonction",
+      "type": "F",
+      "q": "Vrai ou faux ? « Erreur de conjonction » correspond à : Sous-utilisation des fréquences préalables lors d'un jugement probabiliste.",
+      "exp": "Faux. Erreur de conjonction désigne : Jugement attribuant à deux événements conjoints une probabilité supérieure à celle de l'un d'eux.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0032",
+      "chapter": "Jugements et probabilités",
+      "concept": "Erreur du joueur",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Erreur du joueur » ?",
+      "exp": "Erreur du joueur : Croyance qu'une suite d'événements indépendants rend un résultat opposé plus probable. Exemple : Après cinq piles, un joueur pense que face doit nécessairement arriver bientôt.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "À qualifications égales, une personne favorise systématiquement les membres de son club.",
+        "Une option présentée comme 90 % de succès est préférée à la même option décrite comme 10 % d'échec.",
+        "Un projet est maintenu uniquement parce qu'une somme importante a déjà été dépensée.",
+        "Après cinq piles, un joueur pense que face doit nécessairement arriver bientôt."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0085",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Effet de primauté",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Influence accrue des éléments présentés en premier sur certaines impressions ou certains souvenirs.",
+      "exp": "Effet de primauté : Influence accrue des éléments présentés en premier sur certaines impressions ou certains souvenirs.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Biais rétrospectif",
+        "Effet de simple exposition",
+        "Effet de primauté",
+        "Biais de négativité"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0069",
+      "chapter": "Choix et évaluation",
+      "concept": "Biais d'optimisme",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Tendance à sous-estimer certains risques personnels ou surestimer les résultats favorables.",
+      "exp": "Biais d'optimisme : Tendance à sous-estimer certains risques personnels ou surestimer les résultats favorables.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Erreur de planification",
+        "Biais d'optimisme",
+        "Biais du coût irrécupérable",
+        "Effet de défaut"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0106",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Biais de résultat",
+      "type": "S",
+      "q": "Que désigne « Biais de résultat » ?",
+      "exp": "Biais de résultat : Évaluation d'une décision principalement d'après son résultat connu plutôt que les informations disponibles au moment du choix.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Meilleure disponibilité de certains éléments présentés récemment",
+        "Influence accrue des éléments présentés en premier sur certaines impressions ou certains souvenirs",
+        "Évaluation d'une décision principalement d'après son résultat connu plutôt que les informations disponibles au moment du choix",
+        "Tension pouvant résulter de cognitions ou comportements incompatibles"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0073",
+      "chapter": "Choix et évaluation",
+      "concept": "Erreur de planification",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Sous-estimation du temps, des coûts ou difficultés nécessaires à une tâche future.",
+      "exp": "Erreur de planification : Sous-estimation du temps, des coûts ou difficultés nécessaires à une tâche future.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Erreur de planification",
+        "Effet de contraste",
+        "Effet de dotation",
+        "Biais de statu quo"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0118",
+      "chapter": "Jugements sociaux",
+      "concept": "Effet de corne",
+      "type": "S",
+      "q": "Que désigne « Effet de corne » ?",
+      "exp": "Effet de corne : Extension d'une impression négative à d'autres caractéristiques non établies.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Tendance à favoriser les personnes appartenant à son propre groupe",
+        "Acceptation d'une description vague et générale comme particulièrement personnelle",
+        "Extension d'une impression positive globale ou d'une qualité à d'autres caractéristiques non établies",
+        "Extension d'une impression négative à d'autres caractéristiques non établies"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0083",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Biais rétrospectif",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Après un résultat électoral, une personne affirme qu'il était évident depuis le départ.",
+      "exp": "Biais rétrospectif : Tendance à considérer un événement connu après coup comme plus prévisible qu'il ne l'était.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Dissonance cognitive",
+        "Effet de récence",
+        "Biais rétrospectif",
+        "Effet de simple exposition"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0196",
+      "chapter": "Jugements sociaux",
+      "concept": "Pensée de groupe",
+      "type": "F",
+      "q": "Vrai ou faux ? « Pensée de groupe » correspond à : Modification d'un jugement ou comportement sous l'influence d'un groupe.",
+      "exp": "Faux. Pensée de groupe désigne : Dynamique collective où la recherche d'accord peut empêcher l'examen critique des alternatives.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0193",
+      "chapter": "Jugements sociaux",
+      "concept": "Biais d'endogroupe",
+      "type": "F",
+      "q": "Vrai ou faux ? « Biais d'endogroupe » correspond à : Tendance à favoriser les personnes appartenant à son propre groupe.",
+      "exp": "Vrai. Tendance à favoriser les personnes appartenant à son propre groupe.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0175",
+      "chapter": "Choix et évaluation",
+      "concept": "Effet de défaut",
+      "type": "F",
+      "q": "Vrai ou faux ? « Effet de défaut » correspond à : Influence de l'option présélectionnée sur les décisions.",
+      "exp": "Vrai. Influence de l'option présélectionnée sur les décisions.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0167",
+      "chapter": "Jugements et probabilités",
+      "concept": "Illusion des séries",
+      "type": "F",
+      "q": "Vrai ou faux ? « Illusion des séries » correspond à : Perception de motifs significatifs dans des suites aléatoires.",
+      "exp": "Vrai. Perception de motifs significatifs dans des suites aléatoires.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0048",
+      "chapter": "Choix et évaluation",
+      "concept": "Effet de cadrage",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Effet de cadrage » ?",
+      "exp": "Effet de cadrage : Modification d'une décision selon la présentation d'informations équivalentes. Exemple : Une option présentée comme 90 % de succès est préférée à la même option décrite comme 10 % d'échec.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Une option présentée comme 90 % de succès est préférée à la même option décrite comme 10 % d'échec.",
+        "Un retard est attribué au caractère d'une personne sans considérer un incident de transport.",
+        "Une maladresse isolée conduit à juger une personne mauvaise dans tous les domaines.",
+        "Un candidat jugé sympathique est supposé compétent sans évaluation de ses compétences."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0049",
+      "chapter": "Choix et évaluation",
+      "concept": "Effet de dotation",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Tendance à valoriser davantage un objet parce qu'on le possède.",
+      "exp": "Effet de dotation : Tendance à valoriser davantage un objet parce qu'on le possède.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Aversion aux pertes",
+        "Biais du coût irrécupérable",
+        "Effet de dotation",
+        "Biais du présent"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0090",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Effet de récence",
+      "type": "S",
+      "q": "Que désigne « Effet de récence » ?",
+      "exp": "Effet de récence : Meilleure disponibilité de certains éléments présentés récemment.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Tendance possible à apprécier davantage un stimulus devenu familier par répétition",
+        "Influence accrue des éléments présentés en premier sur certaines impressions ou certains souvenirs",
+        "Évaluation d'une décision principalement d'après son résultat connu plutôt que les informations disponibles au moment du choix",
+        "Meilleure disponibilité de certains éléments présentés récemment"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0173",
+      "chapter": "Choix et évaluation",
+      "concept": "Effet de dotation",
+      "type": "F",
+      "q": "Vrai ou faux ? « Effet de dotation » correspond à : Tendance à valoriser davantage un objet parce qu'on le possède.",
+      "exp": "Vrai. Tendance à valoriser davantage un objet parce qu'on le possède.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0074",
+      "chapter": "Choix et évaluation",
+      "concept": "Erreur de planification",
+      "type": "S",
+      "q": "Que désigne « Erreur de planification » ?",
+      "exp": "Erreur de planification : Sous-estimation du temps, des coûts ou difficultés nécessaires à une tâche future.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Influence de l'option présélectionnée sur les décisions",
+        "Préférence pour la situation actuelle indépendamment des mérites des alternatives",
+        "Sous-estimation du temps, des coûts ou difficultés nécessaires à une tâche future",
+        "Prise en compte de coûts passés impossibles à récupérer dans une décision qui devrait porter sur les coûts et bénéfices futurs"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0151",
+      "chapter": "Jugements sociaux",
+      "concept": "Effet Barnum",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Un portrait de personnalité applicable à beaucoup de gens semble décrire précisément son lecteur.",
+      "exp": "Effet Barnum : Acceptation d'une description vague et générale comme particulièrement personnelle.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Biais d'autocomplaisance",
+        "Pensée de groupe",
+        "Biais de projection",
+        "Effet Barnum"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0026",
+      "chapter": "Jugements et probabilités",
+      "concept": "Illusion des séries",
+      "type": "S",
+      "q": "Que désigne « Illusion des séries » ?",
+      "exp": "Illusion des séries : Perception de motifs significatifs dans des suites aléatoires.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Sous-utilisation des fréquences préalables lors d'un jugement probabiliste",
+        "Confiance dans ses jugements supérieure à leur exactitude ou précision effective",
+        "Jugement de probabilité fondé sur la ressemblance avec un prototype",
+        "Perception de motifs significatifs dans des suites aléatoires"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0135",
+      "chapter": "Jugements sociaux",
+      "concept": "Effet de faux consensus",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Une personne pense que presque tout le monde préfère son mode de travail.",
+      "exp": "Effet de faux consensus : Surestimation du degré auquel les autres partagent nos opinions ou comportements.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Conformisme",
+        "Effet de faux consensus",
+        "Biais de projection",
+        "Biais d'endogroupe"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0189",
+      "chapter": "Jugements sociaux",
+      "concept": "Effet de halo",
+      "type": "F",
+      "q": "Vrai ou faux ? « Effet de halo » correspond à : Extension d'une impression positive globale ou d'une qualité à d'autres caractéristiques non établies.",
+      "exp": "Vrai. Extension d'une impression positive globale ou d'une qualité à d'autres caractéristiques non établies.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0132",
+      "chapter": "Jugements sociaux",
+      "concept": "Biais d'endogroupe",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Biais d'endogroupe » ?",
+      "exp": "Biais d'endogroupe : Tendance à favoriser les personnes appartenant à son propre groupe. Exemple : À qualifications égales, une personne favorise systématiquement les membres de son club.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Un premier prix affiché influence le montant qu'un acheteur juge raisonnable.",
+        "Après un reportage marquant, une personne surestime la fréquence de l'événement présenté.",
+        "Après cinq piles, un joueur pense que face doit nécessairement arriver bientôt.",
+        "À qualifications égales, une personne favorise systématiquement les membres de son club."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0014",
+      "chapter": "Jugements et probabilités",
+      "concept": "Heuristique de représentativité",
+      "type": "S",
+      "q": "Que désigne « Heuristique de représentativité » ?",
+      "exp": "Heuristique de représentativité : Jugement de probabilité fondé sur la ressemblance avec un prototype.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Jugement de probabilité fondé sur la ressemblance avec un prototype",
+        "Tendance à privilégier les éléments favorables à une croyance déjà formée",
+        "Estimation de fréquence ou probabilité à partir de la facilité de rappeler des exemples",
+        "Jugement attribuant à deux événements conjoints une probabilité supérieure à celle de l'un d'eux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0124",
+      "chapter": "Jugements sociaux",
+      "concept": "Erreur fondamentale d'attribution",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Erreur fondamentale d'attribution » ?",
+      "exp": "Erreur fondamentale d'attribution : Tendance à surestimer les dispositions personnelles et négliger la situation dans l'explication du comportement d'autrui. Exemple : Un retard est attribué au caractère d'une personne sans considérer un incident de transport.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Un retard est attribué au caractère d'une personne sans considérer un incident de transport.",
+        "Les utilisateurs acceptent souvent un réglage activé par défaut sans le comparer aux autres.",
+        "Les derniers mots d'une liste sont souvent plus faciles à rappeler immédiatement.",
+        "Une description détaillée rend deux caractéristiques simultanées plus plausibles qu'une seule."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0067",
+      "chapter": "Choix et évaluation",
+      "concept": "Biais du présent",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Une personne renonce à un bénéfice futur plus important pour un avantage immédiat.",
+      "exp": "Biais du présent : Préférence disproportionnée pour les récompenses immédiates par rapport aux récompenses différées.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Aversion aux pertes",
+        "Biais du présent",
+        "Effet de dotation",
+        "Biais du coût irrécupérable"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0065",
+      "chapter": "Choix et évaluation",
+      "concept": "Biais du présent",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Préférence disproportionnée pour les récompenses immédiates par rapport aux récompenses différées.",
+      "exp": "Biais du présent : Préférence disproportionnée pour les récompenses immédiates par rapport aux récompenses différées.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Effet de dotation",
+        "Biais d'optimisme",
+        "Biais du présent",
+        "Aversion aux pertes"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0192",
+      "chapter": "Jugements sociaux",
+      "concept": "Biais d'autocomplaisance",
+      "type": "F",
+      "q": "Vrai ou faux ? « Biais d'autocomplaisance » correspond à : Extension d'une impression positive globale ou d'une qualité à d'autres caractéristiques non établies.",
+      "exp": "Faux. Biais d'autocomplaisance désigne : Tendance à attribuer ses succès à soi-même et ses échecs à des causes externes.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0021",
+      "chapter": "Jugements et probabilités",
+      "concept": "Erreur de conjonction",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Jugement attribuant à deux événements conjoints une probabilité supérieure à celle de l'un d'eux.",
+      "exp": "Erreur de conjonction : Jugement attribuant à deux événements conjoints une probabilité supérieure à celle de l'un d'eux.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Erreur de conjonction",
+        "Ancrage",
+        "Excès de confiance",
+        "Illusion des séries"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0096",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Effet de vérité illusoire",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Effet de vérité illusoire » ?",
+      "exp": "Effet de vérité illusoire : Augmentation de la crédibilité perçue d'une affirmation répétée, même sans nouvelle preuve. Exemple : Une rumeur paraît plus plausible après avoir été lue plusieurs fois.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Une personne suppose que son envie actuelle restera identique demain malgré un contexte différent.",
+        "Un individu croit être moins exposé qu'autrui à un risque comparable sans justification.",
+        "Une rumeur paraît plus plausible après avoir été lue plusieurs fois.",
+        "Une personne demande plus pour vendre un objet que ce qu'elle aurait accepté de payer pour l'acquérir."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0094",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Effet de vérité illusoire",
+      "type": "S",
+      "q": "Que désigne « Effet de vérité illusoire » ?",
+      "exp": "Effet de vérité illusoire : Augmentation de la crédibilité perçue d'une affirmation répétée, même sans nouvelle preuve.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Tension pouvant résulter de cognitions ou comportements incompatibles",
+        "Meilleure disponibilité de certains éléments présentés récemment",
+        "Augmentation de la crédibilité perçue d'une affirmation répétée, même sans nouvelle preuve",
+        "Poids disproportionné que peuvent prendre certaines informations négatives"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0037",
+      "chapter": "Jugements et probabilités",
+      "concept": "Excès de confiance",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Confiance dans ses jugements supérieure à leur exactitude ou précision effective.",
+      "exp": "Excès de confiance : Confiance dans ses jugements supérieure à leur exactitude ou précision effective.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Heuristique de représentativité",
+        "Biais de confirmation",
+        "Excès de confiance",
+        "Ancrage"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0036",
+      "chapter": "Jugements et probabilités",
+      "concept": "Biais de survie",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Biais de survie » ?",
+      "exp": "Biais de survie : Analyse limitée aux cas qui ont franchi un filtre de sélection. Exemple : On étudie les entreprises prospères sans examiner les entreprises ayant disparu.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Un produit semble peu cher juste après avoir vu un produit exceptionnellement coûteux.",
+        "Une information est acceptée uniquement parce qu'une personnalité prestigieuse l'affirme hors de son domaine.",
+        "On étudie les entreprises prospères sans examiner les entreprises ayant disparu.",
+        "Une maladresse isolée conduit à juger une personne mauvaise dans tous les domaines."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0080",
+      "chapter": "Choix et évaluation",
+      "concept": "Effet de contraste",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Effet de contraste » ?",
+      "exp": "Effet de contraste : Modification d'une évaluation sous l'influence d'un élément de comparaison récent. Exemple : Un produit semble peu cher juste après avoir vu un produit exceptionnellement coûteux.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Une maladresse isolée conduit à juger une personne mauvaise dans tous les domaines.",
+        "On étudie les entreprises prospères sans examiner les entreprises ayant disparu.",
+        "Un premier prix affiché influence le montant qu'un acheteur juge raisonnable.",
+        "Un produit semble peu cher juste après avoir vu un produit exceptionnellement coûteux."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0130",
+      "chapter": "Jugements sociaux",
+      "concept": "Biais d'endogroupe",
+      "type": "S",
+      "q": "Que désigne « Biais d'endogroupe » ?",
+      "exp": "Biais d'endogroupe : Tendance à favoriser les personnes appartenant à son propre groupe.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Modification d'un jugement ou comportement sous l'influence d'un groupe",
+        "Extension d'une impression négative à d'autres caractéristiques non établies",
+        "Tendance à accorder trop de poids à une affirmation en raison du statut de son émetteur",
+        "Tendance à favoriser les personnes appartenant à son propre groupe"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0034",
+      "chapter": "Jugements et probabilités",
+      "concept": "Biais de survie",
+      "type": "S",
+      "q": "Que désigne « Biais de survie » ?",
+      "exp": "Biais de survie : Analyse limitée aux cas qui ont franchi un filtre de sélection.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Analyse limitée aux cas qui ont franchi un filtre de sélection",
+        "Confiance dans ses jugements supérieure à leur exactitude ou précision effective",
+        "Perception de motifs significatifs dans des suites aléatoires",
+        "Croyance qu'une suite d'événements indépendants rend un résultat opposé plus probable"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0115",
+      "chapter": "Jugements sociaux",
+      "concept": "Effet de halo",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Un candidat jugé sympathique est supposé compétent sans évaluation de ses compétences.",
+      "exp": "Effet de halo : Extension d'une impression positive globale ou d'une qualité à d'autres caractéristiques non établies.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Conformisme",
+        "Effet de faux consensus",
+        "Effet de halo",
+        "Pensée de groupe"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0038",
+      "chapter": "Jugements et probabilités",
+      "concept": "Excès de confiance",
+      "type": "S",
+      "q": "Que désigne « Excès de confiance » ?",
+      "exp": "Excès de confiance : Confiance dans ses jugements supérieure à leur exactitude ou précision effective.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Perception de motifs significatifs dans des suites aléatoires",
+        "Confiance dans ses jugements supérieure à leur exactitude ou précision effective",
+        "Analyse limitée aux cas qui ont franchi un filtre de sélection",
+        "Sous-utilisation des fréquences préalables lors d'un jugement probabiliste"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0143",
+      "chapter": "Jugements sociaux",
+      "concept": "Pensée de groupe",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Un comité tait les objections pour préserver une apparente unanimité.",
+      "exp": "Pensée de groupe : Dynamique collective où la recherche d'accord peut empêcher l'examen critique des alternatives.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Effet de corne",
+        "Effet Barnum",
+        "Pensée de groupe",
+        "Erreur fondamentale d'attribution"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0070",
+      "chapter": "Choix et évaluation",
+      "concept": "Biais d'optimisme",
+      "type": "S",
+      "q": "Que désigne « Biais d'optimisme » ?",
+      "exp": "Biais d'optimisme : Tendance à sous-estimer certains risques personnels ou surestimer les résultats favorables.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Tendance à sous-estimer certains risques personnels ou surestimer les résultats favorables",
+        "Préférence disproportionnée pour les récompenses immédiates par rapport aux récompenses différées",
+        "Modification d'une évaluation sous l'influence d'un élément de comparaison récent",
+        "Sous-estimation du temps, des coûts ou difficultés nécessaires à une tâche future"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0066",
+      "chapter": "Choix et évaluation",
+      "concept": "Biais du présent",
+      "type": "S",
+      "q": "Que désigne « Biais du présent » ?",
+      "exp": "Biais du présent : Préférence disproportionnée pour les récompenses immédiates par rapport aux récompenses différées.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Tendance à sous-estimer certains risques personnels ou surestimer les résultats favorables",
+        "Tendance à valoriser davantage un objet parce qu'on le possède",
+        "Modification d'une évaluation sous l'influence d'un élément de comparaison récent",
+        "Préférence disproportionnée pour les récompenses immédiates par rapport aux récompenses différées"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0051",
+      "chapter": "Choix et évaluation",
+      "concept": "Effet de dotation",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Une personne demande plus pour vendre un objet que ce qu'elle aurait accepté de payer pour l'acquérir.",
+      "exp": "Effet de dotation : Tendance à valoriser davantage un objet parce qu'on le possède.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Effet de contraste",
+        "Biais d'optimisme",
+        "Erreur de planification",
+        "Effet de dotation"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0122",
+      "chapter": "Jugements sociaux",
+      "concept": "Erreur fondamentale d'attribution",
+      "type": "S",
+      "q": "Que désigne « Erreur fondamentale d'attribution » ?",
+      "exp": "Erreur fondamentale d'attribution : Tendance à surestimer les dispositions personnelles et négliger la situation dans l'explication du comportement d'autrui.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Dynamique collective où la recherche d'accord peut empêcher l'examen critique des alternatives",
+        "Extension d'une impression positive globale ou d'une qualité à d'autres caractéristiques non établies",
+        "Modification d'un jugement ou comportement sous l'influence d'un groupe",
+        "Tendance à surestimer les dispositions personnelles et négliger la situation dans l'explication du comportement d'autrui"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0156",
+      "chapter": "Jugements sociaux",
+      "concept": "Effet du témoin",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Effet du témoin » ?",
+      "exp": "Effet du témoin : Réduction possible de la probabilité d'intervention individuelle lorsque d'autres témoins sont présents. Exemple : Dans une situation ambiguë, chacun attend que quelqu'un d'autre prenne l'initiative.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Dans une situation ambiguë, chacun attend que quelqu'un d'autre prenne l'initiative.",
+        "Une personne refuse un échange par crainte de perdre une somme égale au gain possible.",
+        "Un lecteur ne consulte que les articles qui soutiennent son opinion initiale.",
+        "Une personne voit une stratégie cachée dans une série de lancers indépendants."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0197",
+      "chapter": "Jugements sociaux",
+      "concept": "Biais d'autorité",
+      "type": "F",
+      "q": "Vrai ou faux ? « Biais d'autorité » correspond à : Tendance à accorder trop de poids à une affirmation en raison du statut de son émetteur.",
+      "exp": "Vrai. Tendance à accorder trop de poids à une affirmation en raison du statut de son émetteur.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0027",
+      "chapter": "Jugements et probabilités",
+      "concept": "Illusion des séries",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Une personne voit une stratégie cachée dans une série de lancers indépendants.",
+      "exp": "Illusion des séries : Perception de motifs significatifs dans des suites aléatoires.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Illusion des séries",
+        "Erreur de conjonction",
+        "Heuristique de disponibilité",
+        "Négligence du taux de base"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0187",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Biais de résultat",
+      "type": "F",
+      "q": "Vrai ou faux ? « Biais de résultat » correspond à : Évaluation d'une décision principalement d'après son résultat connu plutôt que les informations disponibles au moment du choix.",
+      "exp": "Vrai. Évaluation d'une décision principalement d'après son résultat connu plutôt que les informations disponibles au moment du choix.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0057",
+      "chapter": "Choix et évaluation",
+      "concept": "Effet de défaut",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Influence de l'option présélectionnée sur les décisions.",
+      "exp": "Effet de défaut : Influence de l'option présélectionnée sur les décisions.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Aversion aux pertes",
+        "Effet de défaut",
+        "Effet de cadrage",
+        "Effet de contraste"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0112",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Dissonance cognitive",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Dissonance cognitive » ?",
+      "exp": "Dissonance cognitive : Tension pouvant résulter de cognitions ou comportements incompatibles. Exemple : Après une action contraire à ses valeurs, une personne cherche à justifier son choix.",
+      "source": "https://dictionary.apa.org/cognitive-dissonance",
+      "options": [
+        "Une personne voit une stratégie cachée dans une série de lancers indépendants.",
+        "Après une action contraire à ses valeurs, une personne cherche à justifier son choix.",
+        "Un individu croit être moins exposé qu'autrui à un risque comparable sans justification.",
+        "Une équipe prévoit un délai très court malgré des retards réguliers sur des projets similaires."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0079",
+      "chapter": "Choix et évaluation",
+      "concept": "Effet de contraste",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Un produit semble peu cher juste après avoir vu un produit exceptionnellement coûteux.",
+      "exp": "Effet de contraste : Modification d'une évaluation sous l'influence d'un élément de comparaison récent.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Biais du présent",
+        "Biais de statu quo",
+        "Effet de défaut",
+        "Effet de contraste"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0160",
+      "chapter": "Jugements sociaux",
+      "concept": "Biais de projection",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Biais de projection » ?",
+      "exp": "Biais de projection : Tendance à projeter ses préférences ou états actuels sur d'autres personnes ou sur son futur. Exemple : Une personne suppose que son envie actuelle restera identique demain malgré un contexte différent.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Une équipe prévoit un délai très court malgré des retards réguliers sur des projets similaires.",
+        "Une personne suppose que son envie actuelle restera identique demain malgré un contexte différent.",
+        "Après une action contraire à ses valeurs, une personne cherche à justifier son choix.",
+        "Une rumeur paraît plus plausible après avoir été lue plusieurs fois."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0191",
+      "chapter": "Jugements sociaux",
+      "concept": "Erreur fondamentale d'attribution",
+      "type": "F",
+      "q": "Vrai ou faux ? « Erreur fondamentale d'attribution » correspond à : Tendance à surestimer les dispositions personnelles et négliger la situation dans l'explication du comportement d'autrui.",
+      "exp": "Vrai. Tendance à surestimer les dispositions personnelles et négliger la situation dans l'explication du comportement d'autrui.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0133",
+      "chapter": "Jugements sociaux",
+      "concept": "Effet de faux consensus",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Surestimation du degré auquel les autres partagent nos opinions ou comportements.",
+      "exp": "Effet de faux consensus : Surestimation du degré auquel les autres partagent nos opinions ou comportements.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Effet de faux consensus",
+        "Biais d'endogroupe",
+        "Effet du témoin",
+        "Biais d'autocomplaisance"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0180",
+      "chapter": "Choix et évaluation",
+      "concept": "Effet de contraste",
+      "type": "F",
+      "q": "Vrai ou faux ? « Effet de contraste » correspond à : Influence de l'option présélectionnée sur les décisions.",
+      "exp": "Faux. Effet de contraste désigne : Modification d'une évaluation sous l'influence d'un élément de comparaison récent.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0144",
+      "chapter": "Jugements sociaux",
+      "concept": "Pensée de groupe",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Pensée de groupe » ?",
+      "exp": "Pensée de groupe : Dynamique collective où la recherche d'accord peut empêcher l'examen critique des alternatives. Exemple : Un comité tait les objections pour préserver une apparente unanimité.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Un commentaire défavorable domine l'impression laissée par de nombreux retours positifs.",
+        "Un premier prix affiché influence le montant qu'un acheteur juge raisonnable.",
+        "Après un résultat électoral, une personne affirme qu'il était évident depuis le départ.",
+        "Un comité tait les objections pour préserver une apparente unanimité."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0138",
+      "chapter": "Jugements sociaux",
+      "concept": "Conformisme",
+      "type": "S",
+      "q": "Que désigne « Conformisme » ?",
+      "exp": "Conformisme : Modification d'un jugement ou comportement sous l'influence d'un groupe.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Tendance à favoriser les personnes appartenant à son propre groupe",
+        "Tendance à projeter ses préférences ou états actuels sur d'autres personnes ou sur son futur",
+        "Tendance à attribuer ses succès à soi-même et ses échecs à des causes externes",
+        "Modification d'un jugement ou comportement sous l'influence d'un groupe"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0092",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Effet de récence",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Effet de récence » ?",
+      "exp": "Effet de récence : Meilleure disponibilité de certains éléments présentés récemment. Exemple : Les derniers mots d'une liste sont souvent plus faciles à rappeler immédiatement.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Un portrait de personnalité applicable à beaucoup de gens semble décrire précisément son lecteur.",
+        "Les derniers mots d'une liste sont souvent plus faciles à rappeler immédiatement.",
+        "Une option présentée comme 90 % de succès est préférée à la même option décrite comme 10 % d'échec.",
+        "On étudie les entreprises prospères sans examiner les entreprises ayant disparu."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0060",
+      "chapter": "Choix et évaluation",
+      "concept": "Effet de défaut",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Effet de défaut » ?",
+      "exp": "Effet de défaut : Influence de l'option présélectionnée sur les décisions. Exemple : Les utilisateurs acceptent souvent un réglage activé par défaut sans le comparer aux autres.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Les utilisateurs acceptent souvent un réglage activé par défaut sans le comparer aux autres.",
+        "Un premier prix affiché influence le montant qu'un acheteur juge raisonnable.",
+        "Un candidat jugé sympathique est supposé compétent sans évaluation de ses compétences.",
+        "À qualifications égales, une personne favorise systématiquement les membres de son club."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0052",
+      "chapter": "Choix et évaluation",
+      "concept": "Effet de dotation",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Effet de dotation » ?",
+      "exp": "Effet de dotation : Tendance à valoriser davantage un objet parce qu'on le possède. Exemple : Une personne demande plus pour vendre un objet que ce qu'elle aurait accepté de payer pour l'acquérir.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Un candidat jugé sympathique est supposé compétent sans évaluation de ses compétences.",
+        "Un portrait de personnalité applicable à beaucoup de gens semble décrire précisément son lecteur.",
+        "Une personne demande plus pour vendre un objet que ce qu'elle aurait accepté de payer pour l'acquérir.",
+        "Un comité tait les objections pour préserver une apparente unanimité."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0142",
+      "chapter": "Jugements sociaux",
+      "concept": "Pensée de groupe",
+      "type": "S",
+      "q": "Que désigne « Pensée de groupe » ?",
+      "exp": "Pensée de groupe : Dynamique collective où la recherche d'accord peut empêcher l'examen critique des alternatives.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Dynamique collective où la recherche d'accord peut empêcher l'examen critique des alternatives",
+        "Extension d'une impression positive globale ou d'une qualité à d'autres caractéristiques non établies",
+        "Tendance à surestimer les dispositions personnelles et négliger la situation dans l'explication du comportement d'autrui",
+        "Surestimation du degré auquel les autres partagent nos opinions ou comportements"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0013",
+      "chapter": "Jugements et probabilités",
+      "concept": "Heuristique de représentativité",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Jugement de probabilité fondé sur la ressemblance avec un prototype.",
+      "exp": "Heuristique de représentativité : Jugement de probabilité fondé sur la ressemblance avec un prototype.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Heuristique de représentativité",
+        "Ancrage",
+        "Négligence du taux de base",
+        "Erreur de conjonction"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0120",
+      "chapter": "Jugements sociaux",
+      "concept": "Effet de corne",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Effet de corne » ?",
+      "exp": "Effet de corne : Extension d'une impression négative à d'autres caractéristiques non établies. Exemple : Une maladresse isolée conduit à juger une personne mauvaise dans tous les domaines.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Une maladresse isolée conduit à juger une personne mauvaise dans tous les domaines.",
+        "Un individu croit être moins exposé qu'autrui à un risque comparable sans justification.",
+        "Une personne refuse un échange par crainte de perdre une somme égale au gain possible.",
+        "Une personne donne des estimations très certaines qui se révèlent souvent fausses."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0043",
+      "chapter": "Choix et évaluation",
+      "concept": "Aversion aux pertes",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Une personne refuse un échange par crainte de perdre une somme égale au gain possible.",
+      "exp": "Aversion aux pertes : Tendance, dans certains cadres de décision, à ressentir plus fortement une perte qu'un gain équivalent.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Effet de cadrage",
+        "Biais d'optimisme",
+        "Aversion aux pertes",
+        "Erreur de planification"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-q0063",
+      "chapter": "Choix et évaluation",
+      "concept": "Biais du coût irrécupérable",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Un projet est maintenu uniquement parce qu'une somme importante a déjà été dépensée.",
+      "exp": "Biais du coût irrécupérable : Prise en compte de coûts passés impossibles à récupérer dans une décision qui devrait porter sur les coûts et bénéfices futurs.",
+      "source": "https://dictionary.apa.org/",
+      "options": [
+        "Biais du coût irrécupérable",
+        "Biais de statu quo",
+        "Effet de défaut",
+        "Aversion aux pertes"
+      ],
+      "correct": [
+        0
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "id": "mbiaiscognitifs-r0001",
+      "type": "flashcard",
+      "chapter": "Jugements et probabilités",
+      "concept": "Biais de confirmation",
+      "prompt": "Définis ou identifie : Biais de confirmation",
+      "answer": "Tendance à privilégier les éléments favorables à une croyance déjà formée"
+    },
+    {
+      "id": "mbiaiscognitifs-r0002",
+      "type": "flashcard",
+      "chapter": "Jugements et probabilités",
+      "concept": "Ancrage",
+      "prompt": "Définis ou identifie : Ancrage",
+      "answer": "Influence excessive d'une valeur initiale sur une estimation ultérieure"
+    },
+    {
+      "id": "mbiaiscognitifs-r0003",
+      "type": "flashcard",
+      "chapter": "Jugements et probabilités",
+      "concept": "Heuristique de disponibilité",
+      "prompt": "Définis ou identifie : Heuristique de disponibilité",
+      "answer": "Estimation de fréquence ou probabilité à partir de la facilité de rappeler des exemples"
+    },
+    {
+      "id": "mbiaiscognitifs-r0004",
+      "type": "flashcard",
+      "chapter": "Jugements et probabilités",
+      "concept": "Heuristique de représentativité",
+      "prompt": "Définis ou identifie : Heuristique de représentativité",
+      "answer": "Jugement de probabilité fondé sur la ressemblance avec un prototype"
+    },
+    {
+      "id": "mbiaiscognitifs-r0005",
+      "type": "flashcard",
+      "chapter": "Jugements et probabilités",
+      "concept": "Négligence du taux de base",
+      "prompt": "Définis ou identifie : Négligence du taux de base",
+      "answer": "Sous-utilisation des fréquences préalables lors d'un jugement probabiliste"
+    },
+    {
+      "id": "mbiaiscognitifs-r0006",
+      "type": "flashcard",
+      "chapter": "Jugements et probabilités",
+      "concept": "Erreur de conjonction",
+      "prompt": "Définis ou identifie : Erreur de conjonction",
+      "answer": "Jugement attribuant à deux événements conjoints une probabilité supérieure à celle de l'un d'eux"
+    },
+    {
+      "id": "mbiaiscognitifs-r0007",
+      "type": "flashcard",
+      "chapter": "Jugements et probabilités",
+      "concept": "Illusion des séries",
+      "prompt": "Définis ou identifie : Illusion des séries",
+      "answer": "Perception de motifs significatifs dans des suites aléatoires"
+    },
+    {
+      "id": "mbiaiscognitifs-r0008",
+      "type": "flashcard",
+      "chapter": "Jugements et probabilités",
+      "concept": "Erreur du joueur",
+      "prompt": "Définis ou identifie : Erreur du joueur",
+      "answer": "Croyance qu'une suite d'événements indépendants rend un résultat opposé plus probable"
+    },
+    {
+      "id": "mbiaiscognitifs-r0009",
+      "type": "flashcard",
+      "chapter": "Jugements et probabilités",
+      "concept": "Biais de survie",
+      "prompt": "Définis ou identifie : Biais de survie",
+      "answer": "Analyse limitée aux cas qui ont franchi un filtre de sélection"
+    },
+    {
+      "id": "mbiaiscognitifs-r0010",
+      "type": "flashcard",
+      "chapter": "Jugements et probabilités",
+      "concept": "Excès de confiance",
+      "prompt": "Définis ou identifie : Excès de confiance",
+      "answer": "Confiance dans ses jugements supérieure à leur exactitude ou précision effective"
+    },
+    {
+      "id": "mbiaiscognitifs-r0011",
+      "type": "flashcard",
+      "chapter": "Choix et évaluation",
+      "concept": "Aversion aux pertes",
+      "prompt": "Définis ou identifie : Aversion aux pertes",
+      "answer": "Tendance, dans certains cadres de décision, à ressentir plus fortement une perte qu'un gain équivalent"
+    },
+    {
+      "id": "mbiaiscognitifs-r0012",
+      "type": "flashcard",
+      "chapter": "Choix et évaluation",
+      "concept": "Effet de cadrage",
+      "prompt": "Définis ou identifie : Effet de cadrage",
+      "answer": "Modification d'une décision selon la présentation d'informations équivalentes"
+    },
+    {
+      "id": "mbiaiscognitifs-r0013",
+      "type": "flashcard",
+      "chapter": "Choix et évaluation",
+      "concept": "Effet de dotation",
+      "prompt": "Définis ou identifie : Effet de dotation",
+      "answer": "Tendance à valoriser davantage un objet parce qu'on le possède"
+    },
+    {
+      "id": "mbiaiscognitifs-r0014",
+      "type": "flashcard",
+      "chapter": "Choix et évaluation",
+      "concept": "Biais de statu quo",
+      "prompt": "Définis ou identifie : Biais de statu quo",
+      "answer": "Préférence pour la situation actuelle indépendamment des mérites des alternatives"
+    },
+    {
+      "id": "mbiaiscognitifs-r0015",
+      "type": "flashcard",
+      "chapter": "Choix et évaluation",
+      "concept": "Effet de défaut",
+      "prompt": "Définis ou identifie : Effet de défaut",
+      "answer": "Influence de l'option présélectionnée sur les décisions"
+    },
+    {
+      "id": "mbiaiscognitifs-r0016",
+      "type": "flashcard",
+      "chapter": "Choix et évaluation",
+      "concept": "Biais du coût irrécupérable",
+      "prompt": "Définis ou identifie : Biais du coût irrécupérable",
+      "answer": "Prise en compte de coûts passés impossibles à récupérer dans une décision qui devrait porter sur les coûts et bénéfices futurs"
+    },
+    {
+      "id": "mbiaiscognitifs-r0017",
+      "type": "flashcard",
+      "chapter": "Choix et évaluation",
+      "concept": "Biais du présent",
+      "prompt": "Définis ou identifie : Biais du présent",
+      "answer": "Préférence disproportionnée pour les récompenses immédiates par rapport aux récompenses différées"
+    },
+    {
+      "id": "mbiaiscognitifs-r0018",
+      "type": "flashcard",
+      "chapter": "Choix et évaluation",
+      "concept": "Biais d'optimisme",
+      "prompt": "Définis ou identifie : Biais d'optimisme",
+      "answer": "Tendance à sous-estimer certains risques personnels ou surestimer les résultats favorables"
+    },
+    {
+      "id": "mbiaiscognitifs-r0019",
+      "type": "flashcard",
+      "chapter": "Choix et évaluation",
+      "concept": "Erreur de planification",
+      "prompt": "Définis ou identifie : Erreur de planification",
+      "answer": "Sous-estimation du temps, des coûts ou difficultés nécessaires à une tâche future"
+    },
+    {
+      "id": "mbiaiscognitifs-r0020",
+      "type": "flashcard",
+      "chapter": "Choix et évaluation",
+      "concept": "Effet de contraste",
+      "prompt": "Définis ou identifie : Effet de contraste",
+      "answer": "Modification d'une évaluation sous l'influence d'un élément de comparaison récent"
+    },
+    {
+      "id": "mbiaiscognitifs-r0021",
+      "type": "flashcard",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Biais rétrospectif",
+      "prompt": "Définis ou identifie : Biais rétrospectif",
+      "answer": "Tendance à considérer un événement connu après coup comme plus prévisible qu'il ne l'était"
+    },
+    {
+      "id": "mbiaiscognitifs-r0022",
+      "type": "flashcard",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Effet de primauté",
+      "prompt": "Définis ou identifie : Effet de primauté",
+      "answer": "Influence accrue des éléments présentés en premier sur certaines impressions ou certains souvenirs"
+    },
+    {
+      "id": "mbiaiscognitifs-r0023",
+      "type": "flashcard",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Effet de récence",
+      "prompt": "Définis ou identifie : Effet de récence",
+      "answer": "Meilleure disponibilité de certains éléments présentés récemment"
+    },
+    {
+      "id": "mbiaiscognitifs-r0024",
+      "type": "flashcard",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Effet de vérité illusoire",
+      "prompt": "Définis ou identifie : Effet de vérité illusoire",
+      "answer": "Augmentation de la crédibilité perçue d'une affirmation répétée, même sans nouvelle preuve"
+    },
+    {
+      "id": "mbiaiscognitifs-r0025",
+      "type": "flashcard",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Effet de simple exposition",
+      "prompt": "Définis ou identifie : Effet de simple exposition",
+      "answer": "Tendance possible à apprécier davantage un stimulus devenu familier par répétition"
+    },
+    {
+      "id": "mbiaiscognitifs-r0026",
+      "type": "flashcard",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Biais de négativité",
+      "prompt": "Définis ou identifie : Biais de négativité",
+      "answer": "Poids disproportionné que peuvent prendre certaines informations négatives"
+    },
+    {
+      "id": "mbiaiscognitifs-r0027",
+      "type": "flashcard",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Biais de résultat",
+      "prompt": "Définis ou identifie : Biais de résultat",
+      "answer": "Évaluation d'une décision principalement d'après son résultat connu plutôt que les informations disponibles au moment du choix"
+    },
+    {
+      "id": "mbiaiscognitifs-r0028",
+      "type": "flashcard",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Dissonance cognitive",
+      "prompt": "Définis ou identifie : Dissonance cognitive",
+      "answer": "Tension pouvant résulter de cognitions ou comportements incompatibles"
+    },
+    {
+      "id": "mbiaiscognitifs-r0029",
+      "type": "flashcard",
+      "chapter": "Jugements sociaux",
+      "concept": "Effet de halo",
+      "prompt": "Définis ou identifie : Effet de halo",
+      "answer": "Extension d'une impression positive globale ou d'une qualité à d'autres caractéristiques non établies"
+    },
+    {
+      "id": "mbiaiscognitifs-r0030",
+      "type": "flashcard",
+      "chapter": "Jugements sociaux",
+      "concept": "Effet de corne",
+      "prompt": "Définis ou identifie : Effet de corne",
+      "answer": "Extension d'une impression négative à d'autres caractéristiques non établies"
+    },
+    {
+      "id": "mbiaiscognitifs-r0031",
+      "type": "flashcard",
+      "chapter": "Jugements sociaux",
+      "concept": "Erreur fondamentale d'attribution",
+      "prompt": "Définis ou identifie : Erreur fondamentale d'attribution",
+      "answer": "Tendance à surestimer les dispositions personnelles et négliger la situation dans l'explication du comportement d'autrui"
+    },
+    {
+      "id": "mbiaiscognitifs-r0032",
+      "type": "flashcard",
+      "chapter": "Jugements sociaux",
+      "concept": "Biais d'autocomplaisance",
+      "prompt": "Définis ou identifie : Biais d'autocomplaisance",
+      "answer": "Tendance à attribuer ses succès à soi-même et ses échecs à des causes externes"
+    },
+    {
+      "id": "mbiaiscognitifs-r0033",
+      "type": "flashcard",
+      "chapter": "Jugements sociaux",
+      "concept": "Biais d'endogroupe",
+      "prompt": "Définis ou identifie : Biais d'endogroupe",
+      "answer": "Tendance à favoriser les personnes appartenant à son propre groupe"
+    },
+    {
+      "id": "mbiaiscognitifs-r0034",
+      "type": "flashcard",
+      "chapter": "Jugements sociaux",
+      "concept": "Effet de faux consensus",
+      "prompt": "Définis ou identifie : Effet de faux consensus",
+      "answer": "Surestimation du degré auquel les autres partagent nos opinions ou comportements"
+    },
+    {
+      "id": "mbiaiscognitifs-r0035",
+      "type": "flashcard",
+      "chapter": "Jugements sociaux",
+      "concept": "Conformisme",
+      "prompt": "Définis ou identifie : Conformisme",
+      "answer": "Modification d'un jugement ou comportement sous l'influence d'un groupe"
+    },
+    {
+      "id": "mbiaiscognitifs-r0036",
+      "type": "flashcard",
+      "chapter": "Jugements sociaux",
+      "concept": "Pensée de groupe",
+      "prompt": "Définis ou identifie : Pensée de groupe",
+      "answer": "Dynamique collective où la recherche d'accord peut empêcher l'examen critique des alternatives"
+    },
+    {
+      "id": "mbiaiscognitifs-r0037",
+      "type": "flashcard",
+      "chapter": "Jugements sociaux",
+      "concept": "Biais d'autorité",
+      "prompt": "Définis ou identifie : Biais d'autorité",
+      "answer": "Tendance à accorder trop de poids à une affirmation en raison du statut de son émetteur"
+    },
+    {
+      "id": "mbiaiscognitifs-r0038",
+      "type": "flashcard",
+      "chapter": "Jugements sociaux",
+      "concept": "Effet Barnum",
+      "prompt": "Définis ou identifie : Effet Barnum",
+      "answer": "Acceptation d'une description vague et générale comme particulièrement personnelle"
+    },
+    {
+      "id": "mbiaiscognitifs-r0039",
+      "type": "flashcard",
+      "chapter": "Jugements sociaux",
+      "concept": "Effet du témoin",
+      "prompt": "Définis ou identifie : Effet du témoin",
+      "answer": "Réduction possible de la probabilité d'intervention individuelle lorsque d'autres témoins sont présents"
+    },
+    {
+      "id": "mbiaiscognitifs-r0040",
+      "type": "flashcard",
+      "chapter": "Jugements sociaux",
+      "concept": "Biais de projection",
+      "prompt": "Définis ou identifie : Biais de projection",
+      "answer": "Tendance à projeter ses préférences ou états actuels sur d'autres personnes ou sur son futur"
+    },
+    {
+      "id": "mbiaiscognitifs-r0041",
+      "type": "match",
+      "chapter": "Jugements et probabilités",
+      "concept": "Jugements et probabilités",
+      "prompt": "Associe chaque notion à son repère.",
+      "answer": "Biais de confirmation : Tendance à privilégier les éléments favorables à une croyance déjà formée ; Ancrage : Influence excessive d'une valeur initiale sur une estimation ultérieure ; Heuristique de disponibilité : Estimation de fréquence ou probabilité à partir de la facilité de rappeler des exemples ; Heuristique de représentativité : Jugement de probabilité fondé sur la ressemblance avec un prototype",
+      "parts": [
+        {
+          "prompt": "Biais de confirmation",
+          "answer": "Tendance à privilégier les éléments favorables à une croyance déjà formée"
+        },
+        {
+          "prompt": "Ancrage",
+          "answer": "Influence excessive d'une valeur initiale sur une estimation ultérieure"
+        },
+        {
+          "prompt": "Heuristique de disponibilité",
+          "answer": "Estimation de fréquence ou probabilité à partir de la facilité de rappeler des exemples"
+        },
+        {
+          "prompt": "Heuristique de représentativité",
+          "answer": "Jugement de probabilité fondé sur la ressemblance avec un prototype"
+        }
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-r0042",
+      "type": "recall",
+      "chapter": "Jugements et probabilités",
+      "concept": "Jugements et probabilités",
+      "prompt": "Sans support, restitue ces notions : Biais de confirmation, Ancrage, Heuristique de disponibilité, Heuristique de représentativité.",
+      "answer": "Biais de confirmation : Tendance à privilégier les éléments favorables à une croyance déjà formée ; Ancrage : Influence excessive d'une valeur initiale sur une estimation ultérieure ; Heuristique de disponibilité : Estimation de fréquence ou probabilité à partir de la facilité de rappeler des exemples ; Heuristique de représentativité : Jugement de probabilité fondé sur la ressemblance avec un prototype"
+    },
+    {
+      "id": "mbiaiscognitifs-r0043",
+      "type": "explain",
+      "chapter": "Jugements et probabilités",
+      "concept": "Biais de confirmation",
+      "prompt": "Explique avec tes mots le lien entre Biais de confirmation et cette situation : Un lecteur ne consulte que les articles qui soutiennent son opinion initiale.",
+      "answer": "Tendance à privilégier les éléments favorables à une croyance déjà formée Exemple : Un lecteur ne consulte que les articles qui soutiennent son opinion initiale."
+    },
+    {
+      "id": "mbiaiscognitifs-r0044",
+      "type": "explain",
+      "chapter": "Jugements et probabilités",
+      "concept": "Ancrage",
+      "prompt": "Explique avec tes mots le lien entre Ancrage et cette situation : Un premier prix affiché influence le montant qu'un acheteur juge raisonnable.",
+      "answer": "Influence excessive d'une valeur initiale sur une estimation ultérieure Exemple : Un premier prix affiché influence le montant qu'un acheteur juge raisonnable."
+    },
+    {
+      "id": "mbiaiscognitifs-r0045",
+      "type": "map",
+      "chapter": "Jugements et probabilités",
+      "concept": "Jugements et probabilités",
+      "prompt": "Notions rattachées au chapitre : Jugements et probabilités",
+      "answer": "Biais de confirmation : Tendance à privilégier les éléments favorables à une croyance déjà formée ; Ancrage : Influence excessive d'une valeur initiale sur une estimation ultérieure ; Heuristique de disponibilité : Estimation de fréquence ou probabilité à partir de la facilité de rappeler des exemples ; Heuristique de représentativité : Jugement de probabilité fondé sur la ressemblance avec un prototype",
+      "parts": [
+        {
+          "prompt": "Biais de confirmation",
+          "answer": "Définition : Tendance à privilégier les éléments favorables à une croyance déjà formée"
+        },
+        {
+          "prompt": "Ancrage",
+          "answer": "Définition : Influence excessive d'une valeur initiale sur une estimation ultérieure"
+        },
+        {
+          "prompt": "Heuristique de disponibilité",
+          "answer": "Définition : Estimation de fréquence ou probabilité à partir de la facilité de rappeler des exemples"
+        },
+        {
+          "prompt": "Heuristique de représentativité",
+          "answer": "Définition : Jugement de probabilité fondé sur la ressemblance avec un prototype"
+        }
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-r0046",
+      "type": "match",
+      "chapter": "Choix et évaluation",
+      "concept": "Choix et évaluation",
+      "prompt": "Associe chaque notion à son repère.",
+      "answer": "Aversion aux pertes : Tendance, dans certains cadres de décision, à ressentir plus fortement une perte qu'un gain équivalent ; Effet de cadrage : Modification d'une décision selon la présentation d'informations équivalentes ; Effet de dotation : Tendance à valoriser davantage un objet parce qu'on le possède ; Biais de statu quo : Préférence pour la situation actuelle indépendamment des mérites des alternatives",
+      "parts": [
+        {
+          "prompt": "Aversion aux pertes",
+          "answer": "Tendance, dans certains cadres de décision, à ressentir plus fortement une perte qu'un gain équivalent"
+        },
+        {
+          "prompt": "Effet de cadrage",
+          "answer": "Modification d'une décision selon la présentation d'informations équivalentes"
+        },
+        {
+          "prompt": "Effet de dotation",
+          "answer": "Tendance à valoriser davantage un objet parce qu'on le possède"
+        },
+        {
+          "prompt": "Biais de statu quo",
+          "answer": "Préférence pour la situation actuelle indépendamment des mérites des alternatives"
+        }
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-r0047",
+      "type": "recall",
+      "chapter": "Choix et évaluation",
+      "concept": "Choix et évaluation",
+      "prompt": "Sans support, restitue ces notions : Aversion aux pertes, Effet de cadrage, Effet de dotation, Biais de statu quo.",
+      "answer": "Aversion aux pertes : Tendance, dans certains cadres de décision, à ressentir plus fortement une perte qu'un gain équivalent ; Effet de cadrage : Modification d'une décision selon la présentation d'informations équivalentes ; Effet de dotation : Tendance à valoriser davantage un objet parce qu'on le possède ; Biais de statu quo : Préférence pour la situation actuelle indépendamment des mérites des alternatives"
+    },
+    {
+      "id": "mbiaiscognitifs-r0048",
+      "type": "explain",
+      "chapter": "Choix et évaluation",
+      "concept": "Aversion aux pertes",
+      "prompt": "Explique avec tes mots le lien entre Aversion aux pertes et cette situation : Une personne refuse un échange par crainte de perdre une somme égale au gain possible.",
+      "answer": "Tendance, dans certains cadres de décision, à ressentir plus fortement une perte qu'un gain équivalent Exemple : Une personne refuse un échange par crainte de perdre une somme égale au gain possible."
+    },
+    {
+      "id": "mbiaiscognitifs-r0049",
+      "type": "explain",
+      "chapter": "Choix et évaluation",
+      "concept": "Effet de cadrage",
+      "prompt": "Explique avec tes mots le lien entre Effet de cadrage et cette situation : Une option présentée comme 90 % de succès est préférée à la même option décrite comme 10 % d'échec.",
+      "answer": "Modification d'une décision selon la présentation d'informations équivalentes Exemple : Une option présentée comme 90 % de succès est préférée à la même option décrite comme 10 % d'échec."
+    },
+    {
+      "id": "mbiaiscognitifs-r0050",
+      "type": "map",
+      "chapter": "Choix et évaluation",
+      "concept": "Choix et évaluation",
+      "prompt": "Notions rattachées au chapitre : Choix et évaluation",
+      "answer": "Aversion aux pertes : Tendance, dans certains cadres de décision, à ressentir plus fortement une perte qu'un gain équivalent ; Effet de cadrage : Modification d'une décision selon la présentation d'informations équivalentes ; Effet de dotation : Tendance à valoriser davantage un objet parce qu'on le possède ; Biais de statu quo : Préférence pour la situation actuelle indépendamment des mérites des alternatives",
+      "parts": [
+        {
+          "prompt": "Aversion aux pertes",
+          "answer": "Définition : Tendance, dans certains cadres de décision, à ressentir plus fortement une perte qu'un gain équivalent"
+        },
+        {
+          "prompt": "Effet de cadrage",
+          "answer": "Définition : Modification d'une décision selon la présentation d'informations équivalentes"
+        },
+        {
+          "prompt": "Effet de dotation",
+          "answer": "Définition : Tendance à valoriser davantage un objet parce qu'on le possède"
+        },
+        {
+          "prompt": "Biais de statu quo",
+          "answer": "Définition : Préférence pour la situation actuelle indépendamment des mérites des alternatives"
+        }
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-r0051",
+      "type": "match",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Mémoire et interprétation",
+      "prompt": "Associe chaque notion à son repère.",
+      "answer": "Biais rétrospectif : Tendance à considérer un événement connu après coup comme plus prévisible qu'il ne l'était ; Effet de primauté : Influence accrue des éléments présentés en premier sur certaines impressions ou certains souvenirs ; Effet de récence : Meilleure disponibilité de certains éléments présentés récemment ; Effet de vérité illusoire : Augmentation de la crédibilité perçue d'une affirmation répétée, même sans nouvelle preuve",
+      "parts": [
+        {
+          "prompt": "Biais rétrospectif",
+          "answer": "Tendance à considérer un événement connu après coup comme plus prévisible qu'il ne l'était"
+        },
+        {
+          "prompt": "Effet de primauté",
+          "answer": "Influence accrue des éléments présentés en premier sur certaines impressions ou certains souvenirs"
+        },
+        {
+          "prompt": "Effet de récence",
+          "answer": "Meilleure disponibilité de certains éléments présentés récemment"
+        },
+        {
+          "prompt": "Effet de vérité illusoire",
+          "answer": "Augmentation de la crédibilité perçue d'une affirmation répétée, même sans nouvelle preuve"
+        }
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-r0052",
+      "type": "recall",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Mémoire et interprétation",
+      "prompt": "Sans support, restitue ces notions : Biais rétrospectif, Effet de primauté, Effet de récence, Effet de vérité illusoire.",
+      "answer": "Biais rétrospectif : Tendance à considérer un événement connu après coup comme plus prévisible qu'il ne l'était ; Effet de primauté : Influence accrue des éléments présentés en premier sur certaines impressions ou certains souvenirs ; Effet de récence : Meilleure disponibilité de certains éléments présentés récemment ; Effet de vérité illusoire : Augmentation de la crédibilité perçue d'une affirmation répétée, même sans nouvelle preuve"
+    },
+    {
+      "id": "mbiaiscognitifs-r0053",
+      "type": "explain",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Biais rétrospectif",
+      "prompt": "Explique avec tes mots le lien entre Biais rétrospectif et cette situation : Après un résultat électoral, une personne affirme qu'il était évident depuis le départ.",
+      "answer": "Tendance à considérer un événement connu après coup comme plus prévisible qu'il ne l'était Exemple : Après un résultat électoral, une personne affirme qu'il était évident depuis le départ."
+    },
+    {
+      "id": "mbiaiscognitifs-r0054",
+      "type": "explain",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Effet de primauté",
+      "prompt": "Explique avec tes mots le lien entre Effet de primauté et cette situation : Une première information sur une personne influence durablement son jugement.",
+      "answer": "Influence accrue des éléments présentés en premier sur certaines impressions ou certains souvenirs Exemple : Une première information sur une personne influence durablement son jugement."
+    },
+    {
+      "id": "mbiaiscognitifs-r0055",
+      "type": "map",
+      "chapter": "Mémoire et interprétation",
+      "concept": "Mémoire et interprétation",
+      "prompt": "Notions rattachées au chapitre : Mémoire et interprétation",
+      "answer": "Biais rétrospectif : Tendance à considérer un événement connu après coup comme plus prévisible qu'il ne l'était ; Effet de primauté : Influence accrue des éléments présentés en premier sur certaines impressions ou certains souvenirs ; Effet de récence : Meilleure disponibilité de certains éléments présentés récemment ; Effet de vérité illusoire : Augmentation de la crédibilité perçue d'une affirmation répétée, même sans nouvelle preuve",
+      "parts": [
+        {
+          "prompt": "Biais rétrospectif",
+          "answer": "Définition : Tendance à considérer un événement connu après coup comme plus prévisible qu'il ne l'était"
+        },
+        {
+          "prompt": "Effet de primauté",
+          "answer": "Définition : Influence accrue des éléments présentés en premier sur certaines impressions ou certains souvenirs"
+        },
+        {
+          "prompt": "Effet de récence",
+          "answer": "Définition : Meilleure disponibilité de certains éléments présentés récemment"
+        },
+        {
+          "prompt": "Effet de vérité illusoire",
+          "answer": "Définition : Augmentation de la crédibilité perçue d'une affirmation répétée, même sans nouvelle preuve"
+        }
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-r0056",
+      "type": "match",
+      "chapter": "Jugements sociaux",
+      "concept": "Jugements sociaux",
+      "prompt": "Associe chaque notion à son repère.",
+      "answer": "Effet de halo : Extension d'une impression positive globale ou d'une qualité à d'autres caractéristiques non établies ; Effet de corne : Extension d'une impression négative à d'autres caractéristiques non établies ; Erreur fondamentale d'attribution : Tendance à surestimer les dispositions personnelles et négliger la situation dans l'explication du comportement d'autrui ; Biais d'autocomplaisance : Tendance à attribuer ses succès à soi-même et ses échecs à des causes externes",
+      "parts": [
+        {
+          "prompt": "Effet de halo",
+          "answer": "Extension d'une impression positive globale ou d'une qualité à d'autres caractéristiques non établies"
+        },
+        {
+          "prompt": "Effet de corne",
+          "answer": "Extension d'une impression négative à d'autres caractéristiques non établies"
+        },
+        {
+          "prompt": "Erreur fondamentale d'attribution",
+          "answer": "Tendance à surestimer les dispositions personnelles et négliger la situation dans l'explication du comportement d'autrui"
+        },
+        {
+          "prompt": "Biais d'autocomplaisance",
+          "answer": "Tendance à attribuer ses succès à soi-même et ses échecs à des causes externes"
+        }
+      ]
+    },
+    {
+      "id": "mbiaiscognitifs-r0057",
+      "type": "recall",
+      "chapter": "Jugements sociaux",
+      "concept": "Jugements sociaux",
+      "prompt": "Sans support, restitue ces notions : Effet de halo, Effet de corne, Erreur fondamentale d'attribution, Biais d'autocomplaisance.",
+      "answer": "Effet de halo : Extension d'une impression positive globale ou d'une qualité à d'autres caractéristiques non établies ; Effet de corne : Extension d'une impression négative à d'autres caractéristiques non établies ; Erreur fondamentale d'attribution : Tendance à surestimer les dispositions personnelles et négliger la situation dans l'explication du comportement d'autrui ; Biais d'autocomplaisance : Tendance à attribuer ses succès à soi-même et ses échecs à des causes externes"
+    },
+    {
+      "id": "mbiaiscognitifs-r0058",
+      "type": "explain",
+      "chapter": "Jugements sociaux",
+      "concept": "Effet de halo",
+      "prompt": "Explique avec tes mots le lien entre Effet de halo et cette situation : Un candidat jugé sympathique est supposé compétent sans évaluation de ses compétences.",
+      "answer": "Extension d'une impression positive globale ou d'une qualité à d'autres caractéristiques non établies Exemple : Un candidat jugé sympathique est supposé compétent sans évaluation de ses compétences."
+    },
+    {
+      "id": "mbiaiscognitifs-r0059",
+      "type": "explain",
+      "chapter": "Jugements sociaux",
+      "concept": "Effet de corne",
+      "prompt": "Explique avec tes mots le lien entre Effet de corne et cette situation : Une maladresse isolée conduit à juger une personne mauvaise dans tous les domaines.",
+      "answer": "Extension d'une impression négative à d'autres caractéristiques non établies Exemple : Une maladresse isolée conduit à juger une personne mauvaise dans tous les domaines."
+    },
+    {
+      "id": "mbiaiscognitifs-r0060",
+      "type": "map",
+      "chapter": "Jugements sociaux",
+      "concept": "Jugements sociaux",
+      "prompt": "Notions rattachées au chapitre : Jugements sociaux",
+      "answer": "Effet de halo : Extension d'une impression positive globale ou d'une qualité à d'autres caractéristiques non établies ; Effet de corne : Extension d'une impression négative à d'autres caractéristiques non établies ; Erreur fondamentale d'attribution : Tendance à surestimer les dispositions personnelles et négliger la situation dans l'explication du comportement d'autrui ; Biais d'autocomplaisance : Tendance à attribuer ses succès à soi-même et ses échecs à des causes externes",
+      "parts": [
+        {
+          "prompt": "Effet de halo",
+          "answer": "Définition : Extension d'une impression positive globale ou d'une qualité à d'autres caractéristiques non établies"
+        },
+        {
+          "prompt": "Effet de corne",
+          "answer": "Définition : Extension d'une impression négative à d'autres caractéristiques non établies"
+        },
+        {
+          "prompt": "Erreur fondamentale d'attribution",
+          "answer": "Définition : Tendance à surestimer les dispositions personnelles et négliger la situation dans l'explication du comportement d'autrui"
+        },
+        {
+          "prompt": "Biais d'autocomplaisance",
+          "answer": "Définition : Tendance à attribuer ses succès à soi-même et ses échecs à des causes externes"
+        }
+      ]
+    }
+  ]
+}

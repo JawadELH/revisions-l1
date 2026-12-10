@@ -1,0 +1,4167 @@
+{
+  "schemaVersion": 1,
+  "id": "mpenseecritique",
+  "name": "Pensée critique",
+  "minutes": 30,
+  "examCount": 30,
+  "extra": 40,
+  "back": true,
+  "version": 1,
+  "lineage": "mpenseecritique",
+  "provenance": "ia",
+  "description": "Raisonnement, erreurs argumentatives, sources et causalité. Séance standard proposée : 30 questions / 30 minutes. Contenu généré avec IA, à relire avant publication ; sources de référence et exemples pédagogiques originaux, sans validation indépendante.",
+  "sources": [
+    "https://plato.stanford.edu/entries/critical-thinking/",
+    "https://plato.stanford.edu/entries/fallacies/",
+    "https://plato.stanford.edu/entries/argument/",
+    "https://ed.stanford.edu/node/21844"
+  ],
+  "questions": [
+    {
+      "id": "mpenseecritique-q0046",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Homme de paille",
+      "type": "S",
+      "q": "Que désigne « Homme de paille » ?",
+      "exp": "Homme de paille : Déformation d'une position afin de réfuter une version plus facile à attaquer.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Attribution d'un lien causal sans preuves suffisantes",
+        "Argument qui vise la personne plutôt que les raisons pertinentes à la thèse",
+        "Présentation de deux options comme seules possibles alors que d'autres existent",
+        "Déformation d'une position afin de réfuter une version plus facile à attaquer"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0112",
+      "chapter": "Évaluer l'information",
+      "concept": "Preuve anecdotique",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Preuve anecdotique » ?",
+      "exp": "Preuve anecdotique : Témoignage ou cas isolé dont la portée générale est limitée. Exemple : Une seule expérience personnelle est avancée pour établir l'efficacité universelle d'une méthode.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Après des données et des raisons, un texte affirme le résultat qu'il veut justifier.",
+        "Un enquêteur compare plusieurs causes possibles à partir des indices disponibles.",
+        "L'âge influence à la fois la participation à une activité et un indicateur de santé.",
+        "Une seule expérience personnelle est avancée pour établir l'efficacité universelle d'une méthode."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0192",
+      "chapter": "Statistiques et causalité",
+      "concept": "Groupe de contrôle",
+      "type": "F",
+      "q": "Vrai ou faux ? « Groupe de contrôle » correspond à : Nombre d'unités observées dans une étude ou enquête.",
+      "exp": "Faux. Groupe de contrôle désigne : Groupe de comparaison utilisé pour mieux isoler l'effet d'une intervention.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0158",
+      "chapter": "Statistiques et causalité",
+      "concept": "Incertitude",
+      "type": "S",
+      "q": "Que désigne « Incertitude » ?",
+      "exp": "Incertitude : Limite de précision ou de confiance attachée à une mesure, un jugement ou une prévision.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Distorsion produite par une sélection non représentative ou liée au résultat étudié",
+        "Valeur centrale d'une distribution ordonnée, ou moyenne des deux centrales selon la convention usuelle",
+        "Groupe de comparaison utilisé pour mieux isoler l'effet d'une intervention",
+        "Limite de précision ou de confiance attachée à une mesure, un jugement ou une prévision"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0073",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Fausse cause",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Attribution d'un lien causal sans preuves suffisantes.",
+      "exp": "Fausse cause : Attribution d'un lien causal sans preuves suffisantes.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Appel indu à l'autorité",
+        "Fausse cause",
+        "Appel à la popularité",
+        "Homme de paille"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0116",
+      "chapter": "Évaluer l'information",
+      "concept": "Réplicabilité",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Réplicabilité » ?",
+      "exp": "Réplicabilité : Possibilité de reproduire une démarche ou un résultat selon les conventions de la discipline. Exemple : D'autres chercheurs appliquent un protocole comparable pour vérifier une observation.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "D'autres chercheurs appliquent un protocole comparable pour vérifier une observation.",
+        "On rejette une démonstration mathématique uniquement parce que son auteur est antipathique.",
+        "Après deux expériences négatives, quelqu'un affirme que tous les prestataires sont mauvais.",
+        "Un résultat survenu après un changement est imputé à ce changement sans examen des alternatives."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0118",
+      "chapter": "Statistiques et causalité",
+      "concept": "Corrélation",
+      "type": "S",
+      "q": "Que désigne « Corrélation » ?",
+      "exp": "Corrélation : Association statistique entre variables qui ne suffit pas à démontrer une causalité.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Nombre d'unités observées dans une étude ou enquête",
+        "Groupe de comparaison utilisé pour mieux isoler l'effet d'une intervention",
+        "Association statistique entre variables qui ne suffit pas à démontrer une causalité",
+        "Limite de précision ou de confiance attachée à une mesure, un jugement ou une prévision"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0034",
+      "chapter": "Structure du raisonnement",
+      "concept": "Validité déductive",
+      "type": "S",
+      "q": "Que désigne « Validité déductive » ?",
+      "exp": "Validité déductive : Propriété d'un argument dont les prémisses vraies ne peuvent coexister avec une conclusion fausse.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Proposition provisoire susceptible d'être examinée ou testée",
+        "Raisonnement tirant une généralisation ou une prévision à partir d'observations sans nécessité logique",
+        "Propriété d'un argument dont les prémisses vraies ne peuvent coexister avec une conclusion fausse",
+        "Énoncé qu'un argument cherche à établir"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0107",
+      "chapter": "Évaluer l'information",
+      "concept": "Citation hors contexte",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Une phrase conditionnelle devient une affirmation catégorique après suppression de la condition.",
+      "exp": "Citation hors contexte : Extrait utilisé en omettant les éléments qui modifient son sens.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Citation hors contexte",
+        "Lecture latérale",
+        "Date de publication",
+        "Réplicabilité"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0051",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Faux dilemme",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Un débat impose de choisir entre tout accepter ou tout refuser sans solution intermédiaire.",
+      "exp": "Faux dilemme : Présentation de deux options comme seules possibles alors que d'autres existent.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Généralisation hâtive",
+        "Faux dilemme",
+        "Homme de paille",
+        "Pente glissante non étayée"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0148",
+      "chapter": "Statistiques et causalité",
+      "concept": "Médiane",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Médiane » ?",
+      "exp": "Médiane : Valeur centrale d'une distribution ordonnée, ou moyenne des deux centrales selon la convention usuelle. Exemple : Dans la série 1, 4, 100, elle vaut 4.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Dans la série 1, 4, 100, elle vaut 4.",
+        "Un produit est déclaré efficace uniquement parce que beaucoup de personnes le recommandent.",
+        "Un résultat survenu après un changement est imputé à ce changement sans examen des alternatives.",
+        "Un enquêteur compare plusieurs causes possibles à partir des indices disponibles."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0121",
+      "chapter": "Statistiques et causalité",
+      "concept": "Variable confondante",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Facteur lié à la fois à l'exposition et au résultat susceptible de fausser l'association observée.",
+      "exp": "Variable confondante : Facteur lié à la fois à l'exposition et au résultat susceptible de fausser l'association observée.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Médiane",
+        "Risque relatif",
+        "Incertitude",
+        "Variable confondante"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0094",
+      "chapter": "Évaluer l'information",
+      "concept": "Recoupement",
+      "type": "S",
+      "q": "Que désigne « Recoupement » ?",
+      "exp": "Recoupement : Comparaison de plusieurs sources pertinentes et suffisamment indépendantes.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Information temporelle permettant notamment d'apprécier l'actualité d'une source",
+        "Situation où un intérêt secondaire peut compromettre l'impartialité d'un jugement",
+        "Source originale proche du fait ou de la production de l'information considérée",
+        "Comparaison de plusieurs sources pertinentes et suffisamment indépendantes"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0039",
+      "chapter": "Structure du raisonnement",
+      "concept": "Argument déductif solide",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Une déduction correcte repose sur des faits établis plutôt que des suppositions fausses.",
+      "exp": "Argument déductif solide : Argument déductivement valide dont les prémisses sont vraies.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Hypothèse",
+        "Prémisse",
+        "Argument déductif solide",
+        "Contre-exemple"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0077",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Argument d'ignorance",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Conclusion que quelque chose est vrai parce que sa fausseté n'a pas été démontrée, ou inversement.",
+      "exp": "Argument d'ignorance : Conclusion que quelque chose est vrai parce que sa fausseté n'a pas été démontrée, ou inversement.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Fausse cause",
+        "Pétition de principe",
+        "Pente glissante non étayée",
+        "Argument d'ignorance"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0141",
+      "chapter": "Statistiques et causalité",
+      "concept": "Moyenne arithmétique",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Somme des valeurs divisée par leur nombre.",
+      "exp": "Moyenne arithmétique : Somme des valeurs divisée par leur nombre.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Groupe de contrôle",
+        "Moyenne arithmétique",
+        "Incertitude",
+        "Corrélation"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0124",
+      "chapter": "Statistiques et causalité",
+      "concept": "Variable confondante",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Variable confondante » ?",
+      "exp": "Variable confondante : Facteur lié à la fois à l'exposition et au résultat susceptible de fausser l'association observée. Exemple : L'âge influence à la fois la participation à une activité et un indicateur de santé.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Plusieurs observations similaires soutiennent une tendance générale mais ne la garantissent pas.",
+        "L'âge influence à la fois la participation à une activité et un indicateur de santé.",
+        "Deux comptes rendus provenant de sources distinctes sont comparés avant de retenir un fait.",
+        "Une seule expérience personnelle est avancée pour établir l'efficacité universelle d'une méthode."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0166",
+      "chapter": "Structure du raisonnement",
+      "concept": "Induction",
+      "type": "F",
+      "q": "Vrai ou faux ? « Induction » correspond à : Énoncé qu'un argument cherche à établir.",
+      "exp": "Faux. Induction désigne : Raisonnement tirant une généralisation ou une prévision à partir d'observations sans nécessité logique.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0145",
+      "chapter": "Statistiques et causalité",
+      "concept": "Médiane",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Valeur centrale d'une distribution ordonnée, ou moyenne des deux centrales selon la convention usuelle.",
+      "exp": "Médiane : Valeur centrale d'une distribution ordonnée, ou moyenne des deux centrales selon la convention usuelle.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Moyenne arithmétique",
+        "Biais de sélection",
+        "Risque relatif",
+        "Médiane"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0075",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Fausse cause",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Un résultat survenu après un changement est imputé à ce changement sans examen des alternatives.",
+      "exp": "Fausse cause : Attribution d'un lien causal sans preuves suffisantes.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Faux dilemme",
+        "Homme de paille",
+        "Appel à la popularité",
+        "Fausse cause"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0106",
+      "chapter": "Évaluer l'information",
+      "concept": "Citation hors contexte",
+      "type": "S",
+      "q": "Que désigne « Citation hors contexte » ?",
+      "exp": "Citation hors contexte : Extrait utilisé en omettant les éléments qui modifient son sens.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Extrait utilisé en omettant les éléments qui modifient son sens",
+        "Comparaison de plusieurs sources pertinentes et suffisamment indépendantes",
+        "Possibilité de reproduire une démarche ou un résultat selon les conventions de la discipline",
+        "Source originale proche du fait ou de la production de l'information considérée"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0081",
+      "chapter": "Évaluer l'information",
+      "concept": "Source primaire",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Source originale proche du fait ou de la production de l'information considérée.",
+      "exp": "Source primaire : Source originale proche du fait ou de la production de l'information considérée.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Preuve anecdotique",
+        "Réplicabilité",
+        "Citation hors contexte",
+        "Source primaire"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0017",
+      "chapter": "Structure du raisonnement",
+      "concept": "Déduction",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Raisonnement dont la conclusion suit nécessairement des prémisses lorsqu'il est valide.",
+      "exp": "Déduction : Raisonnement dont la conclusion suit nécessairement des prémisses lorsqu'il est valide.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Prémisse",
+        "Argument",
+        "Déduction",
+        "Hypothèse"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0030",
+      "chapter": "Structure du raisonnement",
+      "concept": "Contre-exemple",
+      "type": "S",
+      "q": "Que désigne « Contre-exemple » ?",
+      "exp": "Contre-exemple : Cas qui suffit à réfuter une affirmation universelle s'il est valide.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Cas qui suffit à réfuter une affirmation universelle s'il est valide",
+        "Énoncé qui sert de point d'appui à un raisonnement",
+        "Ensemble d'énoncés où des raisons sont avancées pour soutenir une conclusion",
+        "Raisonnement tirant une généralisation ou une prévision à partir d'observations sans nécessité logique"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0019",
+      "chapter": "Structure du raisonnement",
+      "concept": "Déduction",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Tous les carrés ont quatre côtés ; cette figure est un carré ; elle a quatre côtés.",
+      "exp": "Déduction : Raisonnement dont la conclusion suit nécessairement des prémisses lorsqu'il est valide.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Prémisse",
+        "Déduction",
+        "Hypothèse",
+        "Abduction"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0025",
+      "chapter": "Structure du raisonnement",
+      "concept": "Abduction",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Inférence vers une explication jugée la meilleure parmi celles envisagées.",
+      "exp": "Abduction : Inférence vers une explication jugée la meilleure parmi celles envisagées.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Conclusion",
+        "Argument déductif solide",
+        "Abduction",
+        "Prémisse"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0014",
+      "chapter": "Structure du raisonnement",
+      "concept": "Hypothèse",
+      "type": "S",
+      "q": "Que désigne « Hypothèse » ?",
+      "exp": "Hypothèse : Proposition provisoire susceptible d'être examinée ou testée.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Cas qui suffit à réfuter une affirmation universelle s'il est valide",
+        "Proposition provisoire susceptible d'être examinée ou testée",
+        "Raisonnement dont la conclusion suit nécessairement des prémisses lorsqu'il est valide",
+        "Énoncé qui sert de point d'appui à un raisonnement"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0059",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Pente glissante non étayée",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Une règle mineure est présentée comme causant inévitablement une catastrophe sans mécanisme démontré.",
+      "exp": "Pente glissante non étayée : Affirmation qu'une première étape entraînera nécessairement une chaîne de conséquences sans justification suffisante.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Pente glissante non étayée",
+        "Appel indu à l'autorité",
+        "Attaque personnelle",
+        "Appel à la popularité"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0072",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Appel indu à l'autorité",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Appel indu à l'autorité » ?",
+      "exp": "Appel indu à l'autorité : Utilisation du prestige d'une personne comme preuve suffisante sans compétence ou éléments adaptés. Exemple : Une célébrité sans expertise scientifique est invoquée comme preuve décisive.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Une seule expérience personnelle est avancée pour établir l'efficacité universelle d'une méthode.",
+        "Tous les mammifères respirent est une raison utilisée dans une déduction.",
+        "Une célébrité sans expertise scientifique est invoquée comme preuve décisive.",
+        "D'autres chercheurs appliquent un protocole comparable pour vérifier une observation."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0044",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Attaque personnelle",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Attaque personnelle » ?",
+      "exp": "Attaque personnelle : Argument qui vise la personne plutôt que les raisons pertinentes à la thèse. Exemple : On rejette une démonstration mathématique uniquement parce que son auteur est antipathique.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Une personne défend une décision en donnant deux raisons vérifiables.",
+        "Un enquêteur compare plusieurs causes possibles à partir des indices disponibles.",
+        "On rejette une démonstration mathématique uniquement parce que son auteur est antipathique.",
+        "Un article ancien sur une réglementation est vérifié à la lumière du texte en vigueur."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0154",
+      "chapter": "Statistiques et causalité",
+      "concept": "Risque relatif",
+      "type": "S",
+      "q": "Que désigne « Risque relatif » ?",
+      "exp": "Risque relatif : Rapport entre les risques mesurés dans deux groupes comparables.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Valeur centrale d'une distribution ordonnée, ou moyenne des deux centrales selon la convention usuelle",
+        "Rapport entre les risques mesurés dans deux groupes comparables",
+        "Groupe de comparaison utilisé pour mieux isoler l'effet d'une intervention",
+        "Probabilité ou fréquence d'un événement dans une population sur une période définie"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0101",
+      "chapter": "Évaluer l'information",
+      "concept": "Date de publication",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Information temporelle permettant notamment d'apprécier l'actualité d'une source.",
+      "exp": "Date de publication : Information temporelle permettant notamment d'apprécier l'actualité d'une source.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Citation hors contexte",
+        "Recoupement",
+        "Date de publication",
+        "Réplicabilité"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0055",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Généralisation hâtive",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Après deux expériences négatives, quelqu'un affirme que tous les prestataires sont mauvais.",
+      "exp": "Généralisation hâtive : Conclusion générale tirée d'un ensemble d'observations insuffisant ou non représentatif.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Pente glissante non étayée",
+        "Fausse cause",
+        "Généralisation hâtive",
+        "Faux dilemme"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0167",
+      "chapter": "Structure du raisonnement",
+      "concept": "Abduction",
+      "type": "F",
+      "q": "Vrai ou faux ? « Abduction » correspond à : Inférence vers une explication jugée la meilleure parmi celles envisagées.",
+      "exp": "Vrai. Inférence vers une explication jugée la meilleure parmi celles envisagées.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0191",
+      "chapter": "Statistiques et causalité",
+      "concept": "Variable confondante",
+      "type": "F",
+      "q": "Vrai ou faux ? « Variable confondante » correspond à : Facteur lié à la fois à l'exposition et au résultat susceptible de fausser l'association observée.",
+      "exp": "Vrai. Facteur lié à la fois à l'exposition et au résultat susceptible de fausser l'association observée.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0180",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Argument d'ignorance",
+      "type": "F",
+      "q": "Vrai ou faux ? « Argument d'ignorance » correspond à : Déformation d'une position afin de réfuter une version plus facile à attaquer.",
+      "exp": "Faux. Argument d'ignorance désigne : Conclusion que quelque chose est vrai parce que sa fausseté n'a pas été démontrée, ou inversement.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0198",
+      "chapter": "Statistiques et causalité",
+      "concept": "Risque absolu",
+      "type": "F",
+      "q": "Vrai ou faux ? « Risque absolu » correspond à : Groupe de comparaison utilisé pour mieux isoler l'effet d'une intervention.",
+      "exp": "Faux. Risque absolu désigne : Probabilité ou fréquence d'un événement dans une population sur une période définie.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0048",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Homme de paille",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Homme de paille » ?",
+      "exp": "Homme de paille : Déformation d'une position afin de réfuter une version plus facile à attaquer. Exemple : Une demande de réduire un budget devient une prétendue volonté de supprimer tout service.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Deux comptes rendus provenant de sources distinctes sont comparés avant de retenir un fait.",
+        "Une personne défend une décision en donnant deux raisons vérifiables.",
+        "Un tirage détermine quel groupe reçoit une intervention.",
+        "Une demande de réduire un budget devient une prétendue volonté de supprimer tout service."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0088",
+      "chapter": "Évaluer l'information",
+      "concept": "Source secondaire",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Source secondaire » ?",
+      "exp": "Source secondaire : Source qui analyse ou synthétise des informations primaires. Exemple : Une étude historique interprète plusieurs archives.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Une règle mineure est présentée comme causant inévitablement une catastrophe sans mécanisme démontré.",
+        "Tous les mammifères respirent est une raison utilisée dans une déduction.",
+        "Une forme syllogistique correcte peut rester valide même si une prémisse est factuellement fausse.",
+        "Une étude historique interprète plusieurs archives."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0060",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Pente glissante non étayée",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Pente glissante non étayée » ?",
+      "exp": "Pente glissante non étayée : Affirmation qu'une première étape entraînera nécessairement une chaîne de conséquences sans justification suffisante. Exemple : Une règle mineure est présentée comme causant inévitablement une catastrophe sans mécanisme démontré.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Un texte de loi officiel est consulté pour connaître sa formulation exacte.",
+        "Une règle mineure est présentée comme causant inévitablement une catastrophe sans mécanisme démontré.",
+        "Une personne défend une décision en donnant deux raisons vérifiables.",
+        "Une étude historique interprète plusieurs archives."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0176",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Pétition de principe",
+      "type": "F",
+      "q": "Vrai ou faux ? « Pétition de principe » correspond à : Utilisation du prestige d'une personne comme preuve suffisante sans compétence ou éléments adaptés.",
+      "exp": "Faux. Pétition de principe désigne : Raisonnement qui suppose déjà ce qu'il prétend démontrer.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0009",
+      "chapter": "Structure du raisonnement",
+      "concept": "Conclusion",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Énoncé qu'un argument cherche à établir.",
+      "exp": "Conclusion : Énoncé qu'un argument cherche à établir.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Induction",
+        "Abduction",
+        "Conclusion",
+        "Prémisse"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0184",
+      "chapter": "Évaluer l'information",
+      "concept": "Recoupement",
+      "type": "F",
+      "q": "Vrai ou faux ? « Recoupement » correspond à : Témoignage ou cas isolé dont la portée générale est limitée.",
+      "exp": "Faux. Recoupement désigne : Comparaison de plusieurs sources pertinentes et suffisamment indépendantes.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0095",
+      "chapter": "Évaluer l'information",
+      "concept": "Recoupement",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Deux comptes rendus provenant de sources distinctes sont comparés avant de retenir un fait.",
+      "exp": "Recoupement : Comparaison de plusieurs sources pertinentes et suffisamment indépendantes.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Conflit d'intérêts",
+        "Recoupement",
+        "Date de publication",
+        "Réplicabilité"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0066",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Appel à la popularité",
+      "type": "S",
+      "q": "Que désigne « Appel à la popularité » ?",
+      "exp": "Appel à la popularité : Argument qui assimile la popularité d'une croyance à sa vérité.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Argument qui vise la personne plutôt que les raisons pertinentes à la thèse",
+        "Déformation d'une position afin de réfuter une version plus facile à attaquer",
+        "Conclusion générale tirée d'un ensemble d'observations insuffisant ou non représentatif",
+        "Argument qui assimile la popularité d'une croyance à sa vérité"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0045",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Homme de paille",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Déformation d'une position afin de réfuter une version plus facile à attaquer.",
+      "exp": "Homme de paille : Déformation d'une position afin de réfuter une version plus facile à attaquer.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Homme de paille",
+        "Fausse cause",
+        "Généralisation hâtive",
+        "Appel indu à l'autorité"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0187",
+      "chapter": "Évaluer l'information",
+      "concept": "Citation hors contexte",
+      "type": "F",
+      "q": "Vrai ou faux ? « Citation hors contexte » correspond à : Extrait utilisé en omettant les éléments qui modifient son sens.",
+      "exp": "Vrai. Extrait utilisé en omettant les éléments qui modifient son sens.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0002",
+      "chapter": "Structure du raisonnement",
+      "concept": "Argument",
+      "type": "S",
+      "q": "Que désigne « Argument » ?",
+      "exp": "Argument : Ensemble d'énoncés où des raisons sont avancées pour soutenir une conclusion.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Ensemble d'énoncés où des raisons sont avancées pour soutenir une conclusion",
+        "Énoncé qui sert de point d'appui à un raisonnement",
+        "Énoncé qu'un argument cherche à établir",
+        "Raisonnement dont la conclusion suit nécessairement des prémisses lorsqu'il est valide"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0079",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Argument d'ignorance",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? On affirme qu'une théorie est certaine uniquement parce que personne ne l'a encore réfutée.",
+      "exp": "Argument d'ignorance : Conclusion que quelque chose est vrai parce que sa fausseté n'a pas été démontrée, ou inversement.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Fausse cause",
+        "Argument d'ignorance",
+        "Appel à la popularité",
+        "Appel indu à l'autorité"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0153",
+      "chapter": "Statistiques et causalité",
+      "concept": "Risque relatif",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Rapport entre les risques mesurés dans deux groupes comparables.",
+      "exp": "Risque relatif : Rapport entre les risques mesurés dans deux groupes comparables.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Corrélation",
+        "Risque relatif",
+        "Groupe de contrôle",
+        "Variable confondante"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0029",
+      "chapter": "Structure du raisonnement",
+      "concept": "Contre-exemple",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Cas qui suffit à réfuter une affirmation universelle s'il est valide.",
+      "exp": "Contre-exemple : Cas qui suffit à réfuter une affirmation universelle s'il est valide.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Hypothèse",
+        "Contre-exemple",
+        "Conclusion",
+        "Argument déductif solide"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0137",
+      "chapter": "Statistiques et causalité",
+      "concept": "Taille d'échantillon",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Nombre d'unités observées dans une étude ou enquête.",
+      "exp": "Taille d'échantillon : Nombre d'unités observées dans une étude ou enquête.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Taille d'échantillon",
+        "Assignation aléatoire",
+        "Médiane",
+        "Groupe de contrôle"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0096",
+      "chapter": "Évaluer l'information",
+      "concept": "Recoupement",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Recoupement » ?",
+      "exp": "Recoupement : Comparaison de plusieurs sources pertinentes et suffisamment indépendantes. Exemple : Deux comptes rendus provenant de sources distinctes sont comparés avant de retenir un fait.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Deux comptes rendus provenant de sources distinctes sont comparés avant de retenir un fait.",
+        "Tous les carrés ont quatre côtés ; cette figure est un carré ; elle a quatre côtés.",
+        "Un risque de 4 % comparé à 2 % donne un rapport de 2.",
+        "Une déduction correcte repose sur des faits établis plutôt que des suppositions fausses."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0037",
+      "chapter": "Structure du raisonnement",
+      "concept": "Argument déductif solide",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Argument déductivement valide dont les prémisses sont vraies.",
+      "exp": "Argument déductif solide : Argument déductivement valide dont les prémisses sont vraies.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Abduction",
+        "Validité déductive",
+        "Argument",
+        "Argument déductif solide"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0177",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Appel à la popularité",
+      "type": "F",
+      "q": "Vrai ou faux ? « Appel à la popularité » correspond à : Argument qui assimile la popularité d'une croyance à sa vérité.",
+      "exp": "Vrai. Argument qui assimile la popularité d'une croyance à sa vérité.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0078",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Argument d'ignorance",
+      "type": "S",
+      "q": "Que désigne « Argument d'ignorance » ?",
+      "exp": "Argument d'ignorance : Conclusion que quelque chose est vrai parce que sa fausseté n'a pas été démontrée, ou inversement.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Conclusion générale tirée d'un ensemble d'observations insuffisant ou non représentatif",
+        "Conclusion que quelque chose est vrai parce que sa fausseté n'a pas été démontrée, ou inversement",
+        "Argument qui assimile la popularité d'une croyance à sa vérité",
+        "Argument qui vise la personne plutôt que les raisons pertinentes à la thèse"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0071",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Appel indu à l'autorité",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Une célébrité sans expertise scientifique est invoquée comme preuve décisive.",
+      "exp": "Appel indu à l'autorité : Utilisation du prestige d'une personne comme preuve suffisante sans compétence ou éléments adaptés.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Argument d'ignorance",
+        "Faux dilemme",
+        "Appel indu à l'autorité",
+        "Généralisation hâtive"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0108",
+      "chapter": "Évaluer l'information",
+      "concept": "Citation hors contexte",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Citation hors contexte » ?",
+      "exp": "Citation hors contexte : Extrait utilisé en omettant les éléments qui modifient son sens. Exemple : Une phrase conditionnelle devient une affirmation catégorique après suppression de la condition.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Une phrase conditionnelle devient une affirmation catégorique après suppression de la condition.",
+        "Dans la série 1, 4, 100, elle vaut 4.",
+        "Un débat impose de choisir entre tout accepter ou tout refuser sans solution intermédiaire.",
+        "Deux personnes sur cent subissent un événement pendant la période considérée."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0033",
+      "chapter": "Structure du raisonnement",
+      "concept": "Validité déductive",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Propriété d'un argument dont les prémisses vraies ne peuvent coexister avec une conclusion fausse.",
+      "exp": "Validité déductive : Propriété d'un argument dont les prémisses vraies ne peuvent coexister avec une conclusion fausse.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Conclusion",
+        "Induction",
+        "Validité déductive",
+        "Prémisse"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0089",
+      "chapter": "Évaluer l'information",
+      "concept": "Lecture latérale",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Évaluation d'une source en consultant d'autres sources indépendantes sur son auteur et ses affirmations.",
+      "exp": "Lecture latérale : Évaluation d'une source en consultant d'autres sources indépendantes sur son auteur et ses affirmations.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Lecture latérale",
+        "Citation hors contexte",
+        "Recoupement",
+        "Source primaire"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0067",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Appel à la popularité",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Un produit est déclaré efficace uniquement parce que beaucoup de personnes le recommandent.",
+      "exp": "Appel à la popularité : Argument qui assimile la popularité d'une croyance à sa vérité.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Pente glissante non étayée",
+        "Argument d'ignorance",
+        "Appel à la popularité",
+        "Fausse cause"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0063",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Pétition de principe",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Une règle est juste parce qu'elle est correcte, et correcte parce qu'elle est juste.",
+      "exp": "Pétition de principe : Raisonnement qui suppose déjà ce qu'il prétend démontrer.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Argument d'ignorance",
+        "Pétition de principe",
+        "Appel indu à l'autorité",
+        "Appel à la popularité"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0056",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Généralisation hâtive",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Généralisation hâtive » ?",
+      "exp": "Généralisation hâtive : Conclusion générale tirée d'un ensemble d'observations insuffisant ou non représentatif. Exemple : Après deux expériences négatives, quelqu'un affirme que tous les prestataires sont mauvais.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Une phrase conditionnelle devient une affirmation catégorique après suppression de la condition.",
+        "Un tirage détermine quel groupe reçoit une intervention.",
+        "Après deux expériences négatives, quelqu'un affirme que tous les prestataires sont mauvais.",
+        "Une seule expérience personnelle est avancée pour établir l'efficacité universelle d'une méthode."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0053",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Généralisation hâtive",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Conclusion générale tirée d'un ensemble d'observations insuffisant ou non représentatif.",
+      "exp": "Généralisation hâtive : Conclusion générale tirée d'un ensemble d'observations insuffisant ou non représentatif.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Généralisation hâtive",
+        "Faux dilemme",
+        "Pétition de principe",
+        "Pente glissante non étayée"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0057",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Pente glissante non étayée",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Affirmation qu'une première étape entraînera nécessairement une chaîne de conséquences sans justification suffisante.",
+      "exp": "Pente glissante non étayée : Affirmation qu'une première étape entraînera nécessairement une chaîne de conséquences sans justification suffisante.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Appel à la popularité",
+        "Faux dilemme",
+        "Homme de paille",
+        "Pente glissante non étayée"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0114",
+      "chapter": "Évaluer l'information",
+      "concept": "Réplicabilité",
+      "type": "S",
+      "q": "Que désigne « Réplicabilité » ?",
+      "exp": "Réplicabilité : Possibilité de reproduire une démarche ou un résultat selon les conventions de la discipline.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Information temporelle permettant notamment d'apprécier l'actualité d'une source",
+        "Extrait utilisé en omettant les éléments qui modifient son sens",
+        "Source qui analyse ou synthétise des informations primaires",
+        "Possibilité de reproduire une démarche ou un résultat selon les conventions de la discipline"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0119",
+      "chapter": "Statistiques et causalité",
+      "concept": "Corrélation",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Les ventes de glaces et les coups de soleil augmentent avec la température.",
+      "exp": "Corrélation : Association statistique entre variables qui ne suffit pas à démontrer une causalité.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Groupe de contrôle",
+        "Moyenne arithmétique",
+        "Médiane",
+        "Corrélation"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0138",
+      "chapter": "Statistiques et causalité",
+      "concept": "Taille d'échantillon",
+      "type": "S",
+      "q": "Que désigne « Taille d'échantillon » ?",
+      "exp": "Taille d'échantillon : Nombre d'unités observées dans une étude ou enquête.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Somme des valeurs divisée par leur nombre",
+        "Limite de précision ou de confiance attachée à une mesure, un jugement ou une prévision",
+        "Nombre d'unités observées dans une étude ou enquête",
+        "Facteur lié à la fois à l'exposition et au résultat susceptible de fausser l'association observée"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0038",
+      "chapter": "Structure du raisonnement",
+      "concept": "Argument déductif solide",
+      "type": "S",
+      "q": "Que désigne « Argument déductif solide » ?",
+      "exp": "Argument déductif solide : Argument déductivement valide dont les prémisses sont vraies.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Argument déductivement valide dont les prémisses sont vraies",
+        "Raisonnement tirant une généralisation ou une prévision à partir d'observations sans nécessité logique",
+        "Ensemble d'énoncés où des raisons sont avancées pour soutenir une conclusion",
+        "Énoncé qui sert de point d'appui à un raisonnement"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0159",
+      "chapter": "Statistiques et causalité",
+      "concept": "Incertitude",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Un résultat d'enquête est présenté avec une marge d'incertitude plutôt qu'un chiffre certain.",
+      "exp": "Incertitude : Limite de précision ou de confiance attachée à une mesure, un jugement ou une prévision.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Incertitude",
+        "Risque relatif",
+        "Taille d'échantillon",
+        "Biais de sélection"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0035",
+      "chapter": "Structure du raisonnement",
+      "concept": "Validité déductive",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Une forme syllogistique correcte peut rester valide même si une prémisse est factuellement fausse.",
+      "exp": "Validité déductive : Propriété d'un argument dont les prémisses vraies ne peuvent coexister avec une conclusion fausse.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Abduction",
+        "Induction",
+        "Validité déductive",
+        "Prémisse"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0085",
+      "chapter": "Évaluer l'information",
+      "concept": "Source secondaire",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Source qui analyse ou synthétise des informations primaires.",
+      "exp": "Source secondaire : Source qui analyse ou synthétise des informations primaires.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Citation hors contexte",
+        "Date de publication",
+        "Conflit d'intérêts",
+        "Source secondaire"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0149",
+      "chapter": "Statistiques et causalité",
+      "concept": "Risque absolu",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Probabilité ou fréquence d'un événement dans une population sur une période définie.",
+      "exp": "Risque absolu : Probabilité ou fréquence d'un événement dans une population sur une période définie.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Risque absolu",
+        "Incertitude",
+        "Taille d'échantillon",
+        "Variable confondante"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0200",
+      "chapter": "Statistiques et causalité",
+      "concept": "Incertitude",
+      "type": "F",
+      "q": "Vrai ou faux ? « Incertitude » correspond à : Valeur centrale d'une distribution ordonnée, ou moyenne des deux centrales selon la convention usuelle.",
+      "exp": "Faux. Incertitude désigne : Limite de précision ou de confiance attachée à une mesure, un jugement ou une prévision.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0103",
+      "chapter": "Évaluer l'information",
+      "concept": "Date de publication",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Un article ancien sur une réglementation est vérifié à la lumière du texte en vigueur.",
+      "exp": "Date de publication : Information temporelle permettant notamment d'apprécier l'actualité d'une source.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Source secondaire",
+        "Source primaire",
+        "Date de publication",
+        "Preuve anecdotique"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0050",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Faux dilemme",
+      "type": "S",
+      "q": "Que désigne « Faux dilemme » ?",
+      "exp": "Faux dilemme : Présentation de deux options comme seules possibles alors que d'autres existent.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Conclusion que quelque chose est vrai parce que sa fausseté n'a pas été démontrée, ou inversement",
+        "Argument qui assimile la popularité d'une croyance à sa vérité",
+        "Présentation de deux options comme seules possibles alors que d'autres existent",
+        "Utilisation du prestige d'une personne comme preuve suffisante sans compétence ou éléments adaptés"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0123",
+      "chapter": "Statistiques et causalité",
+      "concept": "Variable confondante",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? L'âge influence à la fois la participation à une activité et un indicateur de santé.",
+      "exp": "Variable confondante : Facteur lié à la fois à l'exposition et au résultat susceptible de fausser l'association observée.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Assignation aléatoire",
+        "Incertitude",
+        "Variable confondante",
+        "Risque absolu"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0076",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Fausse cause",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Fausse cause » ?",
+      "exp": "Fausse cause : Attribution d'un lien causal sans preuves suffisantes. Exemple : Un résultat survenu après un changement est imputé à ce changement sans examen des alternatives.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Une étude historique interprète plusieurs archives.",
+        "Un article ancien sur une réglementation est vérifié à la lumière du texte en vigueur.",
+        "Un résultat survenu après un changement est imputé à ce changement sans examen des alternatives.",
+        "Une seule expérience personnelle est avancée pour établir l'efficacité universelle d'une méthode."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0005",
+      "chapter": "Structure du raisonnement",
+      "concept": "Prémisse",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Énoncé qui sert de point d'appui à un raisonnement.",
+      "exp": "Prémisse : Énoncé qui sert de point d'appui à un raisonnement.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Argument",
+        "Prémisse",
+        "Contre-exemple",
+        "Conclusion"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0140",
+      "chapter": "Statistiques et causalité",
+      "concept": "Taille d'échantillon",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Taille d'échantillon » ?",
+      "exp": "Taille d'échantillon : Nombre d'unités observées dans une étude ou enquête. Exemple : Une estimation fondée sur dix personnes comporte souvent plus d'incertitude qu'une enquête comparable de grande taille.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Une estimation fondée sur dix personnes comporte souvent plus d'incertitude qu'une enquête comparable de grande taille.",
+        "Un résultat survenu après un changement est imputé à ce changement sans examen des alternatives.",
+        "Une forme syllogistique correcte peut rester valide même si une prémisse est factuellement fausse.",
+        "On affirme qu'une théorie est certaine uniquement parce que personne ne l'a encore réfutée."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0070",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Appel indu à l'autorité",
+      "type": "S",
+      "q": "Que désigne « Appel indu à l'autorité » ?",
+      "exp": "Appel indu à l'autorité : Utilisation du prestige d'une personne comme preuve suffisante sans compétence ou éléments adaptés.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Affirmation qu'une première étape entraînera nécessairement une chaîne de conséquences sans justification suffisante",
+        "Conclusion que quelque chose est vrai parce que sa fausseté n'a pas été démontrée, ou inversement",
+        "Utilisation du prestige d'une personne comme preuve suffisante sans compétence ou éléments adaptés",
+        "Argument qui assimile la popularité d'une croyance à sa vérité"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0125",
+      "chapter": "Statistiques et causalité",
+      "concept": "Groupe de contrôle",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Groupe de comparaison utilisé pour mieux isoler l'effet d'une intervention.",
+      "exp": "Groupe de contrôle : Groupe de comparaison utilisé pour mieux isoler l'effet d'une intervention.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Groupe de contrôle",
+        "Médiane",
+        "Moyenne arithmétique",
+        "Risque absolu"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0143",
+      "chapter": "Statistiques et causalité",
+      "concept": "Moyenne arithmétique",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Les nombres 2, 4 et 12 ont pour moyenne 6.",
+      "exp": "Moyenne arithmétique : Somme des valeurs divisée par leur nombre.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Moyenne arithmétique",
+        "Assignation aléatoire",
+        "Incertitude",
+        "Risque relatif"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0049",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Faux dilemme",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Présentation de deux options comme seules possibles alors que d'autres existent.",
+      "exp": "Faux dilemme : Présentation de deux options comme seules possibles alors que d'autres existent.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Appel à la popularité",
+        "Faux dilemme",
+        "Fausse cause",
+        "Attaque personnelle"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0133",
+      "chapter": "Statistiques et causalité",
+      "concept": "Biais de sélection",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Distorsion produite par une sélection non représentative ou liée au résultat étudié.",
+      "exp": "Biais de sélection : Distorsion produite par une sélection non représentative ou liée au résultat étudié.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Médiane",
+        "Incertitude",
+        "Variable confondante",
+        "Biais de sélection"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0100",
+      "chapter": "Évaluer l'information",
+      "concept": "Conflit d'intérêts",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Conflit d'intérêts » ?",
+      "exp": "Conflit d'intérêts : Situation où un intérêt secondaire peut compromettre l'impartialité d'un jugement. Exemple : Une étude est financée par une entreprise directement intéressée à son résultat.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Une étude est financée par une entreprise directement intéressée à son résultat.",
+        "Une estimation fondée sur dix personnes comporte souvent plus d'incertitude qu'une enquête comparable de grande taille.",
+        "Un débat impose de choisir entre tout accepter ou tout refuser sans solution intermédiaire.",
+        "Les ventes de glaces et les coups de soleil augmentent avec la température."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0117",
+      "chapter": "Statistiques et causalité",
+      "concept": "Corrélation",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Association statistique entre variables qui ne suffit pas à démontrer une causalité.",
+      "exp": "Corrélation : Association statistique entre variables qui ne suffit pas à démontrer une causalité.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Variable confondante",
+        "Incertitude",
+        "Taille d'échantillon",
+        "Corrélation"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0196",
+      "chapter": "Statistiques et causalité",
+      "concept": "Moyenne arithmétique",
+      "type": "F",
+      "q": "Vrai ou faux ? « Moyenne arithmétique » correspond à : Groupe de comparaison utilisé pour mieux isoler l'effet d'une intervention.",
+      "exp": "Faux. Moyenne arithmétique désigne : Somme des valeurs divisée par leur nombre.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0136",
+      "chapter": "Statistiques et causalité",
+      "concept": "Biais de sélection",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Biais de sélection » ?",
+      "exp": "Biais de sélection : Distorsion produite par une sélection non représentative ou liée au résultat étudié. Exemple : Une enquête sur un service ne recueille que les avis des personnes très satisfaites.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Tous les carrés ont quatre côtés ; cette figure est un carré ; elle a quatre côtés.",
+        "Une étude est financée par une entreprise directement intéressée à son résultat.",
+        "Un article ancien sur une réglementation est vérifié à la lumière du texte en vigueur.",
+        "Une enquête sur un service ne recueille que les avis des personnes très satisfaites."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0099",
+      "chapter": "Évaluer l'information",
+      "concept": "Conflit d'intérêts",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Une étude est financée par une entreprise directement intéressée à son résultat.",
+      "exp": "Conflit d'intérêts : Situation où un intérêt secondaire peut compromettre l'impartialité d'un jugement.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Conflit d'intérêts",
+        "Source secondaire",
+        "Recoupement",
+        "Lecture latérale"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0090",
+      "chapter": "Évaluer l'information",
+      "concept": "Lecture latérale",
+      "type": "S",
+      "q": "Que désigne « Lecture latérale » ?",
+      "exp": "Lecture latérale : Évaluation d'une source en consultant d'autres sources indépendantes sur son auteur et ses affirmations.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Évaluation d'une source en consultant d'autres sources indépendantes sur son auteur et ses affirmations",
+        "Situation où un intérêt secondaire peut compromettre l'impartialité d'un jugement",
+        "Possibilité de reproduire une démarche ou un résultat selon les conventions de la discipline",
+        "Extrait utilisé en omettant les éléments qui modifient son sens"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0074",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Fausse cause",
+      "type": "S",
+      "q": "Que désigne « Fausse cause » ?",
+      "exp": "Fausse cause : Attribution d'un lien causal sans preuves suffisantes.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Conclusion générale tirée d'un ensemble d'observations insuffisant ou non représentatif",
+        "Attribution d'un lien causal sans preuves suffisantes",
+        "Argument qui vise la personne plutôt que les raisons pertinentes à la thèse",
+        "Raisonnement qui suppose déjà ce qu'il prétend démontrer"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0134",
+      "chapter": "Statistiques et causalité",
+      "concept": "Biais de sélection",
+      "type": "S",
+      "q": "Que désigne « Biais de sélection » ?",
+      "exp": "Biais de sélection : Distorsion produite par une sélection non représentative ou liée au résultat étudié.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Limite de précision ou de confiance attachée à une mesure, un jugement ou une prévision",
+        "Valeur centrale d'une distribution ordonnée, ou moyenne des deux centrales selon la convention usuelle",
+        "Répartition des participants entre conditions au hasard pour limiter certains biais de comparaison",
+        "Distorsion produite par une sélection non représentative ou liée au résultat étudié"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0128",
+      "chapter": "Statistiques et causalité",
+      "concept": "Groupe de contrôle",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Groupe de contrôle » ?",
+      "exp": "Groupe de contrôle : Groupe de comparaison utilisé pour mieux isoler l'effet d'une intervention. Exemple : Des participants reçoivent une condition de référence plutôt que le nouveau dispositif.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Des participants reçoivent une condition de référence plutôt que le nouveau dispositif.",
+        "Un débat impose de choisir entre tout accepter ou tout refuser sans solution intermédiaire.",
+        "Après des données et des raisons, un texte affirme le résultat qu'il veut justifier.",
+        "Une forme syllogistique correcte peut rester valide même si une prémisse est factuellement fausse."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0061",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Pétition de principe",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Raisonnement qui suppose déjà ce qu'il prétend démontrer.",
+      "exp": "Pétition de principe : Raisonnement qui suppose déjà ce qu'il prétend démontrer.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Attaque personnelle",
+        "Appel indu à l'autorité",
+        "Appel à la popularité",
+        "Pétition de principe"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0155",
+      "chapter": "Statistiques et causalité",
+      "concept": "Risque relatif",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Un risque de 4 % comparé à 2 % donne un rapport de 2.",
+      "exp": "Risque relatif : Rapport entre les risques mesurés dans deux groupes comparables.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Risque relatif",
+        "Groupe de contrôle",
+        "Incertitude",
+        "Biais de sélection"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0087",
+      "chapter": "Évaluer l'information",
+      "concept": "Source secondaire",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Une étude historique interprète plusieurs archives.",
+      "exp": "Source secondaire : Source qui analyse ou synthétise des informations primaires.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Recoupement",
+        "Source secondaire",
+        "Conflit d'intérêts",
+        "Preuve anecdotique"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0132",
+      "chapter": "Statistiques et causalité",
+      "concept": "Assignation aléatoire",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Assignation aléatoire » ?",
+      "exp": "Assignation aléatoire : Répartition des participants entre conditions au hasard pour limiter certains biais de comparaison. Exemple : Un tirage détermine quel groupe reçoit une intervention.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Un tirage détermine quel groupe reçoit une intervention.",
+        "Une célébrité sans expertise scientifique est invoquée comme preuve décisive.",
+        "D'autres chercheurs appliquent un protocole comparable pour vérifier une observation.",
+        "Après deux expériences négatives, quelqu'un affirme que tous les prestataires sont mauvais."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0001",
+      "chapter": "Structure du raisonnement",
+      "concept": "Argument",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Ensemble d'énoncés où des raisons sont avancées pour soutenir une conclusion.",
+      "exp": "Argument : Ensemble d'énoncés où des raisons sont avancées pour soutenir une conclusion.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Induction",
+        "Validité déductive",
+        "Argument",
+        "Conclusion"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0188",
+      "chapter": "Évaluer l'information",
+      "concept": "Preuve anecdotique",
+      "type": "F",
+      "q": "Vrai ou faux ? « Preuve anecdotique » correspond à : Évaluation d'une source en consultant d'autres sources indépendantes sur son auteur et ses affirmations.",
+      "exp": "Faux. Preuve anecdotique désigne : Témoignage ou cas isolé dont la portée générale est limitée.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0151",
+      "chapter": "Statistiques et causalité",
+      "concept": "Risque absolu",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Deux personnes sur cent subissent un événement pendant la période considérée.",
+      "exp": "Risque absolu : Probabilité ou fréquence d'un événement dans une population sur une période définie.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Risque absolu",
+        "Médiane",
+        "Risque relatif",
+        "Variable confondante"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0120",
+      "chapter": "Statistiques et causalité",
+      "concept": "Corrélation",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Corrélation » ?",
+      "exp": "Corrélation : Association statistique entre variables qui ne suffit pas à démontrer une causalité. Exemple : Les ventes de glaces et les coups de soleil augmentent avec la température.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Plusieurs observations similaires soutiennent une tendance générale mais ne la garantissent pas.",
+        "D'autres chercheurs appliquent un protocole comparable pour vérifier une observation.",
+        "Tous les mammifères respirent est une raison utilisée dans une déduction.",
+        "Les ventes de glaces et les coups de soleil augmentent avec la température."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0013",
+      "chapter": "Structure du raisonnement",
+      "concept": "Hypothèse",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Proposition provisoire susceptible d'être examinée ou testée.",
+      "exp": "Hypothèse : Proposition provisoire susceptible d'être examinée ou testée.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Hypothèse",
+        "Argument",
+        "Conclusion",
+        "Contre-exemple"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0181",
+      "chapter": "Évaluer l'information",
+      "concept": "Source primaire",
+      "type": "F",
+      "q": "Vrai ou faux ? « Source primaire » correspond à : Source originale proche du fait ou de la production de l'information considérée.",
+      "exp": "Vrai. Source originale proche du fait ou de la production de l'information considérée.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0135",
+      "chapter": "Statistiques et causalité",
+      "concept": "Biais de sélection",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Une enquête sur un service ne recueille que les avis des personnes très satisfaites.",
+      "exp": "Biais de sélection : Distorsion produite par une sélection non représentative ou liée au résultat étudié.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Moyenne arithmétique",
+        "Risque absolu",
+        "Incertitude",
+        "Biais de sélection"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0156",
+      "chapter": "Statistiques et causalité",
+      "concept": "Risque relatif",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Risque relatif » ?",
+      "exp": "Risque relatif : Rapport entre les risques mesurés dans deux groupes comparables. Exemple : Un risque de 4 % comparé à 2 % donne un rapport de 2.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Une seule expérience personnelle est avancée pour établir l'efficacité universelle d'une méthode.",
+        "Plusieurs observations similaires soutiennent une tendance générale mais ne la garantissent pas.",
+        "Un résultat survenu après un changement est imputé à ce changement sans examen des alternatives.",
+        "Un risque de 4 % comparé à 2 % donne un rapport de 2."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0175",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Pente glissante non étayée",
+      "type": "F",
+      "q": "Vrai ou faux ? « Pente glissante non étayée » correspond à : Affirmation qu'une première étape entraînera nécessairement une chaîne de conséquences sans justification suffisante.",
+      "exp": "Vrai. Affirmation qu'une première étape entraînera nécessairement une chaîne de conséquences sans justification suffisante.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0190",
+      "chapter": "Statistiques et causalité",
+      "concept": "Corrélation",
+      "type": "F",
+      "q": "Vrai ou faux ? « Corrélation » correspond à : Somme des valeurs divisée par leur nombre.",
+      "exp": "Faux. Corrélation désigne : Association statistique entre variables qui ne suffit pas à démontrer une causalité.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0115",
+      "chapter": "Évaluer l'information",
+      "concept": "Réplicabilité",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? D'autres chercheurs appliquent un protocole comparable pour vérifier une observation.",
+      "exp": "Réplicabilité : Possibilité de reproduire une démarche ou un résultat selon les conventions de la discipline.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Source primaire",
+        "Citation hors contexte",
+        "Source secondaire",
+        "Réplicabilité"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0084",
+      "chapter": "Évaluer l'information",
+      "concept": "Source primaire",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Source primaire » ?",
+      "exp": "Source primaire : Source originale proche du fait ou de la production de l'information considérée. Exemple : Un texte de loi officiel est consulté pour connaître sa formulation exacte.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Une règle mineure est présentée comme causant inévitablement une catastrophe sans mécanisme démontré.",
+        "Un cygne noir réfute l'affirmation que tous les cygnes sont blancs.",
+        "Un texte de loi officiel est consulté pour connaître sa formulation exacte.",
+        "Deux personnes sur cent subissent un événement pendant la période considérée."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0127",
+      "chapter": "Statistiques et causalité",
+      "concept": "Groupe de contrôle",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Des participants reçoivent une condition de référence plutôt que le nouveau dispositif.",
+      "exp": "Groupe de contrôle : Groupe de comparaison utilisé pour mieux isoler l'effet d'une intervention.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Incertitude",
+        "Assignation aléatoire",
+        "Groupe de contrôle",
+        "Moyenne arithmétique"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0091",
+      "chapter": "Évaluer l'information",
+      "concept": "Lecture latérale",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Avant de croire un site, un lecteur quitte la page pour rechercher qui le finance et ce qu'en disent d'autres références.",
+      "exp": "Lecture latérale : Évaluation d'une source en consultant d'autres sources indépendantes sur son auteur et ses affirmations.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Source primaire",
+        "Lecture latérale",
+        "Conflit d'intérêts",
+        "Réplicabilité"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0062",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Pétition de principe",
+      "type": "S",
+      "q": "Que désigne « Pétition de principe » ?",
+      "exp": "Pétition de principe : Raisonnement qui suppose déjà ce qu'il prétend démontrer.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Utilisation du prestige d'une personne comme preuve suffisante sans compétence ou éléments adaptés",
+        "Conclusion que quelque chose est vrai parce que sa fausseté n'a pas été démontrée, ou inversement",
+        "Raisonnement qui suppose déjà ce qu'il prétend démontrer",
+        "Déformation d'une position afin de réfuter une version plus facile à attaquer"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0185",
+      "chapter": "Évaluer l'information",
+      "concept": "Conflit d'intérêts",
+      "type": "F",
+      "q": "Vrai ou faux ? « Conflit d'intérêts » correspond à : Situation où un intérêt secondaire peut compromettre l'impartialité d'un jugement.",
+      "exp": "Vrai. Situation où un intérêt secondaire peut compromettre l'impartialité d'un jugement.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0131",
+      "chapter": "Statistiques et causalité",
+      "concept": "Assignation aléatoire",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Un tirage détermine quel groupe reçoit une intervention.",
+      "exp": "Assignation aléatoire : Répartition des participants entre conditions au hasard pour limiter certains biais de comparaison.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Assignation aléatoire",
+        "Médiane",
+        "Incertitude",
+        "Moyenne arithmétique"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0040",
+      "chapter": "Structure du raisonnement",
+      "concept": "Argument déductif solide",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Argument déductif solide » ?",
+      "exp": "Argument déductif solide : Argument déductivement valide dont les prémisses sont vraies. Exemple : Une déduction correcte repose sur des faits établis plutôt que des suppositions fausses.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Deux personnes sur cent subissent un événement pendant la période considérée.",
+        "Une étude historique interprète plusieurs archives.",
+        "Les nombres 2, 4 et 12 ont pour moyenne 6.",
+        "Une déduction correcte repose sur des faits établis plutôt que des suppositions fausses."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0052",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Faux dilemme",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Faux dilemme » ?",
+      "exp": "Faux dilemme : Présentation de deux options comme seules possibles alors que d'autres existent. Exemple : Un débat impose de choisir entre tout accepter ou tout refuser sans solution intermédiaire.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Une déduction correcte repose sur des faits établis plutôt que des suppositions fausses.",
+        "Un débat impose de choisir entre tout accepter ou tout refuser sans solution intermédiaire.",
+        "Une enquête sur un service ne recueille que les avis des personnes très satisfaites.",
+        "Un analyste suppose que le délai explique la baisse de satisfaction."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0178",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Appel indu à l'autorité",
+      "type": "F",
+      "q": "Vrai ou faux ? « Appel indu à l'autorité » correspond à : Conclusion que quelque chose est vrai parce que sa fausseté n'a pas été démontrée, ou inversement.",
+      "exp": "Faux. Appel indu à l'autorité désigne : Utilisation du prestige d'une personne comme preuve suffisante sans compétence ou éléments adaptés.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0157",
+      "chapter": "Statistiques et causalité",
+      "concept": "Incertitude",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Limite de précision ou de confiance attachée à une mesure, un jugement ou une prévision.",
+      "exp": "Incertitude : Limite de précision ou de confiance attachée à une mesure, un jugement ou une prévision.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Risque relatif",
+        "Risque absolu",
+        "Médiane",
+        "Incertitude"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0102",
+      "chapter": "Évaluer l'information",
+      "concept": "Date de publication",
+      "type": "S",
+      "q": "Que désigne « Date de publication » ?",
+      "exp": "Date de publication : Information temporelle permettant notamment d'apprécier l'actualité d'une source.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Situation où un intérêt secondaire peut compromettre l'impartialité d'un jugement",
+        "Comparaison de plusieurs sources pertinentes et suffisamment indépendantes",
+        "Témoignage ou cas isolé dont la portée générale est limitée",
+        "Information temporelle permettant notamment d'apprécier l'actualité d'une source"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0109",
+      "chapter": "Évaluer l'information",
+      "concept": "Preuve anecdotique",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Témoignage ou cas isolé dont la portée générale est limitée.",
+      "exp": "Preuve anecdotique : Témoignage ou cas isolé dont la portée générale est limitée.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Recoupement",
+        "Date de publication",
+        "Citation hors contexte",
+        "Preuve anecdotique"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0003",
+      "chapter": "Structure du raisonnement",
+      "concept": "Argument",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Une personne défend une décision en donnant deux raisons vérifiables.",
+      "exp": "Argument : Ensemble d'énoncés où des raisons sont avancées pour soutenir une conclusion.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Validité déductive",
+        "Argument",
+        "Conclusion",
+        "Induction"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0016",
+      "chapter": "Structure du raisonnement",
+      "concept": "Hypothèse",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Hypothèse » ?",
+      "exp": "Hypothèse : Proposition provisoire susceptible d'être examinée ou testée. Exemple : Un analyste suppose que le délai explique la baisse de satisfaction.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Une étude historique interprète plusieurs archives.",
+        "Une phrase conditionnelle devient une affirmation catégorique après suppression de la condition.",
+        "Un analyste suppose que le délai explique la baisse de satisfaction.",
+        "Les nombres 2, 4 et 12 ont pour moyenne 6."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0104",
+      "chapter": "Évaluer l'information",
+      "concept": "Date de publication",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Date de publication » ?",
+      "exp": "Date de publication : Information temporelle permettant notamment d'apprécier l'actualité d'une source. Exemple : Un article ancien sur une réglementation est vérifié à la lumière du texte en vigueur.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Un article ancien sur une réglementation est vérifié à la lumière du texte en vigueur.",
+        "Dans la série 1, 4, 100, elle vaut 4.",
+        "Un résultat survenu après un changement est imputé à ce changement sans examen des alternatives.",
+        "Une déduction correcte repose sur des faits établis plutôt que des suppositions fausses."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0086",
+      "chapter": "Évaluer l'information",
+      "concept": "Source secondaire",
+      "type": "S",
+      "q": "Que désigne « Source secondaire » ?",
+      "exp": "Source secondaire : Source qui analyse ou synthétise des informations primaires.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Évaluation d'une source en consultant d'autres sources indépendantes sur son auteur et ses affirmations",
+        "Source qui analyse ou synthétise des informations primaires",
+        "Témoignage ou cas isolé dont la portée générale est limitée",
+        "Possibilité de reproduire une démarche ou un résultat selon les conventions de la discipline"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0186",
+      "chapter": "Évaluer l'information",
+      "concept": "Date de publication",
+      "type": "F",
+      "q": "Vrai ou faux ? « Date de publication » correspond à : Source originale proche du fait ou de la production de l'information considérée.",
+      "exp": "Faux. Date de publication désigne : Information temporelle permettant notamment d'apprécier l'actualité d'une source.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0122",
+      "chapter": "Statistiques et causalité",
+      "concept": "Variable confondante",
+      "type": "S",
+      "q": "Que désigne « Variable confondante » ?",
+      "exp": "Variable confondante : Facteur lié à la fois à l'exposition et au résultat susceptible de fausser l'association observée.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Facteur lié à la fois à l'exposition et au résultat susceptible de fausser l'association observée",
+        "Association statistique entre variables qui ne suffit pas à démontrer une causalité",
+        "Valeur centrale d'une distribution ordonnée, ou moyenne des deux centrales selon la convention usuelle",
+        "Somme des valeurs divisée par leur nombre"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0164",
+      "chapter": "Structure du raisonnement",
+      "concept": "Hypothèse",
+      "type": "F",
+      "q": "Vrai ou faux ? « Hypothèse » correspond à : Raisonnement tirant une généralisation ou une prévision à partir d'observations sans nécessité logique.",
+      "exp": "Faux. Hypothèse désigne : Proposition provisoire susceptible d'être examinée ou testée.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0173",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Faux dilemme",
+      "type": "F",
+      "q": "Vrai ou faux ? « Faux dilemme » correspond à : Présentation de deux options comme seules possibles alors que d'autres existent.",
+      "exp": "Vrai. Présentation de deux options comme seules possibles alors que d'autres existent.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0083",
+      "chapter": "Évaluer l'information",
+      "concept": "Source primaire",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Un texte de loi officiel est consulté pour connaître sa formulation exacte.",
+      "exp": "Source primaire : Source originale proche du fait ou de la production de l'information considérée.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Preuve anecdotique",
+        "Conflit d'intérêts",
+        "Source primaire",
+        "Citation hors contexte"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0168",
+      "chapter": "Structure du raisonnement",
+      "concept": "Contre-exemple",
+      "type": "F",
+      "q": "Vrai ou faux ? « Contre-exemple » correspond à : Raisonnement tirant une généralisation ou une prévision à partir d'observations sans nécessité logique.",
+      "exp": "Faux. Contre-exemple désigne : Cas qui suffit à réfuter une affirmation universelle s'il est valide.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0024",
+      "chapter": "Structure du raisonnement",
+      "concept": "Induction",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Induction » ?",
+      "exp": "Induction : Raisonnement tirant une généralisation ou une prévision à partir d'observations sans nécessité logique. Exemple : Plusieurs observations similaires soutiennent une tendance générale mais ne la garantissent pas.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Plusieurs observations similaires soutiennent une tendance générale mais ne la garantissent pas.",
+        "Un résultat survenu après un changement est imputé à ce changement sans examen des alternatives.",
+        "Deux comptes rendus provenant de sources distinctes sont comparés avant de retenir un fait.",
+        "Un texte de loi officiel est consulté pour connaître sa formulation exacte."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0004",
+      "chapter": "Structure du raisonnement",
+      "concept": "Argument",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Argument » ?",
+      "exp": "Argument : Ensemble d'énoncés où des raisons sont avancées pour soutenir une conclusion. Exemple : Une personne défend une décision en donnant deux raisons vérifiables.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Deux personnes sur cent subissent un événement pendant la période considérée.",
+        "Un article ancien sur une réglementation est vérifié à la lumière du texte en vigueur.",
+        "Une personne défend une décision en donnant deux raisons vérifiables.",
+        "D'autres chercheurs appliquent un protocole comparable pour vérifier une observation."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0195",
+      "chapter": "Statistiques et causalité",
+      "concept": "Taille d'échantillon",
+      "type": "F",
+      "q": "Vrai ou faux ? « Taille d'échantillon » correspond à : Nombre d'unités observées dans une étude ou enquête.",
+      "exp": "Vrai. Nombre d'unités observées dans une étude ou enquête.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0032",
+      "chapter": "Structure du raisonnement",
+      "concept": "Contre-exemple",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Contre-exemple » ?",
+      "exp": "Contre-exemple : Cas qui suffit à réfuter une affirmation universelle s'il est valide. Exemple : Un cygne noir réfute l'affirmation que tous les cygnes sont blancs.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Un cygne noir réfute l'affirmation que tous les cygnes sont blancs.",
+        "Un texte de loi officiel est consulté pour connaître sa formulation exacte.",
+        "Un résultat d'enquête est présenté avec une marge d'incertitude plutôt qu'un chiffre certain.",
+        "Des participants reçoivent une condition de référence plutôt que le nouveau dispositif."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0026",
+      "chapter": "Structure du raisonnement",
+      "concept": "Abduction",
+      "type": "S",
+      "q": "Que désigne « Abduction » ?",
+      "exp": "Abduction : Inférence vers une explication jugée la meilleure parmi celles envisagées.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Raisonnement dont la conclusion suit nécessairement des prémisses lorsqu'il est valide",
+        "Inférence vers une explication jugée la meilleure parmi celles envisagées",
+        "Ensemble d'énoncés où des raisons sont avancées pour soutenir une conclusion",
+        "Raisonnement tirant une généralisation ou une prévision à partir d'observations sans nécessité logique"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0130",
+      "chapter": "Statistiques et causalité",
+      "concept": "Assignation aléatoire",
+      "type": "S",
+      "q": "Que désigne « Assignation aléatoire » ?",
+      "exp": "Assignation aléatoire : Répartition des participants entre conditions au hasard pour limiter certains biais de comparaison.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Répartition des participants entre conditions au hasard pour limiter certains biais de comparaison",
+        "Facteur lié à la fois à l'exposition et au résultat susceptible de fausser l'association observée",
+        "Distorsion produite par une sélection non représentative ou liée au résultat étudié",
+        "Rapport entre les risques mesurés dans deux groupes comparables"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0194",
+      "chapter": "Statistiques et causalité",
+      "concept": "Biais de sélection",
+      "type": "F",
+      "q": "Vrai ou faux ? « Biais de sélection » correspond à : Nombre d'unités observées dans une étude ou enquête.",
+      "exp": "Faux. Biais de sélection désigne : Distorsion produite par une sélection non représentative ou liée au résultat étudié.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0142",
+      "chapter": "Statistiques et causalité",
+      "concept": "Moyenne arithmétique",
+      "type": "S",
+      "q": "Que désigne « Moyenne arithmétique » ?",
+      "exp": "Moyenne arithmétique : Somme des valeurs divisée par leur nombre.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Somme des valeurs divisée par leur nombre",
+        "Association statistique entre variables qui ne suffit pas à démontrer une causalité",
+        "Rapport entre les risques mesurés dans deux groupes comparables",
+        "Groupe de comparaison utilisé pour mieux isoler l'effet d'une intervention"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0126",
+      "chapter": "Statistiques et causalité",
+      "concept": "Groupe de contrôle",
+      "type": "S",
+      "q": "Que désigne « Groupe de contrôle » ?",
+      "exp": "Groupe de contrôle : Groupe de comparaison utilisé pour mieux isoler l'effet d'une intervention.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Distorsion produite par une sélection non représentative ou liée au résultat étudié",
+        "Groupe de comparaison utilisé pour mieux isoler l'effet d'une intervention",
+        "Valeur centrale d'une distribution ordonnée, ou moyenne des deux centrales selon la convention usuelle",
+        "Facteur lié à la fois à l'exposition et au résultat susceptible de fausser l'association observée"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0179",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Fausse cause",
+      "type": "F",
+      "q": "Vrai ou faux ? « Fausse cause » correspond à : Attribution d'un lien causal sans preuves suffisantes.",
+      "exp": "Vrai. Attribution d'un lien causal sans preuves suffisantes.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0036",
+      "chapter": "Structure du raisonnement",
+      "concept": "Validité déductive",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Validité déductive » ?",
+      "exp": "Validité déductive : Propriété d'un argument dont les prémisses vraies ne peuvent coexister avec une conclusion fausse. Exemple : Une forme syllogistique correcte peut rester valide même si une prémisse est factuellement fausse.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Une étude historique interprète plusieurs archives.",
+        "Une étude est financée par une entreprise directement intéressée à son résultat.",
+        "Une phrase conditionnelle devient une affirmation catégorique après suppression de la condition.",
+        "Une forme syllogistique correcte peut rester valide même si une prémisse est factuellement fausse."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0174",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Généralisation hâtive",
+      "type": "F",
+      "q": "Vrai ou faux ? « Généralisation hâtive » correspond à : Déformation d'une position afin de réfuter une version plus facile à attaquer.",
+      "exp": "Faux. Généralisation hâtive désigne : Conclusion générale tirée d'un ensemble d'observations insuffisant ou non représentatif.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0111",
+      "chapter": "Évaluer l'information",
+      "concept": "Preuve anecdotique",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Une seule expérience personnelle est avancée pour établir l'efficacité universelle d'une méthode.",
+      "exp": "Preuve anecdotique : Témoignage ou cas isolé dont la portée générale est limitée.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Preuve anecdotique",
+        "Source secondaire",
+        "Conflit d'intérêts",
+        "Réplicabilité"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0028",
+      "chapter": "Structure du raisonnement",
+      "concept": "Abduction",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Abduction » ?",
+      "exp": "Abduction : Inférence vers une explication jugée la meilleure parmi celles envisagées. Exemple : Un enquêteur compare plusieurs causes possibles à partir des indices disponibles.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Un résultat survenu après un changement est imputé à ce changement sans examen des alternatives.",
+        "Une règle mineure est présentée comme causant inévitablement une catastrophe sans mécanisme démontré.",
+        "Une seule expérience personnelle est avancée pour établir l'efficacité universelle d'une méthode.",
+        "Un enquêteur compare plusieurs causes possibles à partir des indices disponibles."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0042",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Attaque personnelle",
+      "type": "S",
+      "q": "Que désigne « Attaque personnelle » ?",
+      "exp": "Attaque personnelle : Argument qui vise la personne plutôt que les raisons pertinentes à la thèse.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Argument qui vise la personne plutôt que les raisons pertinentes à la thèse",
+        "Attribution d'un lien causal sans preuves suffisantes",
+        "Conclusion générale tirée d'un ensemble d'observations insuffisant ou non représentatif",
+        "Argument qui assimile la popularité d'une croyance à sa vérité"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0082",
+      "chapter": "Évaluer l'information",
+      "concept": "Source primaire",
+      "type": "S",
+      "q": "Que désigne « Source primaire » ?",
+      "exp": "Source primaire : Source originale proche du fait ou de la production de l'information considérée.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Évaluation d'une source en consultant d'autres sources indépendantes sur son auteur et ses affirmations",
+        "Information temporelle permettant notamment d'apprécier l'actualité d'une source",
+        "Source originale proche du fait ou de la production de l'information considérée",
+        "Source qui analyse ou synthétise des informations primaires"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0170",
+      "chapter": "Structure du raisonnement",
+      "concept": "Argument déductif solide",
+      "type": "F",
+      "q": "Vrai ou faux ? « Argument déductif solide » correspond à : Ensemble d'énoncés où des raisons sont avancées pour soutenir une conclusion.",
+      "exp": "Faux. Argument déductif solide désigne : Argument déductivement valide dont les prémisses sont vraies.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0152",
+      "chapter": "Statistiques et causalité",
+      "concept": "Risque absolu",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Risque absolu » ?",
+      "exp": "Risque absolu : Probabilité ou fréquence d'un événement dans une population sur une période définie. Exemple : Deux personnes sur cent subissent un événement pendant la période considérée.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Deux personnes sur cent subissent un événement pendant la période considérée.",
+        "Une forme syllogistique correcte peut rester valide même si une prémisse est factuellement fausse.",
+        "Une phrase conditionnelle devient une affirmation catégorique après suppression de la condition.",
+        "Une seule expérience personnelle est avancée pour établir l'efficacité universelle d'une méthode."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0162",
+      "chapter": "Structure du raisonnement",
+      "concept": "Prémisse",
+      "type": "F",
+      "q": "Vrai ou faux ? « Prémisse » correspond à : Ensemble d'énoncés où des raisons sont avancées pour soutenir une conclusion.",
+      "exp": "Faux. Prémisse désigne : Énoncé qui sert de point d'appui à un raisonnement.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0010",
+      "chapter": "Structure du raisonnement",
+      "concept": "Conclusion",
+      "type": "S",
+      "q": "Que désigne « Conclusion » ?",
+      "exp": "Conclusion : Énoncé qu'un argument cherche à établir.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Ensemble d'énoncés où des raisons sont avancées pour soutenir une conclusion",
+        "Raisonnement tirant une généralisation ou une prévision à partir d'observations sans nécessité logique",
+        "Énoncé qu'un argument cherche à établir",
+        "Énoncé qui sert de point d'appui à un raisonnement"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0139",
+      "chapter": "Statistiques et causalité",
+      "concept": "Taille d'échantillon",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Une estimation fondée sur dix personnes comporte souvent plus d'incertitude qu'une enquête comparable de grande taille.",
+      "exp": "Taille d'échantillon : Nombre d'unités observées dans une étude ou enquête.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Taille d'échantillon",
+        "Moyenne arithmétique",
+        "Médiane",
+        "Groupe de contrôle"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0183",
+      "chapter": "Évaluer l'information",
+      "concept": "Lecture latérale",
+      "type": "F",
+      "q": "Vrai ou faux ? « Lecture latérale » correspond à : Évaluation d'une source en consultant d'autres sources indépendantes sur son auteur et ses affirmations.",
+      "exp": "Vrai. Évaluation d'une source en consultant d'autres sources indépendantes sur son auteur et ses affirmations.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0171",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Attaque personnelle",
+      "type": "F",
+      "q": "Vrai ou faux ? « Attaque personnelle » correspond à : Argument qui vise la personne plutôt que les raisons pertinentes à la thèse.",
+      "exp": "Vrai. Argument qui vise la personne plutôt que les raisons pertinentes à la thèse.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0182",
+      "chapter": "Évaluer l'information",
+      "concept": "Source secondaire",
+      "type": "F",
+      "q": "Vrai ou faux ? « Source secondaire » correspond à : Témoignage ou cas isolé dont la portée générale est limitée.",
+      "exp": "Faux. Source secondaire désigne : Source qui analyse ou synthétise des informations primaires.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0054",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Généralisation hâtive",
+      "type": "S",
+      "q": "Que désigne « Généralisation hâtive » ?",
+      "exp": "Généralisation hâtive : Conclusion générale tirée d'un ensemble d'observations insuffisant ou non représentatif.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Argument qui assimile la popularité d'une croyance à sa vérité",
+        "Conclusion générale tirée d'un ensemble d'observations insuffisant ou non représentatif",
+        "Argument qui vise la personne plutôt que les raisons pertinentes à la thèse",
+        "Présentation de deux options comme seules possibles alors que d'autres existent"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0008",
+      "chapter": "Structure du raisonnement",
+      "concept": "Prémisse",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Prémisse » ?",
+      "exp": "Prémisse : Énoncé qui sert de point d'appui à un raisonnement. Exemple : Tous les mammifères respirent est une raison utilisée dans une déduction.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Tous les mammifères respirent est une raison utilisée dans une déduction.",
+        "Un débat impose de choisir entre tout accepter ou tout refuser sans solution intermédiaire.",
+        "Une étude historique interprète plusieurs archives.",
+        "Des participants reçoivent une condition de référence plutôt que le nouveau dispositif."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0169",
+      "chapter": "Structure du raisonnement",
+      "concept": "Validité déductive",
+      "type": "F",
+      "q": "Vrai ou faux ? « Validité déductive » correspond à : Propriété d'un argument dont les prémisses vraies ne peuvent coexister avec une conclusion fausse.",
+      "exp": "Vrai. Propriété d'un argument dont les prémisses vraies ne peuvent coexister avec une conclusion fausse.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0165",
+      "chapter": "Structure du raisonnement",
+      "concept": "Déduction",
+      "type": "F",
+      "q": "Vrai ou faux ? « Déduction » correspond à : Raisonnement dont la conclusion suit nécessairement des prémisses lorsqu'il est valide.",
+      "exp": "Vrai. Raisonnement dont la conclusion suit nécessairement des prémisses lorsqu'il est valide.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0007",
+      "chapter": "Structure du raisonnement",
+      "concept": "Prémisse",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Tous les mammifères respirent est une raison utilisée dans une déduction.",
+      "exp": "Prémisse : Énoncé qui sert de point d'appui à un raisonnement.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Validité déductive",
+        "Prémisse",
+        "Induction",
+        "Conclusion"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0065",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Appel à la popularité",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Argument qui assimile la popularité d'une croyance à sa vérité.",
+      "exp": "Appel à la popularité : Argument qui assimile la popularité d'une croyance à sa vérité.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Fausse cause",
+        "Appel à la popularité",
+        "Appel indu à l'autorité",
+        "Généralisation hâtive"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0012",
+      "chapter": "Structure du raisonnement",
+      "concept": "Conclusion",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Conclusion » ?",
+      "exp": "Conclusion : Énoncé qu'un argument cherche à établir. Exemple : Après des données et des raisons, un texte affirme le résultat qu'il veut justifier.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Une étude historique interprète plusieurs archives.",
+        "Un article ancien sur une réglementation est vérifié à la lumière du texte en vigueur.",
+        "Un produit est déclaré efficace uniquement parce que beaucoup de personnes le recommandent.",
+        "Après des données et des raisons, un texte affirme le résultat qu'il veut justifier."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0023",
+      "chapter": "Structure du raisonnement",
+      "concept": "Induction",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Plusieurs observations similaires soutiennent une tendance générale mais ne la garantissent pas.",
+      "exp": "Induction : Raisonnement tirant une généralisation ou une prévision à partir d'observations sans nécessité logique.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Prémisse",
+        "Induction",
+        "Argument",
+        "Hypothèse"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0027",
+      "chapter": "Structure du raisonnement",
+      "concept": "Abduction",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Un enquêteur compare plusieurs causes possibles à partir des indices disponibles.",
+      "exp": "Abduction : Inférence vers une explication jugée la meilleure parmi celles envisagées.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Prémisse",
+        "Hypothèse",
+        "Induction",
+        "Abduction"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0021",
+      "chapter": "Structure du raisonnement",
+      "concept": "Induction",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Raisonnement tirant une généralisation ou une prévision à partir d'observations sans nécessité logique.",
+      "exp": "Induction : Raisonnement tirant une généralisation ou une prévision à partir d'observations sans nécessité logique.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Déduction",
+        "Induction",
+        "Hypothèse",
+        "Abduction"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0199",
+      "chapter": "Statistiques et causalité",
+      "concept": "Risque relatif",
+      "type": "F",
+      "q": "Vrai ou faux ? « Risque relatif » correspond à : Rapport entre les risques mesurés dans deux groupes comparables.",
+      "exp": "Vrai. Rapport entre les risques mesurés dans deux groupes comparables.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0047",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Homme de paille",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Une demande de réduire un budget devient une prétendue volonté de supprimer tout service.",
+      "exp": "Homme de paille : Déformation d'une position afin de réfuter une version plus facile à attaquer.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Généralisation hâtive",
+        "Homme de paille",
+        "Attaque personnelle",
+        "Faux dilemme"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0068",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Appel à la popularité",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Appel à la popularité » ?",
+      "exp": "Appel à la popularité : Argument qui assimile la popularité d'une croyance à sa vérité. Exemple : Un produit est déclaré efficace uniquement parce que beaucoup de personnes le recommandent.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Une étude historique interprète plusieurs archives.",
+        "Un analyste suppose que le délai explique la baisse de satisfaction.",
+        "Un produit est déclaré efficace uniquement parce que beaucoup de personnes le recommandent.",
+        "Dans la série 1, 4, 100, elle vaut 4."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0043",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Attaque personnelle",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? On rejette une démonstration mathématique uniquement parce que son auteur est antipathique.",
+      "exp": "Attaque personnelle : Argument qui vise la personne plutôt que les raisons pertinentes à la thèse.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Appel à la popularité",
+        "Attaque personnelle",
+        "Pétition de principe",
+        "Homme de paille"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0022",
+      "chapter": "Structure du raisonnement",
+      "concept": "Induction",
+      "type": "S",
+      "q": "Que désigne « Induction » ?",
+      "exp": "Induction : Raisonnement tirant une généralisation ou une prévision à partir d'observations sans nécessité logique.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Inférence vers une explication jugée la meilleure parmi celles envisagées",
+        "Raisonnement tirant une généralisation ou une prévision à partir d'observations sans nécessité logique",
+        "Argument déductivement valide dont les prémisses sont vraies",
+        "Ensemble d'énoncés où des raisons sont avancées pour soutenir une conclusion"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0147",
+      "chapter": "Statistiques et causalité",
+      "concept": "Médiane",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Dans la série 1, 4, 100, elle vaut 4.",
+      "exp": "Médiane : Valeur centrale d'une distribution ordonnée, ou moyenne des deux centrales selon la convention usuelle.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Taille d'échantillon",
+        "Médiane",
+        "Groupe de contrôle",
+        "Biais de sélection"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0092",
+      "chapter": "Évaluer l'information",
+      "concept": "Lecture latérale",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Lecture latérale » ?",
+      "exp": "Lecture latérale : Évaluation d'une source en consultant d'autres sources indépendantes sur son auteur et ses affirmations. Exemple : Avant de croire un site, un lecteur quitte la page pour rechercher qui le finance et ce qu'en disent d'autres références.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Un produit est déclaré efficace uniquement parce que beaucoup de personnes le recommandent.",
+        "Les nombres 2, 4 et 12 ont pour moyenne 6.",
+        "Une enquête sur un service ne recueille que les avis des personnes très satisfaites.",
+        "Avant de croire un site, un lecteur quitte la page pour rechercher qui le finance et ce qu'en disent d'autres références."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0097",
+      "chapter": "Évaluer l'information",
+      "concept": "Conflit d'intérêts",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Situation où un intérêt secondaire peut compromettre l'impartialité d'un jugement.",
+      "exp": "Conflit d'intérêts : Situation où un intérêt secondaire peut compromettre l'impartialité d'un jugement.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Réplicabilité",
+        "Preuve anecdotique",
+        "Source secondaire",
+        "Conflit d'intérêts"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0064",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Pétition de principe",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Pétition de principe » ?",
+      "exp": "Pétition de principe : Raisonnement qui suppose déjà ce qu'il prétend démontrer. Exemple : Une règle est juste parce qu'elle est correcte, et correcte parce qu'elle est juste.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Dans la série 1, 4, 100, elle vaut 4.",
+        "Une enquête sur un service ne recueille que les avis des personnes très satisfaites.",
+        "Une règle est juste parce qu'elle est correcte, et correcte parce qu'elle est juste.",
+        "Un analyste suppose que le délai explique la baisse de satisfaction."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0031",
+      "chapter": "Structure du raisonnement",
+      "concept": "Contre-exemple",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Un cygne noir réfute l'affirmation que tous les cygnes sont blancs.",
+      "exp": "Contre-exemple : Cas qui suffit à réfuter une affirmation universelle s'il est valide.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Argument",
+        "Déduction",
+        "Contre-exemple",
+        "Prémisse"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0144",
+      "chapter": "Statistiques et causalité",
+      "concept": "Moyenne arithmétique",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Moyenne arithmétique » ?",
+      "exp": "Moyenne arithmétique : Somme des valeurs divisée par leur nombre. Exemple : Les nombres 2, 4 et 12 ont pour moyenne 6.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Une forme syllogistique correcte peut rester valide même si une prémisse est factuellement fausse.",
+        "Une personne défend une décision en donnant deux raisons vérifiables.",
+        "Deux comptes rendus provenant de sources distinctes sont comparés avant de retenir un fait.",
+        "Les nombres 2, 4 et 12 ont pour moyenne 6."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0163",
+      "chapter": "Structure du raisonnement",
+      "concept": "Conclusion",
+      "type": "F",
+      "q": "Vrai ou faux ? « Conclusion » correspond à : Énoncé qu'un argument cherche à établir.",
+      "exp": "Vrai. Énoncé qu'un argument cherche à établir.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0069",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Appel indu à l'autorité",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Utilisation du prestige d'une personne comme preuve suffisante sans compétence ou éléments adaptés.",
+      "exp": "Appel indu à l'autorité : Utilisation du prestige d'une personne comme preuve suffisante sans compétence ou éléments adaptés.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Faux dilemme",
+        "Généralisation hâtive",
+        "Fausse cause",
+        "Appel indu à l'autorité"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0161",
+      "chapter": "Structure du raisonnement",
+      "concept": "Argument",
+      "type": "F",
+      "q": "Vrai ou faux ? « Argument » correspond à : Ensemble d'énoncés où des raisons sont avancées pour soutenir une conclusion.",
+      "exp": "Vrai. Ensemble d'énoncés où des raisons sont avancées pour soutenir une conclusion.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0080",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Argument d'ignorance",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Argument d'ignorance » ?",
+      "exp": "Argument d'ignorance : Conclusion que quelque chose est vrai parce que sa fausseté n'a pas été démontrée, ou inversement. Exemple : On affirme qu'une théorie est certaine uniquement parce que personne ne l'a encore réfutée.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Un article ancien sur une réglementation est vérifié à la lumière du texte en vigueur.",
+        "Un enquêteur compare plusieurs causes possibles à partir des indices disponibles.",
+        "On affirme qu'une théorie est certaine uniquement parce que personne ne l'a encore réfutée.",
+        "Une personne défend une décision en donnant deux raisons vérifiables."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0193",
+      "chapter": "Statistiques et causalité",
+      "concept": "Assignation aléatoire",
+      "type": "F",
+      "q": "Vrai ou faux ? « Assignation aléatoire » correspond à : Répartition des participants entre conditions au hasard pour limiter certains biais de comparaison.",
+      "exp": "Vrai. Répartition des participants entre conditions au hasard pour limiter certains biais de comparaison.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0150",
+      "chapter": "Statistiques et causalité",
+      "concept": "Risque absolu",
+      "type": "S",
+      "q": "Que désigne « Risque absolu » ?",
+      "exp": "Risque absolu : Probabilité ou fréquence d'un événement dans une population sur une période définie.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Somme des valeurs divisée par leur nombre",
+        "Valeur centrale d'une distribution ordonnée, ou moyenne des deux centrales selon la convention usuelle",
+        "Probabilité ou fréquence d'un événement dans une population sur une période définie",
+        "Rapport entre les risques mesurés dans deux groupes comparables"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0110",
+      "chapter": "Évaluer l'information",
+      "concept": "Preuve anecdotique",
+      "type": "S",
+      "q": "Que désigne « Preuve anecdotique » ?",
+      "exp": "Preuve anecdotique : Témoignage ou cas isolé dont la portée générale est limitée.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Extrait utilisé en omettant les éléments qui modifient son sens",
+        "Évaluation d'une source en consultant d'autres sources indépendantes sur son auteur et ses affirmations",
+        "Témoignage ou cas isolé dont la portée générale est limitée",
+        "Possibilité de reproduire une démarche ou un résultat selon les conventions de la discipline"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0113",
+      "chapter": "Évaluer l'information",
+      "concept": "Réplicabilité",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Possibilité de reproduire une démarche ou un résultat selon les conventions de la discipline.",
+      "exp": "Réplicabilité : Possibilité de reproduire une démarche ou un résultat selon les conventions de la discipline.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Réplicabilité",
+        "Preuve anecdotique",
+        "Source primaire",
+        "Lecture latérale"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0006",
+      "chapter": "Structure du raisonnement",
+      "concept": "Prémisse",
+      "type": "S",
+      "q": "Que désigne « Prémisse » ?",
+      "exp": "Prémisse : Énoncé qui sert de point d'appui à un raisonnement.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Énoncé qui sert de point d'appui à un raisonnement",
+        "Énoncé qu'un argument cherche à établir",
+        "Inférence vers une explication jugée la meilleure parmi celles envisagées",
+        "Ensemble d'énoncés où des raisons sont avancées pour soutenir une conclusion"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0189",
+      "chapter": "Évaluer l'information",
+      "concept": "Réplicabilité",
+      "type": "F",
+      "q": "Vrai ou faux ? « Réplicabilité » correspond à : Possibilité de reproduire une démarche ou un résultat selon les conventions de la discipline.",
+      "exp": "Vrai. Possibilité de reproduire une démarche ou un résultat selon les conventions de la discipline.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0093",
+      "chapter": "Évaluer l'information",
+      "concept": "Recoupement",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Comparaison de plusieurs sources pertinentes et suffisamment indépendantes.",
+      "exp": "Recoupement : Comparaison de plusieurs sources pertinentes et suffisamment indépendantes.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Recoupement",
+        "Réplicabilité",
+        "Date de publication",
+        "Source primaire"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0041",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Attaque personnelle",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Argument qui vise la personne plutôt que les raisons pertinentes à la thèse.",
+      "exp": "Attaque personnelle : Argument qui vise la personne plutôt que les raisons pertinentes à la thèse.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Argument d'ignorance",
+        "Homme de paille",
+        "Pétition de principe",
+        "Attaque personnelle"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0197",
+      "chapter": "Statistiques et causalité",
+      "concept": "Médiane",
+      "type": "F",
+      "q": "Vrai ou faux ? « Médiane » correspond à : Valeur centrale d'une distribution ordonnée, ou moyenne des deux centrales selon la convention usuelle.",
+      "exp": "Vrai. Valeur centrale d'une distribution ordonnée, ou moyenne des deux centrales selon la convention usuelle.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0058",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Pente glissante non étayée",
+      "type": "S",
+      "q": "Que désigne « Pente glissante non étayée » ?",
+      "exp": "Pente glissante non étayée : Affirmation qu'une première étape entraînera nécessairement une chaîne de conséquences sans justification suffisante.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Utilisation du prestige d'une personne comme preuve suffisante sans compétence ou éléments adaptés",
+        "Conclusion que quelque chose est vrai parce que sa fausseté n'a pas été démontrée, ou inversement",
+        "Déformation d'une position afin de réfuter une version plus facile à attaquer",
+        "Affirmation qu'une première étape entraînera nécessairement une chaîne de conséquences sans justification suffisante"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0018",
+      "chapter": "Structure du raisonnement",
+      "concept": "Déduction",
+      "type": "S",
+      "q": "Que désigne « Déduction » ?",
+      "exp": "Déduction : Raisonnement dont la conclusion suit nécessairement des prémisses lorsqu'il est valide.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Raisonnement tirant une généralisation ou une prévision à partir d'observations sans nécessité logique",
+        "Argument déductivement valide dont les prémisses sont vraies",
+        "Inférence vers une explication jugée la meilleure parmi celles envisagées",
+        "Raisonnement dont la conclusion suit nécessairement des prémisses lorsqu'il est valide"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0020",
+      "chapter": "Structure du raisonnement",
+      "concept": "Déduction",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Déduction » ?",
+      "exp": "Déduction : Raisonnement dont la conclusion suit nécessairement des prémisses lorsqu'il est valide. Exemple : Tous les carrés ont quatre côtés ; cette figure est un carré ; elle a quatre côtés.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Une estimation fondée sur dix personnes comporte souvent plus d'incertitude qu'une enquête comparable de grande taille.",
+        "Une célébrité sans expertise scientifique est invoquée comme preuve décisive.",
+        "Tous les carrés ont quatre côtés ; cette figure est un carré ; elle a quatre côtés.",
+        "D'autres chercheurs appliquent un protocole comparable pour vérifier une observation."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0098",
+      "chapter": "Évaluer l'information",
+      "concept": "Conflit d'intérêts",
+      "type": "S",
+      "q": "Que désigne « Conflit d'intérêts » ?",
+      "exp": "Conflit d'intérêts : Situation où un intérêt secondaire peut compromettre l'impartialité d'un jugement.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Source qui analyse ou synthétise des informations primaires",
+        "Extrait utilisé en omettant les éléments qui modifient son sens",
+        "Source originale proche du fait ou de la production de l'information considérée",
+        "Situation où un intérêt secondaire peut compromettre l'impartialité d'un jugement"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0160",
+      "chapter": "Statistiques et causalité",
+      "concept": "Incertitude",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Incertitude » ?",
+      "exp": "Incertitude : Limite de précision ou de confiance attachée à une mesure, un jugement ou une prévision. Exemple : Un résultat d'enquête est présenté avec une marge d'incertitude plutôt qu'un chiffre certain.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Un débat impose de choisir entre tout accepter ou tout refuser sans solution intermédiaire.",
+        "Tous les carrés ont quatre côtés ; cette figure est un carré ; elle a quatre côtés.",
+        "Un résultat d'enquête est présenté avec une marge d'incertitude plutôt qu'un chiffre certain.",
+        "Avant de croire un site, un lecteur quitte la page pour rechercher qui le finance et ce qu'en disent d'autres références."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0129",
+      "chapter": "Statistiques et causalité",
+      "concept": "Assignation aléatoire",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Répartition des participants entre conditions au hasard pour limiter certains biais de comparaison.",
+      "exp": "Assignation aléatoire : Répartition des participants entre conditions au hasard pour limiter certains biais de comparaison.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Taille d'échantillon",
+        "Biais de sélection",
+        "Assignation aléatoire",
+        "Moyenne arithmétique"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0146",
+      "chapter": "Statistiques et causalité",
+      "concept": "Médiane",
+      "type": "S",
+      "q": "Que désigne « Médiane » ?",
+      "exp": "Médiane : Valeur centrale d'une distribution ordonnée, ou moyenne des deux centrales selon la convention usuelle.",
+      "source": "https://plato.stanford.edu/entries/critical-thinking/",
+      "options": [
+        "Valeur centrale d'une distribution ordonnée, ou moyenne des deux centrales selon la convention usuelle",
+        "Groupe de comparaison utilisé pour mieux isoler l'effet d'une intervention",
+        "Nombre d'unités observées dans une étude ou enquête",
+        "Limite de précision ou de confiance attachée à une mesure, un jugement ou une prévision"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0172",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Homme de paille",
+      "type": "F",
+      "q": "Vrai ou faux ? « Homme de paille » correspond à : Raisonnement qui suppose déjà ce qu'il prétend démontrer.",
+      "exp": "Faux. Homme de paille désigne : Déformation d'une position afin de réfuter une version plus facile à attaquer.",
+      "source": "https://plato.stanford.edu/entries/fallacies/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0011",
+      "chapter": "Structure du raisonnement",
+      "concept": "Conclusion",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Après des données et des raisons, un texte affirme le résultat qu'il veut justifier.",
+      "exp": "Conclusion : Énoncé qu'un argument cherche à établir.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Hypothèse",
+        "Conclusion",
+        "Induction",
+        "Abduction"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0015",
+      "chapter": "Structure du raisonnement",
+      "concept": "Hypothèse",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Un analyste suppose que le délai explique la baisse de satisfaction.",
+      "exp": "Hypothèse : Proposition provisoire susceptible d'être examinée ou testée.",
+      "source": "https://plato.stanford.edu/entries/argument/",
+      "options": [
+        "Conclusion",
+        "Induction",
+        "Contre-exemple",
+        "Hypothèse"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mpenseecritique-q0105",
+      "chapter": "Évaluer l'information",
+      "concept": "Citation hors contexte",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Extrait utilisé en omettant les éléments qui modifient son sens.",
+      "exp": "Citation hors contexte : Extrait utilisé en omettant les éléments qui modifient son sens.",
+      "source": "https://ed.stanford.edu/node/21844",
+      "options": [
+        "Citation hors contexte",
+        "Conflit d'intérêts",
+        "Preuve anecdotique",
+        "Source primaire"
+      ],
+      "correct": [
+        0
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "id": "mpenseecritique-r0001",
+      "type": "flashcard",
+      "chapter": "Structure du raisonnement",
+      "concept": "Argument",
+      "prompt": "Définis ou identifie : Argument",
+      "answer": "Ensemble d'énoncés où des raisons sont avancées pour soutenir une conclusion"
+    },
+    {
+      "id": "mpenseecritique-r0002",
+      "type": "flashcard",
+      "chapter": "Structure du raisonnement",
+      "concept": "Prémisse",
+      "prompt": "Définis ou identifie : Prémisse",
+      "answer": "Énoncé qui sert de point d'appui à un raisonnement"
+    },
+    {
+      "id": "mpenseecritique-r0003",
+      "type": "flashcard",
+      "chapter": "Structure du raisonnement",
+      "concept": "Conclusion",
+      "prompt": "Définis ou identifie : Conclusion",
+      "answer": "Énoncé qu'un argument cherche à établir"
+    },
+    {
+      "id": "mpenseecritique-r0004",
+      "type": "flashcard",
+      "chapter": "Structure du raisonnement",
+      "concept": "Hypothèse",
+      "prompt": "Définis ou identifie : Hypothèse",
+      "answer": "Proposition provisoire susceptible d'être examinée ou testée"
+    },
+    {
+      "id": "mpenseecritique-r0005",
+      "type": "flashcard",
+      "chapter": "Structure du raisonnement",
+      "concept": "Déduction",
+      "prompt": "Définis ou identifie : Déduction",
+      "answer": "Raisonnement dont la conclusion suit nécessairement des prémisses lorsqu'il est valide"
+    },
+    {
+      "id": "mpenseecritique-r0006",
+      "type": "flashcard",
+      "chapter": "Structure du raisonnement",
+      "concept": "Induction",
+      "prompt": "Définis ou identifie : Induction",
+      "answer": "Raisonnement tirant une généralisation ou une prévision à partir d'observations sans nécessité logique"
+    },
+    {
+      "id": "mpenseecritique-r0007",
+      "type": "flashcard",
+      "chapter": "Structure du raisonnement",
+      "concept": "Abduction",
+      "prompt": "Définis ou identifie : Abduction",
+      "answer": "Inférence vers une explication jugée la meilleure parmi celles envisagées"
+    },
+    {
+      "id": "mpenseecritique-r0008",
+      "type": "flashcard",
+      "chapter": "Structure du raisonnement",
+      "concept": "Contre-exemple",
+      "prompt": "Définis ou identifie : Contre-exemple",
+      "answer": "Cas qui suffit à réfuter une affirmation universelle s'il est valide"
+    },
+    {
+      "id": "mpenseecritique-r0009",
+      "type": "flashcard",
+      "chapter": "Structure du raisonnement",
+      "concept": "Validité déductive",
+      "prompt": "Définis ou identifie : Validité déductive",
+      "answer": "Propriété d'un argument dont les prémisses vraies ne peuvent coexister avec une conclusion fausse"
+    },
+    {
+      "id": "mpenseecritique-r0010",
+      "type": "flashcard",
+      "chapter": "Structure du raisonnement",
+      "concept": "Argument déductif solide",
+      "prompt": "Définis ou identifie : Argument déductif solide",
+      "answer": "Argument déductivement valide dont les prémisses sont vraies"
+    },
+    {
+      "id": "mpenseecritique-r0011",
+      "type": "flashcard",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Attaque personnelle",
+      "prompt": "Définis ou identifie : Attaque personnelle",
+      "answer": "Argument qui vise la personne plutôt que les raisons pertinentes à la thèse"
+    },
+    {
+      "id": "mpenseecritique-r0012",
+      "type": "flashcard",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Homme de paille",
+      "prompt": "Définis ou identifie : Homme de paille",
+      "answer": "Déformation d'une position afin de réfuter une version plus facile à attaquer"
+    },
+    {
+      "id": "mpenseecritique-r0013",
+      "type": "flashcard",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Faux dilemme",
+      "prompt": "Définis ou identifie : Faux dilemme",
+      "answer": "Présentation de deux options comme seules possibles alors que d'autres existent"
+    },
+    {
+      "id": "mpenseecritique-r0014",
+      "type": "flashcard",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Généralisation hâtive",
+      "prompt": "Définis ou identifie : Généralisation hâtive",
+      "answer": "Conclusion générale tirée d'un ensemble d'observations insuffisant ou non représentatif"
+    },
+    {
+      "id": "mpenseecritique-r0015",
+      "type": "flashcard",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Pente glissante non étayée",
+      "prompt": "Définis ou identifie : Pente glissante non étayée",
+      "answer": "Affirmation qu'une première étape entraînera nécessairement une chaîne de conséquences sans justification suffisante"
+    },
+    {
+      "id": "mpenseecritique-r0016",
+      "type": "flashcard",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Pétition de principe",
+      "prompt": "Définis ou identifie : Pétition de principe",
+      "answer": "Raisonnement qui suppose déjà ce qu'il prétend démontrer"
+    },
+    {
+      "id": "mpenseecritique-r0017",
+      "type": "flashcard",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Appel à la popularité",
+      "prompt": "Définis ou identifie : Appel à la popularité",
+      "answer": "Argument qui assimile la popularité d'une croyance à sa vérité"
+    },
+    {
+      "id": "mpenseecritique-r0018",
+      "type": "flashcard",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Appel indu à l'autorité",
+      "prompt": "Définis ou identifie : Appel indu à l'autorité",
+      "answer": "Utilisation du prestige d'une personne comme preuve suffisante sans compétence ou éléments adaptés"
+    },
+    {
+      "id": "mpenseecritique-r0019",
+      "type": "flashcard",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Fausse cause",
+      "prompt": "Définis ou identifie : Fausse cause",
+      "answer": "Attribution d'un lien causal sans preuves suffisantes"
+    },
+    {
+      "id": "mpenseecritique-r0020",
+      "type": "flashcard",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Argument d'ignorance",
+      "prompt": "Définis ou identifie : Argument d'ignorance",
+      "answer": "Conclusion que quelque chose est vrai parce que sa fausseté n'a pas été démontrée, ou inversement"
+    },
+    {
+      "id": "mpenseecritique-r0021",
+      "type": "flashcard",
+      "chapter": "Évaluer l'information",
+      "concept": "Source primaire",
+      "prompt": "Définis ou identifie : Source primaire",
+      "answer": "Source originale proche du fait ou de la production de l'information considérée"
+    },
+    {
+      "id": "mpenseecritique-r0022",
+      "type": "flashcard",
+      "chapter": "Évaluer l'information",
+      "concept": "Source secondaire",
+      "prompt": "Définis ou identifie : Source secondaire",
+      "answer": "Source qui analyse ou synthétise des informations primaires"
+    },
+    {
+      "id": "mpenseecritique-r0023",
+      "type": "flashcard",
+      "chapter": "Évaluer l'information",
+      "concept": "Lecture latérale",
+      "prompt": "Définis ou identifie : Lecture latérale",
+      "answer": "Évaluation d'une source en consultant d'autres sources indépendantes sur son auteur et ses affirmations"
+    },
+    {
+      "id": "mpenseecritique-r0024",
+      "type": "flashcard",
+      "chapter": "Évaluer l'information",
+      "concept": "Recoupement",
+      "prompt": "Définis ou identifie : Recoupement",
+      "answer": "Comparaison de plusieurs sources pertinentes et suffisamment indépendantes"
+    },
+    {
+      "id": "mpenseecritique-r0025",
+      "type": "flashcard",
+      "chapter": "Évaluer l'information",
+      "concept": "Conflit d'intérêts",
+      "prompt": "Définis ou identifie : Conflit d'intérêts",
+      "answer": "Situation où un intérêt secondaire peut compromettre l'impartialité d'un jugement"
+    },
+    {
+      "id": "mpenseecritique-r0026",
+      "type": "flashcard",
+      "chapter": "Évaluer l'information",
+      "concept": "Date de publication",
+      "prompt": "Définis ou identifie : Date de publication",
+      "answer": "Information temporelle permettant notamment d'apprécier l'actualité d'une source"
+    },
+    {
+      "id": "mpenseecritique-r0027",
+      "type": "flashcard",
+      "chapter": "Évaluer l'information",
+      "concept": "Citation hors contexte",
+      "prompt": "Définis ou identifie : Citation hors contexte",
+      "answer": "Extrait utilisé en omettant les éléments qui modifient son sens"
+    },
+    {
+      "id": "mpenseecritique-r0028",
+      "type": "flashcard",
+      "chapter": "Évaluer l'information",
+      "concept": "Preuve anecdotique",
+      "prompt": "Définis ou identifie : Preuve anecdotique",
+      "answer": "Témoignage ou cas isolé dont la portée générale est limitée"
+    },
+    {
+      "id": "mpenseecritique-r0029",
+      "type": "flashcard",
+      "chapter": "Évaluer l'information",
+      "concept": "Réplicabilité",
+      "prompt": "Définis ou identifie : Réplicabilité",
+      "answer": "Possibilité de reproduire une démarche ou un résultat selon les conventions de la discipline"
+    },
+    {
+      "id": "mpenseecritique-r0030",
+      "type": "flashcard",
+      "chapter": "Statistiques et causalité",
+      "concept": "Corrélation",
+      "prompt": "Définis ou identifie : Corrélation",
+      "answer": "Association statistique entre variables qui ne suffit pas à démontrer une causalité"
+    },
+    {
+      "id": "mpenseecritique-r0031",
+      "type": "flashcard",
+      "chapter": "Statistiques et causalité",
+      "concept": "Variable confondante",
+      "prompt": "Définis ou identifie : Variable confondante",
+      "answer": "Facteur lié à la fois à l'exposition et au résultat susceptible de fausser l'association observée"
+    },
+    {
+      "id": "mpenseecritique-r0032",
+      "type": "flashcard",
+      "chapter": "Statistiques et causalité",
+      "concept": "Groupe de contrôle",
+      "prompt": "Définis ou identifie : Groupe de contrôle",
+      "answer": "Groupe de comparaison utilisé pour mieux isoler l'effet d'une intervention"
+    },
+    {
+      "id": "mpenseecritique-r0033",
+      "type": "flashcard",
+      "chapter": "Statistiques et causalité",
+      "concept": "Assignation aléatoire",
+      "prompt": "Définis ou identifie : Assignation aléatoire",
+      "answer": "Répartition des participants entre conditions au hasard pour limiter certains biais de comparaison"
+    },
+    {
+      "id": "mpenseecritique-r0034",
+      "type": "flashcard",
+      "chapter": "Statistiques et causalité",
+      "concept": "Biais de sélection",
+      "prompt": "Définis ou identifie : Biais de sélection",
+      "answer": "Distorsion produite par une sélection non représentative ou liée au résultat étudié"
+    },
+    {
+      "id": "mpenseecritique-r0035",
+      "type": "flashcard",
+      "chapter": "Statistiques et causalité",
+      "concept": "Taille d'échantillon",
+      "prompt": "Définis ou identifie : Taille d'échantillon",
+      "answer": "Nombre d'unités observées dans une étude ou enquête"
+    },
+    {
+      "id": "mpenseecritique-r0036",
+      "type": "flashcard",
+      "chapter": "Statistiques et causalité",
+      "concept": "Moyenne arithmétique",
+      "prompt": "Définis ou identifie : Moyenne arithmétique",
+      "answer": "Somme des valeurs divisée par leur nombre"
+    },
+    {
+      "id": "mpenseecritique-r0037",
+      "type": "flashcard",
+      "chapter": "Statistiques et causalité",
+      "concept": "Médiane",
+      "prompt": "Définis ou identifie : Médiane",
+      "answer": "Valeur centrale d'une distribution ordonnée, ou moyenne des deux centrales selon la convention usuelle"
+    },
+    {
+      "id": "mpenseecritique-r0038",
+      "type": "flashcard",
+      "chapter": "Statistiques et causalité",
+      "concept": "Risque absolu",
+      "prompt": "Définis ou identifie : Risque absolu",
+      "answer": "Probabilité ou fréquence d'un événement dans une population sur une période définie"
+    },
+    {
+      "id": "mpenseecritique-r0039",
+      "type": "flashcard",
+      "chapter": "Statistiques et causalité",
+      "concept": "Risque relatif",
+      "prompt": "Définis ou identifie : Risque relatif",
+      "answer": "Rapport entre les risques mesurés dans deux groupes comparables"
+    },
+    {
+      "id": "mpenseecritique-r0040",
+      "type": "flashcard",
+      "chapter": "Statistiques et causalité",
+      "concept": "Incertitude",
+      "prompt": "Définis ou identifie : Incertitude",
+      "answer": "Limite de précision ou de confiance attachée à une mesure, un jugement ou une prévision"
+    },
+    {
+      "id": "mpenseecritique-r0041",
+      "type": "match",
+      "chapter": "Structure du raisonnement",
+      "concept": "Structure du raisonnement",
+      "prompt": "Associe chaque notion à son repère.",
+      "answer": "Argument : Ensemble d'énoncés où des raisons sont avancées pour soutenir une conclusion ; Prémisse : Énoncé qui sert de point d'appui à un raisonnement ; Conclusion : Énoncé qu'un argument cherche à établir ; Hypothèse : Proposition provisoire susceptible d'être examinée ou testée",
+      "parts": [
+        {
+          "prompt": "Argument",
+          "answer": "Ensemble d'énoncés où des raisons sont avancées pour soutenir une conclusion"
+        },
+        {
+          "prompt": "Prémisse",
+          "answer": "Énoncé qui sert de point d'appui à un raisonnement"
+        },
+        {
+          "prompt": "Conclusion",
+          "answer": "Énoncé qu'un argument cherche à établir"
+        },
+        {
+          "prompt": "Hypothèse",
+          "answer": "Proposition provisoire susceptible d'être examinée ou testée"
+        }
+      ]
+    },
+    {
+      "id": "mpenseecritique-r0042",
+      "type": "recall",
+      "chapter": "Structure du raisonnement",
+      "concept": "Structure du raisonnement",
+      "prompt": "Sans support, restitue ces notions : Argument, Prémisse, Conclusion, Hypothèse.",
+      "answer": "Argument : Ensemble d'énoncés où des raisons sont avancées pour soutenir une conclusion ; Prémisse : Énoncé qui sert de point d'appui à un raisonnement ; Conclusion : Énoncé qu'un argument cherche à établir ; Hypothèse : Proposition provisoire susceptible d'être examinée ou testée"
+    },
+    {
+      "id": "mpenseecritique-r0043",
+      "type": "explain",
+      "chapter": "Structure du raisonnement",
+      "concept": "Argument",
+      "prompt": "Explique avec tes mots le lien entre Argument et cette situation : Une personne défend une décision en donnant deux raisons vérifiables.",
+      "answer": "Ensemble d'énoncés où des raisons sont avancées pour soutenir une conclusion Exemple : Une personne défend une décision en donnant deux raisons vérifiables."
+    },
+    {
+      "id": "mpenseecritique-r0044",
+      "type": "explain",
+      "chapter": "Structure du raisonnement",
+      "concept": "Prémisse",
+      "prompt": "Explique avec tes mots le lien entre Prémisse et cette situation : Tous les mammifères respirent est une raison utilisée dans une déduction.",
+      "answer": "Énoncé qui sert de point d'appui à un raisonnement Exemple : Tous les mammifères respirent est une raison utilisée dans une déduction."
+    },
+    {
+      "id": "mpenseecritique-r0045",
+      "type": "map",
+      "chapter": "Structure du raisonnement",
+      "concept": "Structure du raisonnement",
+      "prompt": "Notions rattachées au chapitre : Structure du raisonnement",
+      "answer": "Argument : Ensemble d'énoncés où des raisons sont avancées pour soutenir une conclusion ; Prémisse : Énoncé qui sert de point d'appui à un raisonnement ; Conclusion : Énoncé qu'un argument cherche à établir ; Hypothèse : Proposition provisoire susceptible d'être examinée ou testée",
+      "parts": [
+        {
+          "prompt": "Argument",
+          "answer": "Définition : Ensemble d'énoncés où des raisons sont avancées pour soutenir une conclusion"
+        },
+        {
+          "prompt": "Prémisse",
+          "answer": "Définition : Énoncé qui sert de point d'appui à un raisonnement"
+        },
+        {
+          "prompt": "Conclusion",
+          "answer": "Définition : Énoncé qu'un argument cherche à établir"
+        },
+        {
+          "prompt": "Hypothèse",
+          "answer": "Définition : Proposition provisoire susceptible d'être examinée ou testée"
+        }
+      ]
+    },
+    {
+      "id": "mpenseecritique-r0046",
+      "type": "match",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Erreurs argumentatives",
+      "prompt": "Associe chaque notion à son repère.",
+      "answer": "Attaque personnelle : Argument qui vise la personne plutôt que les raisons pertinentes à la thèse ; Homme de paille : Déformation d'une position afin de réfuter une version plus facile à attaquer ; Faux dilemme : Présentation de deux options comme seules possibles alors que d'autres existent ; Généralisation hâtive : Conclusion générale tirée d'un ensemble d'observations insuffisant ou non représentatif",
+      "parts": [
+        {
+          "prompt": "Attaque personnelle",
+          "answer": "Argument qui vise la personne plutôt que les raisons pertinentes à la thèse"
+        },
+        {
+          "prompt": "Homme de paille",
+          "answer": "Déformation d'une position afin de réfuter une version plus facile à attaquer"
+        },
+        {
+          "prompt": "Faux dilemme",
+          "answer": "Présentation de deux options comme seules possibles alors que d'autres existent"
+        },
+        {
+          "prompt": "Généralisation hâtive",
+          "answer": "Conclusion générale tirée d'un ensemble d'observations insuffisant ou non représentatif"
+        }
+      ]
+    },
+    {
+      "id": "mpenseecritique-r0047",
+      "type": "recall",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Erreurs argumentatives",
+      "prompt": "Sans support, restitue ces notions : Attaque personnelle, Homme de paille, Faux dilemme, Généralisation hâtive.",
+      "answer": "Attaque personnelle : Argument qui vise la personne plutôt que les raisons pertinentes à la thèse ; Homme de paille : Déformation d'une position afin de réfuter une version plus facile à attaquer ; Faux dilemme : Présentation de deux options comme seules possibles alors que d'autres existent ; Généralisation hâtive : Conclusion générale tirée d'un ensemble d'observations insuffisant ou non représentatif"
+    },
+    {
+      "id": "mpenseecritique-r0048",
+      "type": "explain",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Attaque personnelle",
+      "prompt": "Explique avec tes mots le lien entre Attaque personnelle et cette situation : On rejette une démonstration mathématique uniquement parce que son auteur est antipathique.",
+      "answer": "Argument qui vise la personne plutôt que les raisons pertinentes à la thèse Exemple : On rejette une démonstration mathématique uniquement parce que son auteur est antipathique."
+    },
+    {
+      "id": "mpenseecritique-r0049",
+      "type": "explain",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Homme de paille",
+      "prompt": "Explique avec tes mots le lien entre Homme de paille et cette situation : Une demande de réduire un budget devient une prétendue volonté de supprimer tout service.",
+      "answer": "Déformation d'une position afin de réfuter une version plus facile à attaquer Exemple : Une demande de réduire un budget devient une prétendue volonté de supprimer tout service."
+    },
+    {
+      "id": "mpenseecritique-r0050",
+      "type": "map",
+      "chapter": "Erreurs argumentatives",
+      "concept": "Erreurs argumentatives",
+      "prompt": "Notions rattachées au chapitre : Erreurs argumentatives",
+      "answer": "Attaque personnelle : Argument qui vise la personne plutôt que les raisons pertinentes à la thèse ; Homme de paille : Déformation d'une position afin de réfuter une version plus facile à attaquer ; Faux dilemme : Présentation de deux options comme seules possibles alors que d'autres existent ; Généralisation hâtive : Conclusion générale tirée d'un ensemble d'observations insuffisant ou non représentatif",
+      "parts": [
+        {
+          "prompt": "Attaque personnelle",
+          "answer": "Définition : Argument qui vise la personne plutôt que les raisons pertinentes à la thèse"
+        },
+        {
+          "prompt": "Homme de paille",
+          "answer": "Définition : Déformation d'une position afin de réfuter une version plus facile à attaquer"
+        },
+        {
+          "prompt": "Faux dilemme",
+          "answer": "Définition : Présentation de deux options comme seules possibles alors que d'autres existent"
+        },
+        {
+          "prompt": "Généralisation hâtive",
+          "answer": "Définition : Conclusion générale tirée d'un ensemble d'observations insuffisant ou non représentatif"
+        }
+      ]
+    },
+    {
+      "id": "mpenseecritique-r0051",
+      "type": "match",
+      "chapter": "Évaluer l'information",
+      "concept": "Évaluer l'information",
+      "prompt": "Associe chaque notion à son repère.",
+      "answer": "Source primaire : Source originale proche du fait ou de la production de l'information considérée ; Source secondaire : Source qui analyse ou synthétise des informations primaires ; Lecture latérale : Évaluation d'une source en consultant d'autres sources indépendantes sur son auteur et ses affirmations ; Recoupement : Comparaison de plusieurs sources pertinentes et suffisamment indépendantes",
+      "parts": [
+        {
+          "prompt": "Source primaire",
+          "answer": "Source originale proche du fait ou de la production de l'information considérée"
+        },
+        {
+          "prompt": "Source secondaire",
+          "answer": "Source qui analyse ou synthétise des informations primaires"
+        },
+        {
+          "prompt": "Lecture latérale",
+          "answer": "Évaluation d'une source en consultant d'autres sources indépendantes sur son auteur et ses affirmations"
+        },
+        {
+          "prompt": "Recoupement",
+          "answer": "Comparaison de plusieurs sources pertinentes et suffisamment indépendantes"
+        }
+      ]
+    },
+    {
+      "id": "mpenseecritique-r0052",
+      "type": "recall",
+      "chapter": "Évaluer l'information",
+      "concept": "Évaluer l'information",
+      "prompt": "Sans support, restitue ces notions : Source primaire, Source secondaire, Lecture latérale, Recoupement.",
+      "answer": "Source primaire : Source originale proche du fait ou de la production de l'information considérée ; Source secondaire : Source qui analyse ou synthétise des informations primaires ; Lecture latérale : Évaluation d'une source en consultant d'autres sources indépendantes sur son auteur et ses affirmations ; Recoupement : Comparaison de plusieurs sources pertinentes et suffisamment indépendantes"
+    },
+    {
+      "id": "mpenseecritique-r0053",
+      "type": "explain",
+      "chapter": "Évaluer l'information",
+      "concept": "Source primaire",
+      "prompt": "Explique avec tes mots le lien entre Source primaire et cette situation : Un texte de loi officiel est consulté pour connaître sa formulation exacte.",
+      "answer": "Source originale proche du fait ou de la production de l'information considérée Exemple : Un texte de loi officiel est consulté pour connaître sa formulation exacte."
+    },
+    {
+      "id": "mpenseecritique-r0054",
+      "type": "explain",
+      "chapter": "Évaluer l'information",
+      "concept": "Source secondaire",
+      "prompt": "Explique avec tes mots le lien entre Source secondaire et cette situation : Une étude historique interprète plusieurs archives.",
+      "answer": "Source qui analyse ou synthétise des informations primaires Exemple : Une étude historique interprète plusieurs archives."
+    },
+    {
+      "id": "mpenseecritique-r0055",
+      "type": "map",
+      "chapter": "Évaluer l'information",
+      "concept": "Évaluer l'information",
+      "prompt": "Notions rattachées au chapitre : Évaluer l'information",
+      "answer": "Source primaire : Source originale proche du fait ou de la production de l'information considérée ; Source secondaire : Source qui analyse ou synthétise des informations primaires ; Lecture latérale : Évaluation d'une source en consultant d'autres sources indépendantes sur son auteur et ses affirmations ; Recoupement : Comparaison de plusieurs sources pertinentes et suffisamment indépendantes",
+      "parts": [
+        {
+          "prompt": "Source primaire",
+          "answer": "Définition : Source originale proche du fait ou de la production de l'information considérée"
+        },
+        {
+          "prompt": "Source secondaire",
+          "answer": "Définition : Source qui analyse ou synthétise des informations primaires"
+        },
+        {
+          "prompt": "Lecture latérale",
+          "answer": "Définition : Évaluation d'une source en consultant d'autres sources indépendantes sur son auteur et ses affirmations"
+        },
+        {
+          "prompt": "Recoupement",
+          "answer": "Définition : Comparaison de plusieurs sources pertinentes et suffisamment indépendantes"
+        }
+      ]
+    },
+    {
+      "id": "mpenseecritique-r0056",
+      "type": "match",
+      "chapter": "Statistiques et causalité",
+      "concept": "Statistiques et causalité",
+      "prompt": "Associe chaque notion à son repère.",
+      "answer": "Corrélation : Association statistique entre variables qui ne suffit pas à démontrer une causalité ; Variable confondante : Facteur lié à la fois à l'exposition et au résultat susceptible de fausser l'association observée ; Groupe de contrôle : Groupe de comparaison utilisé pour mieux isoler l'effet d'une intervention ; Assignation aléatoire : Répartition des participants entre conditions au hasard pour limiter certains biais de comparaison",
+      "parts": [
+        {
+          "prompt": "Corrélation",
+          "answer": "Association statistique entre variables qui ne suffit pas à démontrer une causalité"
+        },
+        {
+          "prompt": "Variable confondante",
+          "answer": "Facteur lié à la fois à l'exposition et au résultat susceptible de fausser l'association observée"
+        },
+        {
+          "prompt": "Groupe de contrôle",
+          "answer": "Groupe de comparaison utilisé pour mieux isoler l'effet d'une intervention"
+        },
+        {
+          "prompt": "Assignation aléatoire",
+          "answer": "Répartition des participants entre conditions au hasard pour limiter certains biais de comparaison"
+        }
+      ]
+    },
+    {
+      "id": "mpenseecritique-r0057",
+      "type": "recall",
+      "chapter": "Statistiques et causalité",
+      "concept": "Statistiques et causalité",
+      "prompt": "Sans support, restitue ces notions : Corrélation, Variable confondante, Groupe de contrôle, Assignation aléatoire.",
+      "answer": "Corrélation : Association statistique entre variables qui ne suffit pas à démontrer une causalité ; Variable confondante : Facteur lié à la fois à l'exposition et au résultat susceptible de fausser l'association observée ; Groupe de contrôle : Groupe de comparaison utilisé pour mieux isoler l'effet d'une intervention ; Assignation aléatoire : Répartition des participants entre conditions au hasard pour limiter certains biais de comparaison"
+    },
+    {
+      "id": "mpenseecritique-r0058",
+      "type": "explain",
+      "chapter": "Statistiques et causalité",
+      "concept": "Corrélation",
+      "prompt": "Explique avec tes mots le lien entre Corrélation et cette situation : Les ventes de glaces et les coups de soleil augmentent avec la température.",
+      "answer": "Association statistique entre variables qui ne suffit pas à démontrer une causalité Exemple : Les ventes de glaces et les coups de soleil augmentent avec la température."
+    },
+    {
+      "id": "mpenseecritique-r0059",
+      "type": "explain",
+      "chapter": "Statistiques et causalité",
+      "concept": "Variable confondante",
+      "prompt": "Explique avec tes mots le lien entre Variable confondante et cette situation : L'âge influence à la fois la participation à une activité et un indicateur de santé.",
+      "answer": "Facteur lié à la fois à l'exposition et au résultat susceptible de fausser l'association observée Exemple : L'âge influence à la fois la participation à une activité et un indicateur de santé."
+    },
+    {
+      "id": "mpenseecritique-r0060",
+      "type": "map",
+      "chapter": "Statistiques et causalité",
+      "concept": "Statistiques et causalité",
+      "prompt": "Notions rattachées au chapitre : Statistiques et causalité",
+      "answer": "Corrélation : Association statistique entre variables qui ne suffit pas à démontrer une causalité ; Variable confondante : Facteur lié à la fois à l'exposition et au résultat susceptible de fausser l'association observée ; Groupe de contrôle : Groupe de comparaison utilisé pour mieux isoler l'effet d'une intervention ; Assignation aléatoire : Répartition des participants entre conditions au hasard pour limiter certains biais de comparaison",
+      "parts": [
+        {
+          "prompt": "Corrélation",
+          "answer": "Définition : Association statistique entre variables qui ne suffit pas à démontrer une causalité"
+        },
+        {
+          "prompt": "Variable confondante",
+          "answer": "Définition : Facteur lié à la fois à l'exposition et au résultat susceptible de fausser l'association observée"
+        },
+        {
+          "prompt": "Groupe de contrôle",
+          "answer": "Définition : Groupe de comparaison utilisé pour mieux isoler l'effet d'une intervention"
+        },
+        {
+          "prompt": "Assignation aléatoire",
+          "answer": "Définition : Répartition des participants entre conditions au hasard pour limiter certains biais de comparaison"
+        }
+      ]
+    }
+  ]
+}

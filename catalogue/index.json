@@ -1,0 +1,122 @@
+[
+  {
+    "id": "manglaisprofessionnel",
+    "name": "Anglais professionnel",
+    "file": "anglaisprofessionnel.json",
+    "questions": 350,
+    "resources": 100,
+    "description": "Vocabulaire, formules et expressions professionnelles ; pas une certification CECRL. Séance standard proposée : 30 questions / 30 minutes. Contenu généré avec IA, à relire avant publication ; sources de référence et exemples pédagogiques originaux, sans validation indépendante."
+  },
+  {
+    "id": "mapprendreaapprendre",
+    "name": "Apprendre à apprendre",
+    "file": "apprendreaapprendre.json",
+    "questions": 150,
+    "resources": 45,
+    "description": "Rappel actif, espacement, compréhension et métacognition. Séance standard proposée : 30 questions / 30 minutes. Contenu généré avec IA, à relire avant publication ; sources de référence et exemples pédagogiques originaux, sans validation indépendante."
+  },
+  {
+    "id": "mbiaiscognitifs",
+    "name": "Biais cognitifs",
+    "file": "biaiscognitifs.json",
+    "questions": 200,
+    "resources": 60,
+    "description": "Heuristiques, biais de jugement, décision et cognition sociale. Séance standard proposée : 30 questions / 30 minutes. Contenu généré avec IA, à relire avant publication ; sources de référence et exemples pédagogiques originaux, sans validation indépendante."
+  },
+  {
+    "id": "mcadreperformant",
+    "name": "Le socle d’un cadre performant",
+    "file": "cadreperformant.json",
+    "questions": 400,
+    "resources": 85,
+    "description": "Stratégie, finance d’entreprise, gestion de projet, données et décisions. Séance standard proposée : 30 questions / 30 minutes. Contenu généré avec IA, à relire avant publication ; sources de référence et exemples pédagogiques originaux, sans validation indépendante."
+  },
+  {
+    "id": "mcomprendreconomie",
+    "name": "Comprendre l’économie",
+    "file": "comprendreconomie.json",
+    "questions": 300,
+    "resources": 72,
+    "description": "Microéconomie, macroéconomie et calculs fondamentaux. Séance standard proposée : 30 questions / 30 minutes. Contenu généré avec IA, à relire avant publication ; sources de référence et exemples pédagogiques originaux, sans validation indépendante."
+  },
+  {
+    "id": "mculturegenerale",
+    "name": "Le socle d’une personne cultivée",
+    "file": "culturegenerale.json",
+    "questions": 500,
+    "resources": 135,
+    "description": "Histoire, arts, sciences, philosophie, institutions et grands repères. Séance standard proposée : 30 questions / 30 minutes. Contenu généré avec IA, à relire avant publication ; sources de référence et exemples pédagogiques originaux, sans validation indépendante."
+  },
+  {
+    "id": "mcybersecurite",
+    "name": "Cybersécurité",
+    "file": "cybersecurite.json",
+    "questions": 300,
+    "resources": 92,
+    "description": "Hygiène numérique, prévention, protection et résilience. Séance standard proposée : 30 questions / 30 minutes. Contenu généré avec IA, à relire avant publication ; sources de référence et exemples pédagogiques originaux, sans validation indépendante."
+  },
+  {
+    "id": "mexcelcompetences",
+    "name": "Excel",
+    "file": "excelcompetences.json",
+    "questions": 300,
+    "resources": 58,
+    "description": "Interface, fonctions françaises et calculs simulés ; versions récentes pour RECHERCHEX. Séance standard proposée : 30 questions / 30 minutes. Contenu généré avec IA, à relire avant publication ; sources de référence et exemples pédagogiques originaux, sans validation indépendante."
+  },
+  {
+    "id": "mfinancepersonnelle",
+    "name": "Finance personnelle",
+    "file": "financepersonnelle.json",
+    "questions": 250,
+    "resources": 55,
+    "description": "Budget, crédit, épargne, risque et exercices fictifs ; pas de recommandation individuelle. Séance standard proposée : 30 questions / 30 minutes. Contenu généré avec IA, à relire avant publication ; sources de référence et exemples pédagogiques originaux, sans validation indépendante."
+  },
+  {
+    "id": "mgeographiemondiale",
+    "name": "Géographie mondiale",
+    "file": "geographiemondiale.json",
+    "questions": 300,
+    "resources": 160,
+    "description": "Capitales et repères de géographie physique. Séance standard proposée : 30 questions / 30 minutes. Contenu généré avec IA, à relire avant publication ; sources de référence et exemples pédagogiques originaux, sans validation indépendante."
+  },
+  {
+    "id": "mhistoirefrance",
+    "name": "Histoire de France",
+    "file": "histoirefrance.json",
+    "questions": 350,
+    "resources": 108,
+    "description": "Repères chronologiques, contextes et comparaisons de périodes. Séance standard proposée : 30 questions / 30 minutes. Contenu généré avec IA, à relire avant publication ; sources de référence et exemples pédagogiques originaux, sans validation indépendante."
+  },
+  {
+    "id": "minstitutionsfrancaises",
+    "name": "Les institutions françaises",
+    "file": "institutionsfrancaises.json",
+    "questions": 250,
+    "resources": 75,
+    "description": "Constitution, pouvoirs publics, contrôles et collectivités. Séance standard proposée : 30 questions / 30 minutes. Contenu généré avec IA, à relire avant publication ; sources de référence et exemples pédagogiques originaux, sans validation indépendante."
+  },
+  {
+    "id": "mintelligenceartificielle",
+    "name": "Intelligence artificielle",
+    "file": "intelligenceartificielle.json",
+    "questions": 300,
+    "resources": 70,
+    "description": "Notions d’IA, modèles, évaluation, usages et risques. Séance standard proposée : 30 questions / 30 minutes. Contenu généré avec IA, à relire avant publication ; sources de référence et exemples pédagogiques originaux, sans validation indépendante."
+  },
+  {
+    "id": "mmanagementleadership",
+    "name": "Management et leadership",
+    "file": "managementleadership.json",
+    "questions": 300,
+    "resources": 91,
+    "description": "Pilotage, motivation, communication, équipe, changement et éthique. Séance standard proposée : 30 questions / 30 minutes. Contenu généré avec IA, à relire avant publication ; sources de référence et exemples pédagogiques originaux, sans validation indépendante."
+  },
+  {
+    "id": "mpenseecritique",
+    "name": "Pensée critique",
+    "file": "penseecritique.json",
+    "questions": 200,
+    "resources": 60,
+    "description": "Raisonnement, erreurs argumentatives, sources et causalité. Séance standard proposée : 30 questions / 30 minutes. Contenu généré avec IA, à relire avant publication ; sources de référence et exemples pédagogiques originaux, sans validation indépendante."
+  }
+]

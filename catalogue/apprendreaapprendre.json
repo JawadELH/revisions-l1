@@ -1,0 +1,3132 @@
+{
+  "schemaVersion": 1,
+  "id": "mapprendreaapprendre",
+  "name": "Apprendre à apprendre",
+  "minutes": 30,
+  "examCount": 30,
+  "extra": 40,
+  "back": true,
+  "version": 1,
+  "lineage": "mapprendreaapprendre",
+  "provenance": "ia",
+  "description": "Rappel actif, espacement, compréhension et métacognition. Séance standard proposée : 30 questions / 30 minutes. Contenu généré avec IA, à relire avant publication ; sources de référence et exemples pédagogiques originaux, sans validation indépendante.",
+  "sources": [
+    "https://doi.org/10.1177/1529100612453266",
+    "https://pubmed.ncbi.nlm.nih.gov/19076480/",
+    "https://pubmed.ncbi.nlm.nih.gov/21574747/",
+    "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2021.581216/full",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5780548/"
+  ],
+  "questions": [
+    {
+      "id": "mapprendreaapprendre-q0095",
+      "chapter": "Métacognition et organisation",
+      "concept": "Pratique délibérée",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Un musicien retravaille les passages difficiles avec une correction précise.",
+      "exp": "Pratique délibérée : Entraînement ciblé sur des compétences précises avec effort et retour informatif.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Calibration",
+        "Pratique délibérée",
+        "Relecture passive",
+        "Métacognition"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0120",
+      "chapter": "Métacognition et organisation",
+      "concept": "Relecture passive",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Relecture passive » ?",
+      "exp": "Relecture passive : Lecture répétée sans effort explicite de récupération ni vérification. Exemple : Parcourir plusieurs fois une page en se fiant uniquement à la familiarité du texte.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Parcourir plusieurs fois une page en se fiant uniquement à la familiarité du texte.",
+        "Relier une description textuelle à un graphique qui rend visible la relation étudiée.",
+        "Une carte est rappelée correctement puis revue un autre jour jusqu'à consolidation.",
+        "Un novice suit un calcul entièrement expliqué avant d'en résoudre un autre."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0116",
+      "chapter": "Métacognition et organisation",
+      "concept": "Attention sélective",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Attention sélective » ?",
+      "exp": "Attention sélective : Capacité à privilégier certaines informations pertinentes parmi des stimuli concurrents. Exemple : Désactiver les distractions inutiles pendant une tâche de mémorisation.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Mélanger plusieurs types de problèmes mathématiques au lieu de les pratiquer tous par blocs.",
+        "Désactiver les distractions inutiles pendant une tâche de mémorisation.",
+        "Un étudiant fait un quiz puis étudie la correction de ses erreurs.",
+        "Choisir la bonne définition dans un QCM."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0043",
+      "chapter": "Compréhension et transfert",
+      "concept": "Interrogation élaborative",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Se demander pourquoi une variation de prix produit l'effet décrit.",
+      "exp": "Interrogation élaborative : Chercher les raisons qui rendent une affirmation vraie ou plausible.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Exemple résolu",
+        "Entrelacement",
+        "Interrogation élaborative",
+        "Effacement progressif de l'aide"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0092",
+      "chapter": "Métacognition et organisation",
+      "concept": "Objectif d'apprentissage",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Objectif d'apprentissage » ?",
+      "exp": "Objectif d'apprentissage : Résultat observable que l'apprenant cherche à atteindre. Exemple : Être capable d'expliquer un mécanisme sans support plutôt que simplement lire dix pages.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Être capable d'expliquer un mécanisme sans support plutôt que simplement lire dix pages.",
+        "Une question fournit le nom d'un concept sans sa définition.",
+        "Un novice suit un calcul entièrement expliqué avant d'en résoudre un autre.",
+        "Relier plusieurs notions par des flèches indiquant une relation de cause ou de définition."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0073",
+      "chapter": "Compréhension et transfert",
+      "concept": "Découpage en unités",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Regrouper des éléments en structures significatives afin de faciliter leur traitement.",
+      "exp": "Découpage en unités : Regrouper des éléments en structures significatives afin de faciliter leur traitement.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Interrogation élaborative",
+        "Effacement progressif de l'aide",
+        "Double codage",
+        "Découpage en unités"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0024",
+      "chapter": "Mémoire durable",
+      "concept": "Rappel libre",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Rappel libre » ?",
+      "exp": "Rappel libre : Restituer de mémoire sans propositions ni indices détaillés. Exemple : Écrire tout ce dont on se souvient sur un chapitre avant de comparer au cours.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Écrire tout ce dont on se souvient sur un chapitre avant de comparer au cours.",
+        "Mélanger plusieurs types de problèmes mathématiques au lieu de les pratiquer tous par blocs.",
+        "Après un test, un étudiant identifie les notions qu'il croyait maîtriser à tort.",
+        "Comparer une estimation de réussite à son résultat sur un test indépendant."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0113",
+      "chapter": "Métacognition et organisation",
+      "concept": "Attention sélective",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Capacité à privilégier certaines informations pertinentes parmi des stimuli concurrents.",
+      "exp": "Attention sélective : Capacité à privilégier certaines informations pertinentes parmi des stimuli concurrents.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Pratique délibérée",
+        "Attention sélective",
+        "Pause de récupération",
+        "Calibration"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0063",
+      "chapter": "Compréhension et transfert",
+      "concept": "Carte conceptuelle",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Relier plusieurs notions par des flèches indiquant une relation de cause ou de définition.",
+      "exp": "Carte conceptuelle : Représentation de concepts reliés par des relations explicites.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Exemple résolu",
+        "Entrelacement",
+        "Carte conceptuelle",
+        "Interrogation élaborative"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0036",
+      "chapter": "Mémoire durable",
+      "concept": "Interférence",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Interférence » ?",
+      "exp": "Interférence : Perturbation du rappel par des informations concurrentes apprises avant ou après. Exemple : Des mots voisins de sens deviennent difficiles à distinguer après leur apprentissage rapproché.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Une personne cesse une tâche exigeante quelques minutes avant de reprendre.",
+        "Justifier pourquoi chaque étape d'un calcul est valide.",
+        "Des mots voisins de sens deviennent difficiles à distinguer après leur apprentissage rapproché.",
+        "Un novice suit un calcul entièrement expliqué avant d'en résoudre un autre."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0071",
+      "chapter": "Compréhension et transfert",
+      "concept": "Charge cognitive",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Un novice peut être submergé par plusieurs instructions nouvelles simultanées.",
+      "exp": "Charge cognitive : Quantité de ressources mentales mobilisées par une tâche à un moment donné.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Effacement progressif de l'aide",
+        "Exemple résolu",
+        "Charge cognitive",
+        "Interrogation élaborative"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0094",
+      "chapter": "Métacognition et organisation",
+      "concept": "Pratique délibérée",
+      "type": "S",
+      "q": "Que désigne « Pratique délibérée » ?",
+      "exp": "Pratique délibérée : Entraînement ciblé sur des compétences précises avec effort et retour informatif.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Entraînement ciblé sur des compétences précises avec effort et retour informatif",
+        "Capacité à privilégier certaines informations pertinentes parmi des stimuli concurrents",
+        "Résultat observable que l'apprenant cherche à atteindre",
+        "Support où l'on identifie ses erreurs, leur cause et la correction"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0121",
+      "chapter": "Mémoire durable",
+      "concept": "Rappel actif",
+      "type": "F",
+      "q": "Vrai ou faux ? « Rappel actif » correspond à : Tenter de retrouver une information sans consulter immédiatement la réponse.",
+      "exp": "Vrai. Tenter de retrouver une information sans consulter immédiatement la réponse.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/21574747/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0082",
+      "chapter": "Métacognition et organisation",
+      "concept": "Calibration",
+      "type": "S",
+      "q": "Que désigne « Calibration » ?",
+      "exp": "Calibration : Ajustement de sa confiance aux performances réellement observées.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Ajustement de sa confiance aux performances réellement observées",
+        "Capacité à privilégier certaines informations pertinentes parmi des stimuli concurrents",
+        "Lecture répétée sans effort explicite de récupération ni vérification",
+        "Résultat observable que l'apprenant cherche à atteindre"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0015",
+      "chapter": "Mémoire durable",
+      "concept": "Réapprentissage successif",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Une carte est rappelée correctement puis revue un autre jour jusqu'à consolidation.",
+      "exp": "Réapprentissage successif : Combiner rappel réussi et révisions répétées lors de plusieurs sessions espacées.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/21574747/",
+      "options": [
+        "Rappel indicé",
+        "Réapprentissage successif",
+        "Rappel actif",
+        "Répétition espacée"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0101",
+      "chapter": "Métacognition et organisation",
+      "concept": "Journal d'erreurs",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Support où l'on identifie ses erreurs, leur cause et la correction.",
+      "exp": "Journal d'erreurs : Support où l'on identifie ses erreurs, leur cause et la correction.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Pause de récupération",
+        "Journal d'erreurs",
+        "Attention sélective",
+        "Pratique délibérée"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0135",
+      "chapter": "Compréhension et transfert",
+      "concept": "Transfert",
+      "type": "F",
+      "q": "Vrai ou faux ? « Transfert » correspond à : Capacité à réutiliser une connaissance ou méthode dans une situation différente.",
+      "exp": "Vrai. Capacité à réutiliser une connaissance ou méthode dans une situation différente.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0088",
+      "chapter": "Métacognition et organisation",
+      "concept": "Illusion de maîtrise",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Illusion de maîtrise » ?",
+      "exp": "Illusion de maîtrise : Sentiment de connaître une information parce qu'elle semble familière sans pouvoir la restituer. Exemple : Une page relue paraît facile mais sa définition ne peut être retrouvée sans le texte.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Justifier pourquoi chaque étape d'un calcul est valide.",
+        "Une carte est rappelée correctement puis revue un autre jour jusqu'à consolidation.",
+        "Mélanger plusieurs types de problèmes mathématiques au lieu de les pratiquer tous par blocs.",
+        "Une page relue paraît facile mais sa définition ne peut être retrouvée sans le texte."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0026",
+      "chapter": "Mémoire durable",
+      "concept": "Rappel indicé",
+      "type": "S",
+      "q": "Que désigne « Rappel indicé » ?",
+      "exp": "Rappel indicé : Retrouver une information à l'aide d'un indice partiel.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Information indiquant l'écart entre une réponse et la réponse attendue",
+        "Combiner rappel réussi et révisions répétées lors de plusieurs sessions espacées",
+        "Retrouver une information à l'aide d'un indice partiel",
+        "Identifier une information déjà rencontrée parmi des éléments proposés"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0060",
+      "chapter": "Compréhension et transfert",
+      "concept": "Transfert",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Transfert » ?",
+      "exp": "Transfert : Capacité à réutiliser une connaissance ou méthode dans une situation différente. Exemple : Résoudre un problème inédit en mobilisant un principe appris dans un autre exemple.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Résoudre un problème inédit en mobilisant un principe appris dans un autre exemple.",
+        "Parcourir plusieurs fois une page en se fiant uniquement à la familiarité du texte.",
+        "Un étudiant réserve des séances aux erreurs plutôt que remplir tout son planning de nouvelles notions.",
+        "Après avoir étudié, conserver un sommeil suffisant plutôt que réviser toute la nuit."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0144",
+      "chapter": "Métacognition et organisation",
+      "concept": "Pratique délibérée",
+      "type": "F",
+      "q": "Vrai ou faux ? « Pratique délibérée » correspond à : Support où l'on identifie ses erreurs, leur cause et la correction.",
+      "exp": "Faux. Pratique délibérée désigne : Entraînement ciblé sur des compétences précises avec effort et retour informatif.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0090",
+      "chapter": "Métacognition et organisation",
+      "concept": "Objectif d'apprentissage",
+      "type": "S",
+      "q": "Que désigne « Objectif d'apprentissage » ?",
+      "exp": "Objectif d'apprentissage : Résultat observable que l'apprenant cherche à atteindre.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Résultat observable que l'apprenant cherche à atteindre",
+        "Interruption planifiée permettant notamment de gérer la fatigue et l'attention",
+        "Lecture répétée sans effort explicite de récupération ni vérification",
+        "Ajustement de sa confiance aux performances réellement observées"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0051",
+      "chapter": "Compréhension et transfert",
+      "concept": "Exemple résolu",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Un novice suit un calcul entièrement expliqué avant d'en résoudre un autre.",
+      "exp": "Exemple résolu : Solution détaillée d'un problème étudiée pour comprendre une méthode.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Exemple résolu",
+        "Découpage en unités",
+        "Double codage",
+        "Carte conceptuelle"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0108",
+      "chapter": "Métacognition et organisation",
+      "concept": "Pause de récupération",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Pause de récupération » ?",
+      "exp": "Pause de récupération : Interruption planifiée permettant notamment de gérer la fatigue et l'attention. Exemple : Une personne cesse une tâche exigeante quelques minutes avant de reprendre.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Se demander pourquoi une variation de prix produit l'effet décrit.",
+        "Fermer le cours et restituer une définition avant de vérifier.",
+        "Une personne cesse une tâche exigeante quelques minutes avant de reprendre.",
+        "Passer d'un exemple complet à un exercice à compléter puis à un exercice autonome."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0052",
+      "chapter": "Compréhension et transfert",
+      "concept": "Exemple résolu",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Exemple résolu » ?",
+      "exp": "Exemple résolu : Solution détaillée d'un problème étudiée pour comprendre une méthode. Exemple : Un novice suit un calcul entièrement expliqué avant d'en résoudre un autre.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Des mots voisins de sens deviennent difficiles à distinguer après leur apprentissage rapproché.",
+        "Un novice suit un calcul entièrement expliqué avant d'en résoudre un autre.",
+        "Un musicien retravaille les passages difficiles avec une correction précise.",
+        "Après avoir étudié, conserver un sommeil suffisant plutôt que réviser toute la nuit."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0076",
+      "chapter": "Compréhension et transfert",
+      "concept": "Découpage en unités",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Découpage en unités » ?",
+      "exp": "Découpage en unités : Regrouper des éléments en structures significatives afin de faciliter leur traitement. Exemple : Organiser une longue procédure en étapes cohérentes.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Écrire tout ce dont on se souvient sur un chapitre avant de comparer au cours.",
+        "Une page relue paraît facile mais sa définition ne peut être retrouvée sans le texte.",
+        "Organiser une longue procédure en étapes cohérentes.",
+        "Après avoir étudié, conserver un sommeil suffisant plutôt que réviser toute la nuit."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0083",
+      "chapter": "Métacognition et organisation",
+      "concept": "Calibration",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Comparer une estimation de réussite à son résultat sur un test indépendant.",
+      "exp": "Calibration : Ajustement de sa confiance aux performances réellement observées.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Relecture passive",
+        "Pratique délibérée",
+        "Pause de récupération",
+        "Calibration"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0130",
+      "chapter": "Compréhension et transfert",
+      "concept": "Auto-explication",
+      "type": "F",
+      "q": "Vrai ou faux ? « Auto-explication » correspond à : Capacité à réutiliser une connaissance ou méthode dans une situation différente.",
+      "exp": "Faux. Auto-explication désigne : Expliquer soi-même les liens et étapes d'un raisonnement pour en comprendre le sens.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0117",
+      "chapter": "Métacognition et organisation",
+      "concept": "Relecture passive",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Lecture répétée sans effort explicite de récupération ni vérification.",
+      "exp": "Relecture passive : Lecture répétée sans effort explicite de récupération ni vérification.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Relecture passive",
+        "Journal d'erreurs",
+        "Métacognition",
+        "Sommeil et consolidation"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0022",
+      "chapter": "Mémoire durable",
+      "concept": "Rappel libre",
+      "type": "S",
+      "q": "Que désigne « Rappel libre » ?",
+      "exp": "Rappel libre : Restituer de mémoire sans propositions ni indices détaillés.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Restituer de mémoire sans propositions ni indices détaillés",
+        "Identifier une information déjà rencontrée parmi des éléments proposés",
+        "Combiner rappel réussi et révisions répétées lors de plusieurs sessions espacées",
+        "Information indiquant l'écart entre une réponse et la réponse attendue"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0068",
+      "chapter": "Compréhension et transfert",
+      "concept": "Double codage",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Double codage » ?",
+      "exp": "Double codage : Association de représentations verbales et visuelles complémentaires. Exemple : Relier une description textuelle à un graphique qui rend visible la relation étudiée.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Relier une description textuelle à un graphique qui rend visible la relation étudiée.",
+        "Après un exercice, l'apprenant note une confusion de formule et une stratégie de vérification.",
+        "Comparer une estimation de réussite à son résultat sur un test indépendant.",
+        "Après avoir étudié, conserver un sommeil suffisant plutôt que réviser toute la nuit."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0140",
+      "chapter": "Métacognition et organisation",
+      "concept": "Métacognition",
+      "type": "F",
+      "q": "Vrai ou faux ? « Métacognition » correspond à : Répartition du travail selon l'échéance, le temps disponible et les difficultés.",
+      "exp": "Faux. Métacognition désigne : Connaissance et régulation de ses propres processus d'apprentissage.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0031",
+      "chapter": "Mémoire durable",
+      "concept": "Reconnaissance",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Choisir la bonne définition dans un QCM.",
+      "exp": "Reconnaissance : Identifier une information déjà rencontrée parmi des éléments proposés.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Réapprentissage successif",
+        "Rappel actif",
+        "Reconnaissance",
+        "Interférence"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0058",
+      "chapter": "Compréhension et transfert",
+      "concept": "Transfert",
+      "type": "S",
+      "q": "Que désigne « Transfert » ?",
+      "exp": "Transfert : Capacité à réutiliser une connaissance ou méthode dans une situation différente.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Capacité à réutiliser une connaissance ou méthode dans une situation différente",
+        "Alterner des catégories de problèmes ou notions qui nécessitent des discriminations",
+        "Quantité de ressources mentales mobilisées par une tâche à un moment donné",
+        "Représentation de concepts reliés par des relations explicites"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0065",
+      "chapter": "Compréhension et transfert",
+      "concept": "Double codage",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Association de représentations verbales et visuelles complémentaires.",
+      "exp": "Double codage : Association de représentations verbales et visuelles complémentaires.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Double codage",
+        "Exemple résolu",
+        "Entrelacement",
+        "Découpage en unités"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0057",
+      "chapter": "Compréhension et transfert",
+      "concept": "Transfert",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Capacité à réutiliser une connaissance ou méthode dans une situation différente.",
+      "exp": "Transfert : Capacité à réutiliser une connaissance ou méthode dans une situation différente.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Carte conceptuelle",
+        "Entrelacement",
+        "Interrogation élaborative",
+        "Transfert"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0109",
+      "chapter": "Métacognition et organisation",
+      "concept": "Sommeil et consolidation",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Rôle du sommeil dans plusieurs processus de consolidation mnésique et de fonctionnement cognitif.",
+      "exp": "Sommeil et consolidation : Rôle du sommeil dans plusieurs processus de consolidation mnésique et de fonctionnement cognitif.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Planification réaliste",
+        "Pause de récupération",
+        "Métacognition",
+        "Sommeil et consolidation"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0062",
+      "chapter": "Compréhension et transfert",
+      "concept": "Carte conceptuelle",
+      "type": "S",
+      "q": "Que désigne « Carte conceptuelle » ?",
+      "exp": "Carte conceptuelle : Représentation de concepts reliés par des relations explicites.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Alterner des catégories de problèmes ou notions qui nécessitent des discriminations",
+        "Solution détaillée d'un problème étudiée pour comprendre une méthode",
+        "Expliquer soi-même les liens et étapes d'un raisonnement pour en comprendre le sens",
+        "Représentation de concepts reliés par des relations explicites"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0059",
+      "chapter": "Compréhension et transfert",
+      "concept": "Transfert",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Résoudre un problème inédit en mobilisant un principe appris dans un autre exemple.",
+      "exp": "Transfert : Capacité à réutiliser une connaissance ou méthode dans une situation différente.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Transfert",
+        "Entrelacement",
+        "Interrogation élaborative",
+        "Exemple résolu"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0039",
+      "chapter": "Compréhension et transfert",
+      "concept": "Auto-explication",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Justifier pourquoi chaque étape d'un calcul est valide.",
+      "exp": "Auto-explication : Expliquer soi-même les liens et étapes d'un raisonnement pour en comprendre le sens.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Auto-explication",
+        "Double codage",
+        "Carte conceptuelle",
+        "Découpage en unités"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0149",
+      "chapter": "Métacognition et organisation",
+      "concept": "Attention sélective",
+      "type": "F",
+      "q": "Vrai ou faux ? « Attention sélective » correspond à : Capacité à privilégier certaines informations pertinentes parmi des stimuli concurrents.",
+      "exp": "Vrai. Capacité à privilégier certaines informations pertinentes parmi des stimuli concurrents.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0134",
+      "chapter": "Compréhension et transfert",
+      "concept": "Effacement progressif de l'aide",
+      "type": "F",
+      "q": "Vrai ou faux ? « Effacement progressif de l'aide » correspond à : Capacité à réutiliser une connaissance ou méthode dans une situation différente.",
+      "exp": "Faux. Effacement progressif de l'aide désigne : Retirer graduellement des étapes ou indices à mesure que l'apprenant progresse.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0133",
+      "chapter": "Compréhension et transfert",
+      "concept": "Exemple résolu",
+      "type": "F",
+      "q": "Vrai ou faux ? « Exemple résolu » correspond à : Solution détaillée d'un problème étudiée pour comprendre une méthode.",
+      "exp": "Vrai. Solution détaillée d'un problème étudiée pour comprendre une méthode.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0105",
+      "chapter": "Métacognition et organisation",
+      "concept": "Pause de récupération",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Interruption planifiée permettant notamment de gérer la fatigue et l'attention.",
+      "exp": "Pause de récupération : Interruption planifiée permettant notamment de gérer la fatigue et l'attention.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Sommeil et consolidation",
+        "Pause de récupération",
+        "Journal d'erreurs",
+        "Relecture passive"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0023",
+      "chapter": "Mémoire durable",
+      "concept": "Rappel libre",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Écrire tout ce dont on se souvient sur un chapitre avant de comparer au cours.",
+      "exp": "Rappel libre : Restituer de mémoire sans propositions ni indices détaillés.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Interférence",
+        "Pratique de tests",
+        "Rappel libre",
+        "Reconnaissance"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0110",
+      "chapter": "Métacognition et organisation",
+      "concept": "Sommeil et consolidation",
+      "type": "S",
+      "q": "Que désigne « Sommeil et consolidation » ?",
+      "exp": "Sommeil et consolidation : Rôle du sommeil dans plusieurs processus de consolidation mnésique et de fonctionnement cognitif.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Connaissance et régulation de ses propres processus d'apprentissage",
+        "Répartition du travail selon l'échéance, le temps disponible et les difficultés",
+        "Lecture répétée sans effort explicite de récupération ni vérification",
+        "Rôle du sommeil dans plusieurs processus de consolidation mnésique et de fonctionnement cognitif"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0050",
+      "chapter": "Compréhension et transfert",
+      "concept": "Exemple résolu",
+      "type": "S",
+      "q": "Que désigne « Exemple résolu » ?",
+      "exp": "Exemple résolu : Solution détaillée d'un problème étudiée pour comprendre une méthode.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Chercher les raisons qui rendent une affirmation vraie ou plausible",
+        "Quantité de ressources mentales mobilisées par une tâche à un moment donné",
+        "Expliquer soi-même les liens et étapes d'un raisonnement pour en comprendre le sens",
+        "Solution détaillée d'un problème étudiée pour comprendre une méthode"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0127",
+      "chapter": "Mémoire durable",
+      "concept": "Rappel indicé",
+      "type": "F",
+      "q": "Vrai ou faux ? « Rappel indicé » correspond à : Retrouver une information à l'aide d'un indice partiel.",
+      "exp": "Vrai. Retrouver une information à l'aide d'un indice partiel.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0086",
+      "chapter": "Métacognition et organisation",
+      "concept": "Illusion de maîtrise",
+      "type": "S",
+      "q": "Que désigne « Illusion de maîtrise » ?",
+      "exp": "Illusion de maîtrise : Sentiment de connaître une information parce qu'elle semble familière sans pouvoir la restituer.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Rôle du sommeil dans plusieurs processus de consolidation mnésique et de fonctionnement cognitif",
+        "Interruption planifiée permettant notamment de gérer la fatigue et l'attention",
+        "Sentiment de connaître une information parce qu'elle semble familière sans pouvoir la restituer",
+        "Répartition du travail selon l'échéance, le temps disponible et les difficultés"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0030",
+      "chapter": "Mémoire durable",
+      "concept": "Reconnaissance",
+      "type": "S",
+      "q": "Que désigne « Reconnaissance » ?",
+      "exp": "Reconnaissance : Identifier une information déjà rencontrée parmi des éléments proposés.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Combiner rappel réussi et révisions répétées lors de plusieurs sessions espacées",
+        "Restituer de mémoire sans propositions ni indices détaillés",
+        "Identifier une information déjà rencontrée parmi des éléments proposés",
+        "Utiliser des questions ou tests comme activité d'apprentissage et non seulement d'évaluation"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0002",
+      "chapter": "Mémoire durable",
+      "concept": "Rappel actif",
+      "type": "S",
+      "q": "Que désigne « Rappel actif » ?",
+      "exp": "Rappel actif : Tenter de retrouver une information sans consulter immédiatement la réponse.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/21574747/",
+      "options": [
+        "Distribuer les révisions dans le temps plutôt que les concentrer dans une seule séance",
+        "Tenter de retrouver une information sans consulter immédiatement la réponse",
+        "Utiliser des questions ou tests comme activité d'apprentissage et non seulement d'évaluation",
+        "Restituer de mémoire sans propositions ni indices détaillés"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0078",
+      "chapter": "Métacognition et organisation",
+      "concept": "Métacognition",
+      "type": "S",
+      "q": "Que désigne « Métacognition » ?",
+      "exp": "Métacognition : Connaissance et régulation de ses propres processus d'apprentissage.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Entraînement ciblé sur des compétences précises avec effort et retour informatif",
+        "Lecture répétée sans effort explicite de récupération ni vérification",
+        "Sentiment de connaître une information parce qu'elle semble familière sans pouvoir la restituer",
+        "Connaissance et régulation de ses propres processus d'apprentissage"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0115",
+      "chapter": "Métacognition et organisation",
+      "concept": "Attention sélective",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Désactiver les distractions inutiles pendant une tâche de mémorisation.",
+      "exp": "Attention sélective : Capacité à privilégier certaines informations pertinentes parmi des stimuli concurrents.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Attention sélective",
+        "Métacognition",
+        "Pause de récupération",
+        "Sommeil et consolidation"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0081",
+      "chapter": "Métacognition et organisation",
+      "concept": "Calibration",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Ajustement de sa confiance aux performances réellement observées.",
+      "exp": "Calibration : Ajustement de sa confiance aux performances réellement observées.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Journal d'erreurs",
+        "Calibration",
+        "Métacognition",
+        "Pause de récupération"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0125",
+      "chapter": "Mémoire durable",
+      "concept": "Rétroaction corrective",
+      "type": "F",
+      "q": "Vrai ou faux ? « Rétroaction corrective » correspond à : Information indiquant l'écart entre une réponse et la réponse attendue.",
+      "exp": "Vrai. Information indiquant l'écart entre une réponse et la réponse attendue.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0001",
+      "chapter": "Mémoire durable",
+      "concept": "Rappel actif",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Tenter de retrouver une information sans consulter immédiatement la réponse.",
+      "exp": "Rappel actif : Tenter de retrouver une information sans consulter immédiatement la réponse.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/21574747/",
+      "options": [
+        "Pratique de tests",
+        "Réapprentissage successif",
+        "Rappel actif",
+        "Rétroaction corrective"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0118",
+      "chapter": "Métacognition et organisation",
+      "concept": "Relecture passive",
+      "type": "S",
+      "q": "Que désigne « Relecture passive » ?",
+      "exp": "Relecture passive : Lecture répétée sans effort explicite de récupération ni vérification.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Lecture répétée sans effort explicite de récupération ni vérification",
+        "Répartition du travail selon l'échéance, le temps disponible et les difficultés",
+        "Support où l'on identifie ses erreurs, leur cause et la correction",
+        "Rôle du sommeil dans plusieurs processus de consolidation mnésique et de fonctionnement cognitif"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0035",
+      "chapter": "Mémoire durable",
+      "concept": "Interférence",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Des mots voisins de sens deviennent difficiles à distinguer après leur apprentissage rapproché.",
+      "exp": "Interférence : Perturbation du rappel par des informations concurrentes apprises avant ou après.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Rappel indicé",
+        "Interférence",
+        "Rétroaction corrective",
+        "Rappel actif"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0053",
+      "chapter": "Compréhension et transfert",
+      "concept": "Effacement progressif de l'aide",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Retirer graduellement des étapes ou indices à mesure que l'apprenant progresse.",
+      "exp": "Effacement progressif de l'aide : Retirer graduellement des étapes ou indices à mesure que l'apprenant progresse.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Carte conceptuelle",
+        "Effacement progressif de l'aide",
+        "Double codage",
+        "Transfert"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0016",
+      "chapter": "Mémoire durable",
+      "concept": "Réapprentissage successif",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Réapprentissage successif » ?",
+      "exp": "Réapprentissage successif : Combiner rappel réussi et révisions répétées lors de plusieurs sessions espacées. Exemple : Une carte est rappelée correctement puis revue un autre jour jusqu'à consolidation.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/21574747/",
+      "options": [
+        "Être capable d'expliquer un mécanisme sans support plutôt que simplement lire dix pages.",
+        "Une carte est rappelée correctement puis revue un autre jour jusqu'à consolidation.",
+        "Un novice peut être submergé par plusieurs instructions nouvelles simultanées.",
+        "Une page relue paraît facile mais sa définition ne peut être retrouvée sans le texte."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0064",
+      "chapter": "Compréhension et transfert",
+      "concept": "Carte conceptuelle",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Carte conceptuelle » ?",
+      "exp": "Carte conceptuelle : Représentation de concepts reliés par des relations explicites. Exemple : Relier plusieurs notions par des flèches indiquant une relation de cause ou de définition.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Une question fournit le nom d'un concept sans sa définition.",
+        "Choisir la bonne définition dans un QCM.",
+        "Parcourir plusieurs fois une page en se fiant uniquement à la familiarité du texte.",
+        "Relier plusieurs notions par des flèches indiquant une relation de cause ou de définition."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0091",
+      "chapter": "Métacognition et organisation",
+      "concept": "Objectif d'apprentissage",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Être capable d'expliquer un mécanisme sans support plutôt que simplement lire dix pages.",
+      "exp": "Objectif d'apprentissage : Résultat observable que l'apprenant cherche à atteindre.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Pause de récupération",
+        "Objectif d'apprentissage",
+        "Planification réaliste",
+        "Relecture passive"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0018",
+      "chapter": "Mémoire durable",
+      "concept": "Rétroaction corrective",
+      "type": "S",
+      "q": "Que désigne « Rétroaction corrective » ?",
+      "exp": "Rétroaction corrective : Information indiquant l'écart entre une réponse et la réponse attendue.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Identifier une information déjà rencontrée parmi des éléments proposés",
+        "Retrouver une information à l'aide d'un indice partiel",
+        "Information indiquant l'écart entre une réponse et la réponse attendue",
+        "Distribuer les révisions dans le temps plutôt que les concentrer dans une seule séance"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0070",
+      "chapter": "Compréhension et transfert",
+      "concept": "Charge cognitive",
+      "type": "S",
+      "q": "Que désigne « Charge cognitive » ?",
+      "exp": "Charge cognitive : Quantité de ressources mentales mobilisées par une tâche à un moment donné.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Capacité à réutiliser une connaissance ou méthode dans une situation différente",
+        "Représentation de concepts reliés par des relations explicites",
+        "Solution détaillée d'un problème étudiée pour comprendre une méthode",
+        "Quantité de ressources mentales mobilisées par une tâche à un moment donné"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0102",
+      "chapter": "Métacognition et organisation",
+      "concept": "Journal d'erreurs",
+      "type": "S",
+      "q": "Que désigne « Journal d'erreurs » ?",
+      "exp": "Journal d'erreurs : Support où l'on identifie ses erreurs, leur cause et la correction.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Sentiment de connaître une information parce qu'elle semble familière sans pouvoir la restituer",
+        "Support où l'on identifie ses erreurs, leur cause et la correction",
+        "Interruption planifiée permettant notamment de gérer la fatigue et l'attention",
+        "Entraînement ciblé sur des compétences précises avec effort et retour informatif"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0085",
+      "chapter": "Métacognition et organisation",
+      "concept": "Illusion de maîtrise",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Sentiment de connaître une information parce qu'elle semble familière sans pouvoir la restituer.",
+      "exp": "Illusion de maîtrise : Sentiment de connaître une information parce qu'elle semble familière sans pouvoir la restituer.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Illusion de maîtrise",
+        "Objectif d'apprentissage",
+        "Pratique délibérée",
+        "Planification réaliste"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0124",
+      "chapter": "Mémoire durable",
+      "concept": "Réapprentissage successif",
+      "type": "F",
+      "q": "Vrai ou faux ? « Réapprentissage successif » correspond à : Tenter de retrouver une information sans consulter immédiatement la réponse.",
+      "exp": "Faux. Réapprentissage successif désigne : Combiner rappel réussi et révisions répétées lors de plusieurs sessions espacées.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/21574747/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0038",
+      "chapter": "Compréhension et transfert",
+      "concept": "Auto-explication",
+      "type": "S",
+      "q": "Que désigne « Auto-explication » ?",
+      "exp": "Auto-explication : Expliquer soi-même les liens et étapes d'un raisonnement pour en comprendre le sens.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Expliquer soi-même les liens et étapes d'un raisonnement pour en comprendre le sens",
+        "Retirer graduellement des étapes ou indices à mesure que l'apprenant progresse",
+        "Regrouper des éléments en structures significatives afin de faciliter leur traitement",
+        "Solution détaillée d'un problème étudiée pour comprendre une méthode"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0093",
+      "chapter": "Métacognition et organisation",
+      "concept": "Pratique délibérée",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Entraînement ciblé sur des compétences précises avec effort et retour informatif.",
+      "exp": "Pratique délibérée : Entraînement ciblé sur des compétences précises avec effort et retour informatif.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Objectif d'apprentissage",
+        "Pratique délibérée",
+        "Illusion de maîtrise",
+        "Journal d'erreurs"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0129",
+      "chapter": "Mémoire durable",
+      "concept": "Interférence",
+      "type": "F",
+      "q": "Vrai ou faux ? « Interférence » correspond à : Perturbation du rappel par des informations concurrentes apprises avant ou après.",
+      "exp": "Vrai. Perturbation du rappel par des informations concurrentes apprises avant ou après.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0084",
+      "chapter": "Métacognition et organisation",
+      "concept": "Calibration",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Calibration » ?",
+      "exp": "Calibration : Ajustement de sa confiance aux performances réellement observées. Exemple : Comparer une estimation de réussite à son résultat sur un test indépendant.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Comparer une estimation de réussite à son résultat sur un test indépendant.",
+        "Une carte est rappelée correctement puis revue un autre jour jusqu'à consolidation.",
+        "Revoir un chapitre aujourd'hui, puis à plusieurs intervalles futurs adaptés à l'objectif.",
+        "Fermer le cours et restituer une définition avant de vérifier."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0008",
+      "chapter": "Mémoire durable",
+      "concept": "Répétition espacée",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Répétition espacée » ?",
+      "exp": "Répétition espacée : Distribuer les révisions dans le temps plutôt que les concentrer dans une seule séance. Exemple : Revoir un chapitre aujourd'hui, puis à plusieurs intervalles futurs adaptés à l'objectif.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/19076480/",
+      "options": [
+        "Justifier pourquoi chaque étape d'un calcul est valide.",
+        "Revoir un chapitre aujourd'hui, puis à plusieurs intervalles futurs adaptés à l'objectif.",
+        "Comparer une estimation de réussite à son résultat sur un test indépendant.",
+        "Après un test, un étudiant identifie les notions qu'il croyait maîtriser à tort."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0128",
+      "chapter": "Mémoire durable",
+      "concept": "Reconnaissance",
+      "type": "F",
+      "q": "Vrai ou faux ? « Reconnaissance » correspond à : Information indiquant l'écart entre une réponse et la réponse attendue.",
+      "exp": "Faux. Reconnaissance désigne : Identifier une information déjà rencontrée parmi des éléments proposés.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0146",
+      "chapter": "Métacognition et organisation",
+      "concept": "Journal d'erreurs",
+      "type": "F",
+      "q": "Vrai ou faux ? « Journal d'erreurs » correspond à : Lecture répétée sans effort explicite de récupération ni vérification.",
+      "exp": "Faux. Journal d'erreurs désigne : Support où l'on identifie ses erreurs, leur cause et la correction.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0037",
+      "chapter": "Compréhension et transfert",
+      "concept": "Auto-explication",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Expliquer soi-même les liens et étapes d'un raisonnement pour en comprendre le sens.",
+      "exp": "Auto-explication : Expliquer soi-même les liens et étapes d'un raisonnement pour en comprendre le sens.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Découpage en unités",
+        "Exemple résolu",
+        "Auto-explication",
+        "Carte conceptuelle"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0150",
+      "chapter": "Métacognition et organisation",
+      "concept": "Relecture passive",
+      "type": "F",
+      "q": "Vrai ou faux ? « Relecture passive » correspond à : Support où l'on identifie ses erreurs, leur cause et la correction.",
+      "exp": "Faux. Relecture passive désigne : Lecture répétée sans effort explicite de récupération ni vérification.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0148",
+      "chapter": "Métacognition et organisation",
+      "concept": "Sommeil et consolidation",
+      "type": "F",
+      "q": "Vrai ou faux ? « Sommeil et consolidation » correspond à : Capacité à privilégier certaines informations pertinentes parmi des stimuli concurrents.",
+      "exp": "Faux. Sommeil et consolidation désigne : Rôle du sommeil dans plusieurs processus de consolidation mnésique et de fonctionnement cognitif.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0034",
+      "chapter": "Mémoire durable",
+      "concept": "Interférence",
+      "type": "S",
+      "q": "Que désigne « Interférence » ?",
+      "exp": "Interférence : Perturbation du rappel par des informations concurrentes apprises avant ou après.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Retrouver une information à l'aide d'un indice partiel",
+        "Utiliser des questions ou tests comme activité d'apprentissage et non seulement d'évaluation",
+        "Combiner rappel réussi et révisions répétées lors de plusieurs sessions espacées",
+        "Perturbation du rappel par des informations concurrentes apprises avant ou après"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0003",
+      "chapter": "Mémoire durable",
+      "concept": "Rappel actif",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Fermer le cours et restituer une définition avant de vérifier.",
+      "exp": "Rappel actif : Tenter de retrouver une information sans consulter immédiatement la réponse.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/21574747/",
+      "options": [
+        "Rappel actif",
+        "Rappel indicé",
+        "Pratique de tests",
+        "Réapprentissage successif"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0040",
+      "chapter": "Compréhension et transfert",
+      "concept": "Auto-explication",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Auto-explication » ?",
+      "exp": "Auto-explication : Expliquer soi-même les liens et étapes d'un raisonnement pour en comprendre le sens. Exemple : Justifier pourquoi chaque étape d'un calcul est valide.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Une question fournit le nom d'un concept sans sa définition.",
+        "Une personne cesse une tâche exigeante quelques minutes avant de reprendre.",
+        "Justifier pourquoi chaque étape d'un calcul est valide.",
+        "Après avoir étudié, conserver un sommeil suffisant plutôt que réviser toute la nuit."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0089",
+      "chapter": "Métacognition et organisation",
+      "concept": "Objectif d'apprentissage",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Résultat observable que l'apprenant cherche à atteindre.",
+      "exp": "Objectif d'apprentissage : Résultat observable que l'apprenant cherche à atteindre.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Sommeil et consolidation",
+        "Objectif d'apprentissage",
+        "Pratique délibérée",
+        "Relecture passive"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0114",
+      "chapter": "Métacognition et organisation",
+      "concept": "Attention sélective",
+      "type": "S",
+      "q": "Que désigne « Attention sélective » ?",
+      "exp": "Attention sélective : Capacité à privilégier certaines informations pertinentes parmi des stimuli concurrents.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Capacité à privilégier certaines informations pertinentes parmi des stimuli concurrents",
+        "Ajustement de sa confiance aux performances réellement observées",
+        "Sentiment de connaître une information parce qu'elle semble familière sans pouvoir la restituer",
+        "Interruption planifiée permettant notamment de gérer la fatigue et l'attention"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0096",
+      "chapter": "Métacognition et organisation",
+      "concept": "Pratique délibérée",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Pratique délibérée » ?",
+      "exp": "Pratique délibérée : Entraînement ciblé sur des compétences précises avec effort et retour informatif. Exemple : Un musicien retravaille les passages difficiles avec une correction précise.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Un étudiant fait un quiz puis étudie la correction de ses erreurs.",
+        "Se demander pourquoi une variation de prix produit l'effet décrit.",
+        "Relier une description textuelle à un graphique qui rend visible la relation étudiée.",
+        "Un musicien retravaille les passages difficiles avec une correction précise."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0013",
+      "chapter": "Mémoire durable",
+      "concept": "Réapprentissage successif",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Combiner rappel réussi et révisions répétées lors de plusieurs sessions espacées.",
+      "exp": "Réapprentissage successif : Combiner rappel réussi et révisions répétées lors de plusieurs sessions espacées.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/21574747/",
+      "options": [
+        "Rappel indicé",
+        "Réapprentissage successif",
+        "Rétroaction corrective",
+        "Rappel actif"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0122",
+      "chapter": "Mémoire durable",
+      "concept": "Répétition espacée",
+      "type": "F",
+      "q": "Vrai ou faux ? « Répétition espacée » correspond à : Identifier une information déjà rencontrée parmi des éléments proposés.",
+      "exp": "Faux. Répétition espacée désigne : Distribuer les révisions dans le temps plutôt que les concentrer dans une seule séance.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/19076480/",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0021",
+      "chapter": "Mémoire durable",
+      "concept": "Rappel libre",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Restituer de mémoire sans propositions ni indices détaillés.",
+      "exp": "Rappel libre : Restituer de mémoire sans propositions ni indices détaillés.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Rétroaction corrective",
+        "Interférence",
+        "Rappel indicé",
+        "Rappel libre"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0137",
+      "chapter": "Compréhension et transfert",
+      "concept": "Double codage",
+      "type": "F",
+      "q": "Vrai ou faux ? « Double codage » correspond à : Association de représentations verbales et visuelles complémentaires.",
+      "exp": "Vrai. Association de représentations verbales et visuelles complémentaires.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0106",
+      "chapter": "Métacognition et organisation",
+      "concept": "Pause de récupération",
+      "type": "S",
+      "q": "Que désigne « Pause de récupération » ?",
+      "exp": "Pause de récupération : Interruption planifiée permettant notamment de gérer la fatigue et l'attention.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Rôle du sommeil dans plusieurs processus de consolidation mnésique et de fonctionnement cognitif",
+        "Interruption planifiée permettant notamment de gérer la fatigue et l'attention",
+        "Lecture répétée sans effort explicite de récupération ni vérification",
+        "Ajustement de sa confiance aux performances réellement observées"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0075",
+      "chapter": "Compréhension et transfert",
+      "concept": "Découpage en unités",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Organiser une longue procédure en étapes cohérentes.",
+      "exp": "Découpage en unités : Regrouper des éléments en structures significatives afin de faciliter leur traitement.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Carte conceptuelle",
+        "Charge cognitive",
+        "Découpage en unités",
+        "Interrogation élaborative"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0087",
+      "chapter": "Métacognition et organisation",
+      "concept": "Illusion de maîtrise",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Une page relue paraît facile mais sa définition ne peut être retrouvée sans le texte.",
+      "exp": "Illusion de maîtrise : Sentiment de connaître une information parce qu'elle semble familière sans pouvoir la restituer.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Sommeil et consolidation",
+        "Relecture passive",
+        "Illusion de maîtrise",
+        "Métacognition"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0097",
+      "chapter": "Métacognition et organisation",
+      "concept": "Planification réaliste",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Répartition du travail selon l'échéance, le temps disponible et les difficultés.",
+      "exp": "Planification réaliste : Répartition du travail selon l'échéance, le temps disponible et les difficultés.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Calibration",
+        "Planification réaliste",
+        "Journal d'erreurs",
+        "Attention sélective"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0141",
+      "chapter": "Métacognition et organisation",
+      "concept": "Calibration",
+      "type": "F",
+      "q": "Vrai ou faux ? « Calibration » correspond à : Ajustement de sa confiance aux performances réellement observées.",
+      "exp": "Vrai. Ajustement de sa confiance aux performances réellement observées.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0126",
+      "chapter": "Mémoire durable",
+      "concept": "Rappel libre",
+      "type": "F",
+      "q": "Vrai ou faux ? « Rappel libre » correspond à : Combiner rappel réussi et révisions répétées lors de plusieurs sessions espacées.",
+      "exp": "Faux. Rappel libre désigne : Restituer de mémoire sans propositions ni indices détaillés.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0019",
+      "chapter": "Mémoire durable",
+      "concept": "Rétroaction corrective",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Après un calcul incorrect, l'apprenant examine la méthode correcte et réessaie.",
+      "exp": "Rétroaction corrective : Information indiquant l'écart entre une réponse et la réponse attendue.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Réapprentissage successif",
+        "Répétition espacée",
+        "Rétroaction corrective",
+        "Rappel libre"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0061",
+      "chapter": "Compréhension et transfert",
+      "concept": "Carte conceptuelle",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Représentation de concepts reliés par des relations explicites.",
+      "exp": "Carte conceptuelle : Représentation de concepts reliés par des relations explicites.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Carte conceptuelle",
+        "Charge cognitive",
+        "Auto-explication",
+        "Transfert"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0009",
+      "chapter": "Mémoire durable",
+      "concept": "Pratique de tests",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Utiliser des questions ou tests comme activité d'apprentissage et non seulement d'évaluation.",
+      "exp": "Pratique de tests : Utiliser des questions ou tests comme activité d'apprentissage et non seulement d'évaluation.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Rappel actif",
+        "Réapprentissage successif",
+        "Pratique de tests",
+        "Rappel indicé"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0020",
+      "chapter": "Mémoire durable",
+      "concept": "Rétroaction corrective",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Rétroaction corrective » ?",
+      "exp": "Rétroaction corrective : Information indiquant l'écart entre une réponse et la réponse attendue. Exemple : Après un calcul incorrect, l'apprenant examine la méthode correcte et réessaie.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Relier une description textuelle à un graphique qui rend visible la relation étudiée.",
+        "Organiser une longue procédure en étapes cohérentes.",
+        "Après un calcul incorrect, l'apprenant examine la méthode correcte et réessaie.",
+        "Un étudiant réserve des séances aux erreurs plutôt que remplir tout son planning de nouvelles notions."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0123",
+      "chapter": "Mémoire durable",
+      "concept": "Pratique de tests",
+      "type": "F",
+      "q": "Vrai ou faux ? « Pratique de tests » correspond à : Utiliser des questions ou tests comme activité d'apprentissage et non seulement d'évaluation.",
+      "exp": "Vrai. Utiliser des questions ou tests comme activité d'apprentissage et non seulement d'évaluation.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0136",
+      "chapter": "Compréhension et transfert",
+      "concept": "Carte conceptuelle",
+      "type": "F",
+      "q": "Vrai ou faux ? « Carte conceptuelle » correspond à : Retirer graduellement des étapes ou indices à mesure que l'apprenant progresse.",
+      "exp": "Faux. Carte conceptuelle désigne : Représentation de concepts reliés par des relations explicites.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0143",
+      "chapter": "Métacognition et organisation",
+      "concept": "Objectif d'apprentissage",
+      "type": "F",
+      "q": "Vrai ou faux ? « Objectif d'apprentissage » correspond à : Résultat observable que l'apprenant cherche à atteindre.",
+      "exp": "Vrai. Résultat observable que l'apprenant cherche à atteindre.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0138",
+      "chapter": "Compréhension et transfert",
+      "concept": "Charge cognitive",
+      "type": "F",
+      "q": "Vrai ou faux ? « Charge cognitive » correspond à : Solution détaillée d'un problème étudiée pour comprendre une méthode.",
+      "exp": "Faux. Charge cognitive désigne : Quantité de ressources mentales mobilisées par une tâche à un moment donné.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0111",
+      "chapter": "Métacognition et organisation",
+      "concept": "Sommeil et consolidation",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Après avoir étudié, conserver un sommeil suffisant plutôt que réviser toute la nuit.",
+      "exp": "Sommeil et consolidation : Rôle du sommeil dans plusieurs processus de consolidation mnésique et de fonctionnement cognitif.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Journal d'erreurs",
+        "Planification réaliste",
+        "Sommeil et consolidation",
+        "Pause de récupération"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0055",
+      "chapter": "Compréhension et transfert",
+      "concept": "Effacement progressif de l'aide",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Passer d'un exemple complet à un exercice à compléter puis à un exercice autonome.",
+      "exp": "Effacement progressif de l'aide : Retirer graduellement des étapes ou indices à mesure que l'apprenant progresse.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Effacement progressif de l'aide",
+        "Auto-explication",
+        "Entrelacement",
+        "Interrogation élaborative"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0049",
+      "chapter": "Compréhension et transfert",
+      "concept": "Exemple résolu",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Solution détaillée d'un problème étudiée pour comprendre une méthode.",
+      "exp": "Exemple résolu : Solution détaillée d'un problème étudiée pour comprendre une méthode.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Auto-explication",
+        "Exemple résolu",
+        "Carte conceptuelle",
+        "Transfert"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0067",
+      "chapter": "Compréhension et transfert",
+      "concept": "Double codage",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Relier une description textuelle à un graphique qui rend visible la relation étudiée.",
+      "exp": "Double codage : Association de représentations verbales et visuelles complémentaires.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Entrelacement",
+        "Carte conceptuelle",
+        "Double codage",
+        "Découpage en unités"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0074",
+      "chapter": "Compréhension et transfert",
+      "concept": "Découpage en unités",
+      "type": "S",
+      "q": "Que désigne « Découpage en unités » ?",
+      "exp": "Découpage en unités : Regrouper des éléments en structures significatives afin de faciliter leur traitement.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Regrouper des éléments en structures significatives afin de faciliter leur traitement",
+        "Alterner des catégories de problèmes ou notions qui nécessitent des discriminations",
+        "Solution détaillée d'un problème étudiée pour comprendre une méthode",
+        "Quantité de ressources mentales mobilisées par une tâche à un moment donné"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0045",
+      "chapter": "Compréhension et transfert",
+      "concept": "Entrelacement",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Alterner des catégories de problèmes ou notions qui nécessitent des discriminations.",
+      "exp": "Entrelacement : Alterner des catégories de problèmes ou notions qui nécessitent des discriminations.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Entrelacement",
+        "Carte conceptuelle",
+        "Découpage en unités",
+        "Transfert"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0033",
+      "chapter": "Mémoire durable",
+      "concept": "Interférence",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Perturbation du rappel par des informations concurrentes apprises avant ou après.",
+      "exp": "Interférence : Perturbation du rappel par des informations concurrentes apprises avant ou après.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Rétroaction corrective",
+        "Interférence",
+        "Rappel libre",
+        "Répétition espacée"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0142",
+      "chapter": "Métacognition et organisation",
+      "concept": "Illusion de maîtrise",
+      "type": "F",
+      "q": "Vrai ou faux ? « Illusion de maîtrise » correspond à : Interruption planifiée permettant notamment de gérer la fatigue et l'attention.",
+      "exp": "Faux. Illusion de maîtrise désigne : Sentiment de connaître une information parce qu'elle semble familière sans pouvoir la restituer.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0048",
+      "chapter": "Compréhension et transfert",
+      "concept": "Entrelacement",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Entrelacement » ?",
+      "exp": "Entrelacement : Alterner des catégories de problèmes ou notions qui nécessitent des discriminations. Exemple : Mélanger plusieurs types de problèmes mathématiques au lieu de les pratiquer tous par blocs.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Mélanger plusieurs types de problèmes mathématiques au lieu de les pratiquer tous par blocs.",
+        "Comparer une estimation de réussite à son résultat sur un test indépendant.",
+        "Parcourir plusieurs fois une page en se fiant uniquement à la familiarité du texte.",
+        "Une page relue paraît facile mais sa définition ne peut être retrouvée sans le texte."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0027",
+      "chapter": "Mémoire durable",
+      "concept": "Rappel indicé",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Une question fournit le nom d'un concept sans sa définition.",
+      "exp": "Rappel indicé : Retrouver une information à l'aide d'un indice partiel.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Rappel indicé",
+        "Rappel actif",
+        "Reconnaissance",
+        "Interférence"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0132",
+      "chapter": "Compréhension et transfert",
+      "concept": "Entrelacement",
+      "type": "F",
+      "q": "Vrai ou faux ? « Entrelacement » correspond à : Représentation de concepts reliés par des relations explicites.",
+      "exp": "Faux. Entrelacement désigne : Alterner des catégories de problèmes ou notions qui nécessitent des discriminations.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0112",
+      "chapter": "Métacognition et organisation",
+      "concept": "Sommeil et consolidation",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Sommeil et consolidation » ?",
+      "exp": "Sommeil et consolidation : Rôle du sommeil dans plusieurs processus de consolidation mnésique et de fonctionnement cognitif. Exemple : Après avoir étudié, conserver un sommeil suffisant plutôt que réviser toute la nuit.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Choisir la bonne définition dans un QCM.",
+        "Après avoir étudié, conserver un sommeil suffisant plutôt que réviser toute la nuit.",
+        "Une question fournit le nom d'un concept sans sa définition.",
+        "Un novice suit un calcul entièrement expliqué avant d'en résoudre un autre."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0079",
+      "chapter": "Métacognition et organisation",
+      "concept": "Métacognition",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Après un test, un étudiant identifie les notions qu'il croyait maîtriser à tort.",
+      "exp": "Métacognition : Connaissance et régulation de ses propres processus d'apprentissage.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Métacognition",
+        "Pause de récupération",
+        "Attention sélective",
+        "Calibration"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0011",
+      "chapter": "Mémoire durable",
+      "concept": "Pratique de tests",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Un étudiant fait un quiz puis étudie la correction de ses erreurs.",
+      "exp": "Pratique de tests : Utiliser des questions ou tests comme activité d'apprentissage et non seulement d'évaluation.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Rétroaction corrective",
+        "Interférence",
+        "Pratique de tests",
+        "Rappel indicé"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0017",
+      "chapter": "Mémoire durable",
+      "concept": "Rétroaction corrective",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Information indiquant l'écart entre une réponse et la réponse attendue.",
+      "exp": "Rétroaction corrective : Information indiquant l'écart entre une réponse et la réponse attendue.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Rappel libre",
+        "Reconnaissance",
+        "Rétroaction corrective",
+        "Réapprentissage successif"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0028",
+      "chapter": "Mémoire durable",
+      "concept": "Rappel indicé",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Rappel indicé » ?",
+      "exp": "Rappel indicé : Retrouver une information à l'aide d'un indice partiel. Exemple : Une question fournit le nom d'un concept sans sa définition.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Résoudre un problème inédit en mobilisant un principe appris dans un autre exemple.",
+        "Passer d'un exemple complet à un exercice à compléter puis à un exercice autonome.",
+        "Une question fournit le nom d'un concept sans sa définition.",
+        "Relier plusieurs notions par des flèches indiquant une relation de cause ou de définition."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0072",
+      "chapter": "Compréhension et transfert",
+      "concept": "Charge cognitive",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Charge cognitive » ?",
+      "exp": "Charge cognitive : Quantité de ressources mentales mobilisées par une tâche à un moment donné. Exemple : Un novice peut être submergé par plusieurs instructions nouvelles simultanées.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Désactiver les distractions inutiles pendant une tâche de mémorisation.",
+        "Après avoir étudié, conserver un sommeil suffisant plutôt que réviser toute la nuit.",
+        "Parcourir plusieurs fois une page en se fiant uniquement à la familiarité du texte.",
+        "Un novice peut être submergé par plusieurs instructions nouvelles simultanées."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0077",
+      "chapter": "Métacognition et organisation",
+      "concept": "Métacognition",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Connaissance et régulation de ses propres processus d'apprentissage.",
+      "exp": "Métacognition : Connaissance et régulation de ses propres processus d'apprentissage.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Journal d'erreurs",
+        "Sommeil et consolidation",
+        "Objectif d'apprentissage",
+        "Métacognition"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0004",
+      "chapter": "Mémoire durable",
+      "concept": "Rappel actif",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Rappel actif » ?",
+      "exp": "Rappel actif : Tenter de retrouver une information sans consulter immédiatement la réponse. Exemple : Fermer le cours et restituer une définition avant de vérifier.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/21574747/",
+      "options": [
+        "Une personne cesse une tâche exigeante quelques minutes avant de reprendre.",
+        "Organiser une longue procédure en étapes cohérentes.",
+        "Un étudiant réserve des séances aux erreurs plutôt que remplir tout son planning de nouvelles notions.",
+        "Fermer le cours et restituer une définition avant de vérifier."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0107",
+      "chapter": "Métacognition et organisation",
+      "concept": "Pause de récupération",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Une personne cesse une tâche exigeante quelques minutes avant de reprendre.",
+      "exp": "Pause de récupération : Interruption planifiée permettant notamment de gérer la fatigue et l'attention.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Illusion de maîtrise",
+        "Pause de récupération",
+        "Objectif d'apprentissage",
+        "Métacognition"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0145",
+      "chapter": "Métacognition et organisation",
+      "concept": "Planification réaliste",
+      "type": "F",
+      "q": "Vrai ou faux ? « Planification réaliste » correspond à : Répartition du travail selon l'échéance, le temps disponible et les difficultés.",
+      "exp": "Vrai. Répartition du travail selon l'échéance, le temps disponible et les difficultés.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0069",
+      "chapter": "Compréhension et transfert",
+      "concept": "Charge cognitive",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Quantité de ressources mentales mobilisées par une tâche à un moment donné.",
+      "exp": "Charge cognitive : Quantité de ressources mentales mobilisées par une tâche à un moment donné.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Exemple résolu",
+        "Interrogation élaborative",
+        "Charge cognitive",
+        "Effacement progressif de l'aide"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0041",
+      "chapter": "Compréhension et transfert",
+      "concept": "Interrogation élaborative",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Chercher les raisons qui rendent une affirmation vraie ou plausible.",
+      "exp": "Interrogation élaborative : Chercher les raisons qui rendent une affirmation vraie ou plausible.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Interrogation élaborative",
+        "Découpage en unités",
+        "Transfert",
+        "Entrelacement"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0056",
+      "chapter": "Compréhension et transfert",
+      "concept": "Effacement progressif de l'aide",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Effacement progressif de l'aide » ?",
+      "exp": "Effacement progressif de l'aide : Retirer graduellement des étapes ou indices à mesure que l'apprenant progresse. Exemple : Passer d'un exemple complet à un exercice à compléter puis à un exercice autonome.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Des mots voisins de sens deviennent difficiles à distinguer après leur apprentissage rapproché.",
+        "Après avoir étudié, conserver un sommeil suffisant plutôt que réviser toute la nuit.",
+        "Passer d'un exemple complet à un exercice à compléter puis à un exercice autonome.",
+        "Une personne cesse une tâche exigeante quelques minutes avant de reprendre."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0006",
+      "chapter": "Mémoire durable",
+      "concept": "Répétition espacée",
+      "type": "S",
+      "q": "Que désigne « Répétition espacée » ?",
+      "exp": "Répétition espacée : Distribuer les révisions dans le temps plutôt que les concentrer dans une seule séance.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/19076480/",
+      "options": [
+        "Identifier une information déjà rencontrée parmi des éléments proposés",
+        "Distribuer les révisions dans le temps plutôt que les concentrer dans une seule séance",
+        "Combiner rappel réussi et révisions répétées lors de plusieurs sessions espacées",
+        "Information indiquant l'écart entre une réponse et la réponse attendue"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0042",
+      "chapter": "Compréhension et transfert",
+      "concept": "Interrogation élaborative",
+      "type": "S",
+      "q": "Que désigne « Interrogation élaborative » ?",
+      "exp": "Interrogation élaborative : Chercher les raisons qui rendent une affirmation vraie ou plausible.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Quantité de ressources mentales mobilisées par une tâche à un moment donné",
+        "Capacité à réutiliser une connaissance ou méthode dans une situation différente",
+        "Chercher les raisons qui rendent une affirmation vraie ou plausible",
+        "Représentation de concepts reliés par des relations explicites"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0010",
+      "chapter": "Mémoire durable",
+      "concept": "Pratique de tests",
+      "type": "S",
+      "q": "Que désigne « Pratique de tests » ?",
+      "exp": "Pratique de tests : Utiliser des questions ou tests comme activité d'apprentissage et non seulement d'évaluation.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Utiliser des questions ou tests comme activité d'apprentissage et non seulement d'évaluation",
+        "Perturbation du rappel par des informations concurrentes apprises avant ou après",
+        "Restituer de mémoire sans propositions ni indices détaillés",
+        "Distribuer les révisions dans le temps plutôt que les concentrer dans une seule séance"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0080",
+      "chapter": "Métacognition et organisation",
+      "concept": "Métacognition",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Métacognition » ?",
+      "exp": "Métacognition : Connaissance et régulation de ses propres processus d'apprentissage. Exemple : Après un test, un étudiant identifie les notions qu'il croyait maîtriser à tort.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Écrire tout ce dont on se souvient sur un chapitre avant de comparer au cours.",
+        "Justifier pourquoi chaque étape d'un calcul est valide.",
+        "Après un calcul incorrect, l'apprenant examine la méthode correcte et réessaie.",
+        "Après un test, un étudiant identifie les notions qu'il croyait maîtriser à tort."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0147",
+      "chapter": "Métacognition et organisation",
+      "concept": "Pause de récupération",
+      "type": "F",
+      "q": "Vrai ou faux ? « Pause de récupération » correspond à : Interruption planifiée permettant notamment de gérer la fatigue et l'attention.",
+      "exp": "Vrai. Interruption planifiée permettant notamment de gérer la fatigue et l'attention.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0099",
+      "chapter": "Métacognition et organisation",
+      "concept": "Planification réaliste",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Un étudiant réserve des séances aux erreurs plutôt que remplir tout son planning de nouvelles notions.",
+      "exp": "Planification réaliste : Répartition du travail selon l'échéance, le temps disponible et les difficultés.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Journal d'erreurs",
+        "Sommeil et consolidation",
+        "Calibration",
+        "Planification réaliste"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0139",
+      "chapter": "Compréhension et transfert",
+      "concept": "Découpage en unités",
+      "type": "F",
+      "q": "Vrai ou faux ? « Découpage en unités » correspond à : Regrouper des éléments en structures significatives afin de faciliter leur traitement.",
+      "exp": "Vrai. Regrouper des éléments en structures significatives afin de faciliter leur traitement.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0014",
+      "chapter": "Mémoire durable",
+      "concept": "Réapprentissage successif",
+      "type": "S",
+      "q": "Que désigne « Réapprentissage successif » ?",
+      "exp": "Réapprentissage successif : Combiner rappel réussi et révisions répétées lors de plusieurs sessions espacées.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/21574747/",
+      "options": [
+        "Identifier une information déjà rencontrée parmi des éléments proposés",
+        "Combiner rappel réussi et révisions répétées lors de plusieurs sessions espacées",
+        "Information indiquant l'écart entre une réponse et la réponse attendue",
+        "Restituer de mémoire sans propositions ni indices détaillés"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0047",
+      "chapter": "Compréhension et transfert",
+      "concept": "Entrelacement",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Mélanger plusieurs types de problèmes mathématiques au lieu de les pratiquer tous par blocs.",
+      "exp": "Entrelacement : Alterner des catégories de problèmes ou notions qui nécessitent des discriminations.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Charge cognitive",
+        "Effacement progressif de l'aide",
+        "Exemple résolu",
+        "Entrelacement"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0103",
+      "chapter": "Métacognition et organisation",
+      "concept": "Journal d'erreurs",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Après un exercice, l'apprenant note une confusion de formule et une stratégie de vérification.",
+      "exp": "Journal d'erreurs : Support où l'on identifie ses erreurs, leur cause et la correction.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Pause de récupération",
+        "Journal d'erreurs",
+        "Pratique délibérée",
+        "Planification réaliste"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0066",
+      "chapter": "Compréhension et transfert",
+      "concept": "Double codage",
+      "type": "S",
+      "q": "Que désigne « Double codage » ?",
+      "exp": "Double codage : Association de représentations verbales et visuelles complémentaires.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Quantité de ressources mentales mobilisées par une tâche à un moment donné",
+        "Retirer graduellement des étapes ou indices à mesure que l'apprenant progresse",
+        "Chercher les raisons qui rendent une affirmation vraie ou plausible",
+        "Association de représentations verbales et visuelles complémentaires"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0119",
+      "chapter": "Métacognition et organisation",
+      "concept": "Relecture passive",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Parcourir plusieurs fois une page en se fiant uniquement à la familiarité du texte.",
+      "exp": "Relecture passive : Lecture répétée sans effort explicite de récupération ni vérification.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Relecture passive",
+        "Illusion de maîtrise",
+        "Sommeil et consolidation",
+        "Métacognition"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0025",
+      "chapter": "Mémoire durable",
+      "concept": "Rappel indicé",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Retrouver une information à l'aide d'un indice partiel.",
+      "exp": "Rappel indicé : Retrouver une information à l'aide d'un indice partiel.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Interférence",
+        "Pratique de tests",
+        "Réapprentissage successif",
+        "Rappel indicé"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0007",
+      "chapter": "Mémoire durable",
+      "concept": "Répétition espacée",
+      "type": "S",
+      "q": "Quel concept est le plus directement illustré ? Revoir un chapitre aujourd'hui, puis à plusieurs intervalles futurs adaptés à l'objectif.",
+      "exp": "Répétition espacée : Distribuer les révisions dans le temps plutôt que les concentrer dans une seule séance.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/19076480/",
+      "options": [
+        "Rappel libre",
+        "Reconnaissance",
+        "Répétition espacée",
+        "Rétroaction corrective"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0098",
+      "chapter": "Métacognition et organisation",
+      "concept": "Planification réaliste",
+      "type": "S",
+      "q": "Que désigne « Planification réaliste » ?",
+      "exp": "Planification réaliste : Répartition du travail selon l'échéance, le temps disponible et les difficultés.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Résultat observable que l'apprenant cherche à atteindre",
+        "Répartition du travail selon l'échéance, le temps disponible et les difficultés",
+        "Connaissance et régulation de ses propres processus d'apprentissage",
+        "Sentiment de connaître une information parce qu'elle semble familière sans pouvoir la restituer"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0012",
+      "chapter": "Mémoire durable",
+      "concept": "Pratique de tests",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Pratique de tests » ?",
+      "exp": "Pratique de tests : Utiliser des questions ou tests comme activité d'apprentissage et non seulement d'évaluation. Exemple : Un étudiant fait un quiz puis étudie la correction de ses erreurs.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Un novice peut être submergé par plusieurs instructions nouvelles simultanées.",
+        "Se demander pourquoi une variation de prix produit l'effet décrit.",
+        "Après un exercice, l'apprenant note une confusion de formule et une stratégie de vérification.",
+        "Un étudiant fait un quiz puis étudie la correction de ses erreurs."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0044",
+      "chapter": "Compréhension et transfert",
+      "concept": "Interrogation élaborative",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Interrogation élaborative » ?",
+      "exp": "Interrogation élaborative : Chercher les raisons qui rendent une affirmation vraie ou plausible. Exemple : Se demander pourquoi une variation de prix produit l'effet décrit.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Se demander pourquoi une variation de prix produit l'effet décrit.",
+        "Parcourir plusieurs fois une page en se fiant uniquement à la familiarité du texte.",
+        "Un étudiant fait un quiz puis étudie la correction de ses erreurs.",
+        "Revoir un chapitre aujourd'hui, puis à plusieurs intervalles futurs adaptés à l'objectif."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0104",
+      "chapter": "Métacognition et organisation",
+      "concept": "Journal d'erreurs",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Journal d'erreurs » ?",
+      "exp": "Journal d'erreurs : Support où l'on identifie ses erreurs, leur cause et la correction. Exemple : Après un exercice, l'apprenant note une confusion de formule et une stratégie de vérification.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Un novice suit un calcul entièrement expliqué avant d'en résoudre un autre.",
+        "Après un exercice, l'apprenant note une confusion de formule et une stratégie de vérification.",
+        "Fermer le cours et restituer une définition avant de vérifier.",
+        "Une question fournit le nom d'un concept sans sa définition."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0032",
+      "chapter": "Mémoire durable",
+      "concept": "Reconnaissance",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Reconnaissance » ?",
+      "exp": "Reconnaissance : Identifier une information déjà rencontrée parmi des éléments proposés. Exemple : Choisir la bonne définition dans un QCM.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Choisir la bonne définition dans un QCM.",
+        "Être capable d'expliquer un mécanisme sans support plutôt que simplement lire dix pages.",
+        "Après un test, un étudiant identifie les notions qu'il croyait maîtriser à tort.",
+        "Après avoir étudié, conserver un sommeil suffisant plutôt que réviser toute la nuit."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0131",
+      "chapter": "Compréhension et transfert",
+      "concept": "Interrogation élaborative",
+      "type": "F",
+      "q": "Vrai ou faux ? « Interrogation élaborative » correspond à : Chercher les raisons qui rendent une affirmation vraie ou plausible.",
+      "exp": "Vrai. Chercher les raisons qui rendent une affirmation vraie ou plausible.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0029",
+      "chapter": "Mémoire durable",
+      "concept": "Reconnaissance",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Identifier une information déjà rencontrée parmi des éléments proposés.",
+      "exp": "Reconnaissance : Identifier une information déjà rencontrée parmi des éléments proposés.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Reconnaissance",
+        "Rappel libre",
+        "Réapprentissage successif",
+        "Rappel indicé"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0054",
+      "chapter": "Compréhension et transfert",
+      "concept": "Effacement progressif de l'aide",
+      "type": "S",
+      "q": "Que désigne « Effacement progressif de l'aide » ?",
+      "exp": "Effacement progressif de l'aide : Retirer graduellement des étapes ou indices à mesure que l'apprenant progresse.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Capacité à réutiliser une connaissance ou méthode dans une situation différente",
+        "Alterner des catégories de problèmes ou notions qui nécessitent des discriminations",
+        "Représentation de concepts reliés par des relations explicites",
+        "Retirer graduellement des étapes ou indices à mesure que l'apprenant progresse"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0005",
+      "chapter": "Mémoire durable",
+      "concept": "Répétition espacée",
+      "type": "S",
+      "q": "Quelle notion correspond à cette définition ? Distribuer les révisions dans le temps plutôt que les concentrer dans une seule séance.",
+      "exp": "Répétition espacée : Distribuer les révisions dans le temps plutôt que les concentrer dans une seule séance.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/19076480/",
+      "options": [
+        "Rétroaction corrective",
+        "Répétition espacée",
+        "Interférence",
+        "Réapprentissage successif"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0046",
+      "chapter": "Compréhension et transfert",
+      "concept": "Entrelacement",
+      "type": "S",
+      "q": "Que désigne « Entrelacement » ?",
+      "exp": "Entrelacement : Alterner des catégories de problèmes ou notions qui nécessitent des discriminations.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Capacité à réutiliser une connaissance ou méthode dans une situation différente",
+        "Alterner des catégories de problèmes ou notions qui nécessitent des discriminations",
+        "Représentation de concepts reliés par des relations explicites",
+        "Retirer graduellement des étapes ou indices à mesure que l'apprenant progresse"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-q0100",
+      "chapter": "Métacognition et organisation",
+      "concept": "Planification réaliste",
+      "type": "S",
+      "q": "Quel exemple illustre le mieux « Planification réaliste » ?",
+      "exp": "Planification réaliste : Répartition du travail selon l'échéance, le temps disponible et les difficultés. Exemple : Un étudiant réserve des séances aux erreurs plutôt que remplir tout son planning de nouvelles notions.",
+      "source": "https://doi.org/10.1177/1529100612453266",
+      "options": [
+        "Une carte est rappelée correctement puis revue un autre jour jusqu'à consolidation.",
+        "Résoudre un problème inédit en mobilisant un principe appris dans un autre exemple.",
+        "Un étudiant réserve des séances aux erreurs plutôt que remplir tout son planning de nouvelles notions.",
+        "Un novice peut être submergé par plusieurs instructions nouvelles simultanées."
+      ],
+      "correct": [
+        2
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "id": "mapprendreaapprendre-r0001",
+      "type": "flashcard",
+      "chapter": "Mémoire durable",
+      "concept": "Rappel actif",
+      "prompt": "Définis ou identifie : Rappel actif",
+      "answer": "Tenter de retrouver une information sans consulter immédiatement la réponse"
+    },
+    {
+      "id": "mapprendreaapprendre-r0002",
+      "type": "flashcard",
+      "chapter": "Mémoire durable",
+      "concept": "Répétition espacée",
+      "prompt": "Définis ou identifie : Répétition espacée",
+      "answer": "Distribuer les révisions dans le temps plutôt que les concentrer dans une seule séance"
+    },
+    {
+      "id": "mapprendreaapprendre-r0003",
+      "type": "flashcard",
+      "chapter": "Mémoire durable",
+      "concept": "Pratique de tests",
+      "prompt": "Définis ou identifie : Pratique de tests",
+      "answer": "Utiliser des questions ou tests comme activité d'apprentissage et non seulement d'évaluation"
+    },
+    {
+      "id": "mapprendreaapprendre-r0004",
+      "type": "flashcard",
+      "chapter": "Mémoire durable",
+      "concept": "Réapprentissage successif",
+      "prompt": "Définis ou identifie : Réapprentissage successif",
+      "answer": "Combiner rappel réussi et révisions répétées lors de plusieurs sessions espacées"
+    },
+    {
+      "id": "mapprendreaapprendre-r0005",
+      "type": "flashcard",
+      "chapter": "Mémoire durable",
+      "concept": "Rétroaction corrective",
+      "prompt": "Définis ou identifie : Rétroaction corrective",
+      "answer": "Information indiquant l'écart entre une réponse et la réponse attendue"
+    },
+    {
+      "id": "mapprendreaapprendre-r0006",
+      "type": "flashcard",
+      "chapter": "Mémoire durable",
+      "concept": "Rappel libre",
+      "prompt": "Définis ou identifie : Rappel libre",
+      "answer": "Restituer de mémoire sans propositions ni indices détaillés"
+    },
+    {
+      "id": "mapprendreaapprendre-r0007",
+      "type": "flashcard",
+      "chapter": "Mémoire durable",
+      "concept": "Rappel indicé",
+      "prompt": "Définis ou identifie : Rappel indicé",
+      "answer": "Retrouver une information à l'aide d'un indice partiel"
+    },
+    {
+      "id": "mapprendreaapprendre-r0008",
+      "type": "flashcard",
+      "chapter": "Mémoire durable",
+      "concept": "Reconnaissance",
+      "prompt": "Définis ou identifie : Reconnaissance",
+      "answer": "Identifier une information déjà rencontrée parmi des éléments proposés"
+    },
+    {
+      "id": "mapprendreaapprendre-r0009",
+      "type": "flashcard",
+      "chapter": "Mémoire durable",
+      "concept": "Interférence",
+      "prompt": "Définis ou identifie : Interférence",
+      "answer": "Perturbation du rappel par des informations concurrentes apprises avant ou après"
+    },
+    {
+      "id": "mapprendreaapprendre-r0010",
+      "type": "flashcard",
+      "chapter": "Compréhension et transfert",
+      "concept": "Auto-explication",
+      "prompt": "Définis ou identifie : Auto-explication",
+      "answer": "Expliquer soi-même les liens et étapes d'un raisonnement pour en comprendre le sens"
+    },
+    {
+      "id": "mapprendreaapprendre-r0011",
+      "type": "flashcard",
+      "chapter": "Compréhension et transfert",
+      "concept": "Interrogation élaborative",
+      "prompt": "Définis ou identifie : Interrogation élaborative",
+      "answer": "Chercher les raisons qui rendent une affirmation vraie ou plausible"
+    },
+    {
+      "id": "mapprendreaapprendre-r0012",
+      "type": "flashcard",
+      "chapter": "Compréhension et transfert",
+      "concept": "Entrelacement",
+      "prompt": "Définis ou identifie : Entrelacement",
+      "answer": "Alterner des catégories de problèmes ou notions qui nécessitent des discriminations"
+    },
+    {
+      "id": "mapprendreaapprendre-r0013",
+      "type": "flashcard",
+      "chapter": "Compréhension et transfert",
+      "concept": "Exemple résolu",
+      "prompt": "Définis ou identifie : Exemple résolu",
+      "answer": "Solution détaillée d'un problème étudiée pour comprendre une méthode"
+    },
+    {
+      "id": "mapprendreaapprendre-r0014",
+      "type": "flashcard",
+      "chapter": "Compréhension et transfert",
+      "concept": "Effacement progressif de l'aide",
+      "prompt": "Définis ou identifie : Effacement progressif de l'aide",
+      "answer": "Retirer graduellement des étapes ou indices à mesure que l'apprenant progresse"
+    },
+    {
+      "id": "mapprendreaapprendre-r0015",
+      "type": "flashcard",
+      "chapter": "Compréhension et transfert",
+      "concept": "Transfert",
+      "prompt": "Définis ou identifie : Transfert",
+      "answer": "Capacité à réutiliser une connaissance ou méthode dans une situation différente"
+    },
+    {
+      "id": "mapprendreaapprendre-r0016",
+      "type": "flashcard",
+      "chapter": "Compréhension et transfert",
+      "concept": "Carte conceptuelle",
+      "prompt": "Définis ou identifie : Carte conceptuelle",
+      "answer": "Représentation de concepts reliés par des relations explicites"
+    },
+    {
+      "id": "mapprendreaapprendre-r0017",
+      "type": "flashcard",
+      "chapter": "Compréhension et transfert",
+      "concept": "Double codage",
+      "prompt": "Définis ou identifie : Double codage",
+      "answer": "Association de représentations verbales et visuelles complémentaires"
+    },
+    {
+      "id": "mapprendreaapprendre-r0018",
+      "type": "flashcard",
+      "chapter": "Compréhension et transfert",
+      "concept": "Charge cognitive",
+      "prompt": "Définis ou identifie : Charge cognitive",
+      "answer": "Quantité de ressources mentales mobilisées par une tâche à un moment donné"
+    },
+    {
+      "id": "mapprendreaapprendre-r0019",
+      "type": "flashcard",
+      "chapter": "Compréhension et transfert",
+      "concept": "Découpage en unités",
+      "prompt": "Définis ou identifie : Découpage en unités",
+      "answer": "Regrouper des éléments en structures significatives afin de faciliter leur traitement"
+    },
+    {
+      "id": "mapprendreaapprendre-r0020",
+      "type": "flashcard",
+      "chapter": "Métacognition et organisation",
+      "concept": "Métacognition",
+      "prompt": "Définis ou identifie : Métacognition",
+      "answer": "Connaissance et régulation de ses propres processus d'apprentissage"
+    },
+    {
+      "id": "mapprendreaapprendre-r0021",
+      "type": "flashcard",
+      "chapter": "Métacognition et organisation",
+      "concept": "Calibration",
+      "prompt": "Définis ou identifie : Calibration",
+      "answer": "Ajustement de sa confiance aux performances réellement observées"
+    },
+    {
+      "id": "mapprendreaapprendre-r0022",
+      "type": "flashcard",
+      "chapter": "Métacognition et organisation",
+      "concept": "Illusion de maîtrise",
+      "prompt": "Définis ou identifie : Illusion de maîtrise",
+      "answer": "Sentiment de connaître une information parce qu'elle semble familière sans pouvoir la restituer"
+    },
+    {
+      "id": "mapprendreaapprendre-r0023",
+      "type": "flashcard",
+      "chapter": "Métacognition et organisation",
+      "concept": "Objectif d'apprentissage",
+      "prompt": "Définis ou identifie : Objectif d'apprentissage",
+      "answer": "Résultat observable que l'apprenant cherche à atteindre"
+    },
+    {
+      "id": "mapprendreaapprendre-r0024",
+      "type": "flashcard",
+      "chapter": "Métacognition et organisation",
+      "concept": "Pratique délibérée",
+      "prompt": "Définis ou identifie : Pratique délibérée",
+      "answer": "Entraînement ciblé sur des compétences précises avec effort et retour informatif"
+    },
+    {
+      "id": "mapprendreaapprendre-r0025",
+      "type": "flashcard",
+      "chapter": "Métacognition et organisation",
+      "concept": "Planification réaliste",
+      "prompt": "Définis ou identifie : Planification réaliste",
+      "answer": "Répartition du travail selon l'échéance, le temps disponible et les difficultés"
+    },
+    {
+      "id": "mapprendreaapprendre-r0026",
+      "type": "flashcard",
+      "chapter": "Métacognition et organisation",
+      "concept": "Journal d'erreurs",
+      "prompt": "Définis ou identifie : Journal d'erreurs",
+      "answer": "Support où l'on identifie ses erreurs, leur cause et la correction"
+    },
+    {
+      "id": "mapprendreaapprendre-r0027",
+      "type": "flashcard",
+      "chapter": "Métacognition et organisation",
+      "concept": "Pause de récupération",
+      "prompt": "Définis ou identifie : Pause de récupération",
+      "answer": "Interruption planifiée permettant notamment de gérer la fatigue et l'attention"
+    },
+    {
+      "id": "mapprendreaapprendre-r0028",
+      "type": "flashcard",
+      "chapter": "Métacognition et organisation",
+      "concept": "Sommeil et consolidation",
+      "prompt": "Définis ou identifie : Sommeil et consolidation",
+      "answer": "Rôle du sommeil dans plusieurs processus de consolidation mnésique et de fonctionnement cognitif"
+    },
+    {
+      "id": "mapprendreaapprendre-r0029",
+      "type": "flashcard",
+      "chapter": "Métacognition et organisation",
+      "concept": "Attention sélective",
+      "prompt": "Définis ou identifie : Attention sélective",
+      "answer": "Capacité à privilégier certaines informations pertinentes parmi des stimuli concurrents"
+    },
+    {
+      "id": "mapprendreaapprendre-r0030",
+      "type": "flashcard",
+      "chapter": "Métacognition et organisation",
+      "concept": "Relecture passive",
+      "prompt": "Définis ou identifie : Relecture passive",
+      "answer": "Lecture répétée sans effort explicite de récupération ni vérification"
+    },
+    {
+      "id": "mapprendreaapprendre-r0031",
+      "type": "match",
+      "chapter": "Mémoire durable",
+      "concept": "Mémoire durable",
+      "prompt": "Associe chaque notion à son repère.",
+      "answer": "Rappel actif : Tenter de retrouver une information sans consulter immédiatement la réponse ; Répétition espacée : Distribuer les révisions dans le temps plutôt que les concentrer dans une seule séance ; Pratique de tests : Utiliser des questions ou tests comme activité d'apprentissage et non seulement d'évaluation ; Réapprentissage successif : Combiner rappel réussi et révisions répétées lors de plusieurs sessions espacées",
+      "parts": [
+        {
+          "prompt": "Rappel actif",
+          "answer": "Tenter de retrouver une information sans consulter immédiatement la réponse"
+        },
+        {
+          "prompt": "Répétition espacée",
+          "answer": "Distribuer les révisions dans le temps plutôt que les concentrer dans une seule séance"
+        },
+        {
+          "prompt": "Pratique de tests",
+          "answer": "Utiliser des questions ou tests comme activité d'apprentissage et non seulement d'évaluation"
+        },
+        {
+          "prompt": "Réapprentissage successif",
+          "answer": "Combiner rappel réussi et révisions répétées lors de plusieurs sessions espacées"
+        }
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-r0032",
+      "type": "recall",
+      "chapter": "Mémoire durable",
+      "concept": "Mémoire durable",
+      "prompt": "Sans support, restitue ces notions : Rappel actif, Répétition espacée, Pratique de tests, Réapprentissage successif.",
+      "answer": "Rappel actif : Tenter de retrouver une information sans consulter immédiatement la réponse ; Répétition espacée : Distribuer les révisions dans le temps plutôt que les concentrer dans une seule séance ; Pratique de tests : Utiliser des questions ou tests comme activité d'apprentissage et non seulement d'évaluation ; Réapprentissage successif : Combiner rappel réussi et révisions répétées lors de plusieurs sessions espacées"
+    },
+    {
+      "id": "mapprendreaapprendre-r0033",
+      "type": "explain",
+      "chapter": "Mémoire durable",
+      "concept": "Rappel actif",
+      "prompt": "Explique avec tes mots le lien entre Rappel actif et cette situation : Fermer le cours et restituer une définition avant de vérifier.",
+      "answer": "Tenter de retrouver une information sans consulter immédiatement la réponse Exemple : Fermer le cours et restituer une définition avant de vérifier."
+    },
+    {
+      "id": "mapprendreaapprendre-r0034",
+      "type": "explain",
+      "chapter": "Mémoire durable",
+      "concept": "Répétition espacée",
+      "prompt": "Explique avec tes mots le lien entre Répétition espacée et cette situation : Revoir un chapitre aujourd'hui, puis à plusieurs intervalles futurs adaptés à l'objectif.",
+      "answer": "Distribuer les révisions dans le temps plutôt que les concentrer dans une seule séance Exemple : Revoir un chapitre aujourd'hui, puis à plusieurs intervalles futurs adaptés à l'objectif."
+    },
+    {
+      "id": "mapprendreaapprendre-r0035",
+      "type": "map",
+      "chapter": "Mémoire durable",
+      "concept": "Mémoire durable",
+      "prompt": "Notions rattachées au chapitre : Mémoire durable",
+      "answer": "Rappel actif : Tenter de retrouver une information sans consulter immédiatement la réponse ; Répétition espacée : Distribuer les révisions dans le temps plutôt que les concentrer dans une seule séance ; Pratique de tests : Utiliser des questions ou tests comme activité d'apprentissage et non seulement d'évaluation ; Réapprentissage successif : Combiner rappel réussi et révisions répétées lors de plusieurs sessions espacées",
+      "parts": [
+        {
+          "prompt": "Rappel actif",
+          "answer": "Définition : Tenter de retrouver une information sans consulter immédiatement la réponse"
+        },
+        {
+          "prompt": "Répétition espacée",
+          "answer": "Définition : Distribuer les révisions dans le temps plutôt que les concentrer dans une seule séance"
+        },
+        {
+          "prompt": "Pratique de tests",
+          "answer": "Définition : Utiliser des questions ou tests comme activité d'apprentissage et non seulement d'évaluation"
+        },
+        {
+          "prompt": "Réapprentissage successif",
+          "answer": "Définition : Combiner rappel réussi et révisions répétées lors de plusieurs sessions espacées"
+        }
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-r0036",
+      "type": "match",
+      "chapter": "Compréhension et transfert",
+      "concept": "Compréhension et transfert",
+      "prompt": "Associe chaque notion à son repère.",
+      "answer": "Auto-explication : Expliquer soi-même les liens et étapes d'un raisonnement pour en comprendre le sens ; Interrogation élaborative : Chercher les raisons qui rendent une affirmation vraie ou plausible ; Entrelacement : Alterner des catégories de problèmes ou notions qui nécessitent des discriminations ; Exemple résolu : Solution détaillée d'un problème étudiée pour comprendre une méthode",
+      "parts": [
+        {
+          "prompt": "Auto-explication",
+          "answer": "Expliquer soi-même les liens et étapes d'un raisonnement pour en comprendre le sens"
+        },
+        {
+          "prompt": "Interrogation élaborative",
+          "answer": "Chercher les raisons qui rendent une affirmation vraie ou plausible"
+        },
+        {
+          "prompt": "Entrelacement",
+          "answer": "Alterner des catégories de problèmes ou notions qui nécessitent des discriminations"
+        },
+        {
+          "prompt": "Exemple résolu",
+          "answer": "Solution détaillée d'un problème étudiée pour comprendre une méthode"
+        }
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-r0037",
+      "type": "recall",
+      "chapter": "Compréhension et transfert",
+      "concept": "Compréhension et transfert",
+      "prompt": "Sans support, restitue ces notions : Auto-explication, Interrogation élaborative, Entrelacement, Exemple résolu.",
+      "answer": "Auto-explication : Expliquer soi-même les liens et étapes d'un raisonnement pour en comprendre le sens ; Interrogation élaborative : Chercher les raisons qui rendent une affirmation vraie ou plausible ; Entrelacement : Alterner des catégories de problèmes ou notions qui nécessitent des discriminations ; Exemple résolu : Solution détaillée d'un problème étudiée pour comprendre une méthode"
+    },
+    {
+      "id": "mapprendreaapprendre-r0038",
+      "type": "explain",
+      "chapter": "Compréhension et transfert",
+      "concept": "Auto-explication",
+      "prompt": "Explique avec tes mots le lien entre Auto-explication et cette situation : Justifier pourquoi chaque étape d'un calcul est valide.",
+      "answer": "Expliquer soi-même les liens et étapes d'un raisonnement pour en comprendre le sens Exemple : Justifier pourquoi chaque étape d'un calcul est valide."
+    },
+    {
+      "id": "mapprendreaapprendre-r0039",
+      "type": "explain",
+      "chapter": "Compréhension et transfert",
+      "concept": "Interrogation élaborative",
+      "prompt": "Explique avec tes mots le lien entre Interrogation élaborative et cette situation : Se demander pourquoi une variation de prix produit l'effet décrit.",
+      "answer": "Chercher les raisons qui rendent une affirmation vraie ou plausible Exemple : Se demander pourquoi une variation de prix produit l'effet décrit."
+    },
+    {
+      "id": "mapprendreaapprendre-r0040",
+      "type": "map",
+      "chapter": "Compréhension et transfert",
+      "concept": "Compréhension et transfert",
+      "prompt": "Notions rattachées au chapitre : Compréhension et transfert",
+      "answer": "Auto-explication : Expliquer soi-même les liens et étapes d'un raisonnement pour en comprendre le sens ; Interrogation élaborative : Chercher les raisons qui rendent une affirmation vraie ou plausible ; Entrelacement : Alterner des catégories de problèmes ou notions qui nécessitent des discriminations ; Exemple résolu : Solution détaillée d'un problème étudiée pour comprendre une méthode",
+      "parts": [
+        {
+          "prompt": "Auto-explication",
+          "answer": "Définition : Expliquer soi-même les liens et étapes d'un raisonnement pour en comprendre le sens"
+        },
+        {
+          "prompt": "Interrogation élaborative",
+          "answer": "Définition : Chercher les raisons qui rendent une affirmation vraie ou plausible"
+        },
+        {
+          "prompt": "Entrelacement",
+          "answer": "Définition : Alterner des catégories de problèmes ou notions qui nécessitent des discriminations"
+        },
+        {
+          "prompt": "Exemple résolu",
+          "answer": "Définition : Solution détaillée d'un problème étudiée pour comprendre une méthode"
+        }
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-r0041",
+      "type": "match",
+      "chapter": "Métacognition et organisation",
+      "concept": "Métacognition et organisation",
+      "prompt": "Associe chaque notion à son repère.",
+      "answer": "Métacognition : Connaissance et régulation de ses propres processus d'apprentissage ; Calibration : Ajustement de sa confiance aux performances réellement observées ; Illusion de maîtrise : Sentiment de connaître une information parce qu'elle semble familière sans pouvoir la restituer ; Objectif d'apprentissage : Résultat observable que l'apprenant cherche à atteindre",
+      "parts": [
+        {
+          "prompt": "Métacognition",
+          "answer": "Connaissance et régulation de ses propres processus d'apprentissage"
+        },
+        {
+          "prompt": "Calibration",
+          "answer": "Ajustement de sa confiance aux performances réellement observées"
+        },
+        {
+          "prompt": "Illusion de maîtrise",
+          "answer": "Sentiment de connaître une information parce qu'elle semble familière sans pouvoir la restituer"
+        },
+        {
+          "prompt": "Objectif d'apprentissage",
+          "answer": "Résultat observable que l'apprenant cherche à atteindre"
+        }
+      ]
+    },
+    {
+      "id": "mapprendreaapprendre-r0042",
+      "type": "recall",
+      "chapter": "Métacognition et organisation",
+      "concept": "Métacognition et organisation",
+      "prompt": "Sans support, restitue ces notions : Métacognition, Calibration, Illusion de maîtrise, Objectif d'apprentissage.",
+      "answer": "Métacognition : Connaissance et régulation de ses propres processus d'apprentissage ; Calibration : Ajustement de sa confiance aux performances réellement observées ; Illusion de maîtrise : Sentiment de connaître une information parce qu'elle semble familière sans pouvoir la restituer ; Objectif d'apprentissage : Résultat observable que l'apprenant cherche à atteindre"
+    },
+    {
+      "id": "mapprendreaapprendre-r0043",
+      "type": "explain",
+      "chapter": "Métacognition et organisation",
+      "concept": "Métacognition",
+      "prompt": "Explique avec tes mots le lien entre Métacognition et cette situation : Après un test, un étudiant identifie les notions qu'il croyait maîtriser à tort.",
+      "answer": "Connaissance et régulation de ses propres processus d'apprentissage Exemple : Après un test, un étudiant identifie les notions qu'il croyait maîtriser à tort."
+    },
+    {
+      "id": "mapprendreaapprendre-r0044",
+      "type": "explain",
+      "chapter": "Métacognition et organisation",
+      "concept": "Calibration",
+      "prompt": "Explique avec tes mots le lien entre Calibration et cette situation : Comparer une estimation de réussite à son résultat sur un test indépendant.",
+      "answer": "Ajustement de sa confiance aux performances réellement observées Exemple : Comparer une estimation de réussite à son résultat sur un test indépendant."
+    },
+    {
+      "id": "mapprendreaapprendre-r0045",
+      "type": "map",
+      "chapter": "Métacognition et organisation",
+      "concept": "Métacognition et organisation",
+      "prompt": "Notions rattachées au chapitre : Métacognition et organisation",
+      "answer": "Métacognition : Connaissance et régulation de ses propres processus d'apprentissage ; Calibration : Ajustement de sa confiance aux performances réellement observées ; Illusion de maîtrise : Sentiment de connaître une information parce qu'elle semble familière sans pouvoir la restituer ; Objectif d'apprentissage : Résultat observable que l'apprenant cherche à atteindre",
+      "parts": [
+        {
+          "prompt": "Métacognition",
+          "answer": "Définition : Connaissance et régulation de ses propres processus d'apprentissage"
+        },
+        {
+          "prompt": "Calibration",
+          "answer": "Définition : Ajustement de sa confiance aux performances réellement observées"
+        },
+        {
+          "prompt": "Illusion de maîtrise",
+          "answer": "Définition : Sentiment de connaître une information parce qu'elle semble familière sans pouvoir la restituer"
+        },
+        {
+          "prompt": "Objectif d'apprentissage",
+          "answer": "Définition : Résultat observable que l'apprenant cherche à atteindre"
+        }
+      ]
+    }
+  ]
+}

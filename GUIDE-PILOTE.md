@@ -1,27 +1,24 @@
-# Révisions Studio 8.0 — Guide de mise à jour (bêta)
+# Révisions Studio 9.0 RC1 — mise à jour du pilote
 
-Cette version change la persistance locale et la synchronisation. Ne pas écraser la seule copie de travail ou interrompre les révisions d'un examen en cours.
+RC1 est une version candidate, pas une version commerciale validée. Base compatible avec le format personnel et les règles de V8.1/V8.0. Aucun changement de configuration Firebase ou de règles. Aucune activation de facturation.
 
-## Avant toute mise à jour
-1. Sur chaque appareil, ouvrir le profil de V7.1, exporter la sauvegarde JSON et vérifier que le fichier est non vide. Conserver les exports séparés et privés (ils peuvent contenir des informations personnelles).
-2. Si la synchronisation était active, vérifier le statut et effectuer une synchronisation manuelle ; conserver les exports même si elle réussit. Terminer tout examen ou session en cours. Ne pas effacer les données du navigateur.
-3. Conserver l'archive V7.1 et un commit/tag du dépôt. Préférer un environnement de test séparé, avec un projet Firebase Spark distinct et des comptes fictifs, pour ne pas altérer les données réelles. Un sous-dossier GitHub Pages partage l'origine du domaine, donc ne suffit pas à isoler les données locales.
+## Avant installation
+1. Sur chaque appareil, terminer toute séance/examen en cours. Exporter une sauvegarde JSON depuis Mon compte ; la conserver privée, jamais dans GitHub. Si une synchronisation est active, la lancer manuellement et conserver quand même les exports.
+2. Garder l'archive et le commit de V8.0/V8.1. Tester de préférence sur une origine distincte et un projet Spark distinct avec des comptes fictifs (un sous-dossier GitHub Pages partage l'origine du domaine et ne suffit pas à isoler IndexedDB).
+3. Vérifier que les règles 6.4 ont bien été publiées pour le projet de production ; RC1 ne demande pas de les modifier. Ne pas importer les outils administrateur dans GitHub.
 
-## Déploiement de la bêta
-- Extraire l'archive ; index.html, les JS/CSS et le dossier catalogue/ sont à la racine. Déployer l'arborescence entière (pas uniquement les fichiers JSON). Le dossier catalogue doit être conservé avec ses 16 fichiers JSON, dont index.json.
-- Firebase : aucun besoin d'activer Blaze. Les fichiers de règles existants et la configuration sont inchangés par rapport à V7.1 ; vérifier que les règles 6.4 ont bien été publiées. Pour le projet de test uniquement, utiliser sa propre configuration Firebase et ses règles, sans copier les données privées.
-- Après publication : fermer les autres onglets de l'application, actualiser et vérifier « Version 8.0 ». Ne pas activer simultanément plusieurs versions du client. L'ancienne copie LocalStorage est utilisée uniquement si aucune sauvegarde IndexedDB n'existe pour ce compte, puis conservée en secours.
-- Vérifier les modules et l'historique AVANT d'ajouter de nouveaux modules. Ouvrir Bibliothèque → Découvrir le catalogue → Tout sélectionner (ou choisir) → Ajouter → Importer la sélection. Aucun téléchargement ZIP n'est nécessaire pour le catalogue. Le ZIP reste importable via Bibliothèque → Importer des fichiers.
-- Vérifier notes et favoris, quiz rapide, examens, planning, archives/corbeille, import JSON et Excel, connexion Google et email. Tester une synchronisation manuelle, puis deux comptes/appareils réels avec défis et classement. Voir RECETTE-9.md.
+## Déploiement
+- Décompresser le ZIP application. Importer toute son arborescence à la racine du dépôt, y compris `release9.js`, `catalogue/` et `service-worker.js`. Le dossier catalogue contient 15 modules et index.json. Ne pas supprimer les autres dossiers utiles du dépôt.
+- Effectuer le commit. Fermer les autres onglets et instances de l'application ; actualiser après publication. Vérifier « Version 9.0 RC1 » en pied de page. Ne pas vider les données du navigateur.
+- Vérifier le nombre de modules et l'historique avant toute nouvelle importation. Le catalogue est accessible depuis Bibliothèque → Découvrir le catalogue. Le thème est dans Mon compte → Préférences et confidentialité. Les XP se trouvent dans Progression ; la durée dans Séance ciblée ; la priorité des notifications sur la page du groupe.
+- Tester deux comptes/appareils réels avec un défi, puis vérifier la synchronisation personnelle, la corbeille, les notes, un quiz et un examen. Voir RECETTE-9.md.
 
-## En cas de problème
-Ne pas vider IndexedDB ou LocalStorage. Exporter une nouvelle sauvegarde si possible et noter le message d'erreur. En cas de conflit entre onglets, conserver les exports de chaque onglet avant de fermer/recharger. Si retour à V7.1 nécessaire, sa copie LocalStorage peut être ancienne : exporter d'abord les nouvelles données V8.0 et ne pas synchroniser une version ancienne avant d'avoir défini la procédure de récupération. Ne pas remplacer une sauvegarde récente par un export ancien.
+## Retour arrière
+Si anomalie, exporter les données de chaque appareil avant toute manipulation. Revenir au commit/ZIP V8.1 uniquement après conservation des exports ; V8.0/V8.1 et RC1 partagent IndexedDB et le protocole cloud. Ne pas revenir directement à V7.1 sans procédure de récupération (son LocalStorage peut être ancien). Ne pas effacer IndexedDB pour corriger un bug. Ne pas synchroniser simultanément des versions anciennes et nouvelles. Pour un conflit entre onglets, conserver les exports avant de recharger.
 
-## Hébergement commercial futur
-GitHub Pages est réservé ici au pilote : ses conditions excluent l'usage comme hébergement gratuit d'un SaaS commercial. Un fichier firebase.json optionnel ne configure que l'hébergement statique ; il n'active ni facturation ni autres produits. Firebase Hosting propose des sous-domaines web.app et firebaseapp.com et des quotas Spark. Avant usage commercial, vérifier les conditions et quotas applicables, prévoir une recette de migration d'origine (IndexedDB est par origine), autoriser le nouveau domaine dans Authentication et tester les liens de partage. Ne pas utiliser firebase deploy sans sélection explicite du projet ; une commande éventuelle `firebase deploy --only hosting --project <projet-de-test>` ne déploie que l'hébergement. Non exécutée ici.
+## Firebase et commercialisation
+- Spark : conserver la facturation désactivée. Le nombre de lectures et d'écritures gratuites est limité au niveau du projet. Les listeners consomment des lectures. Aucun Cloud Function, aucune API payante ajoutée. Pas de notification push lorsque le site est fermé.
+- GitHub Pages : pilote non commercial seulement. Les conditions officielles excluent l'hébergement gratuit d'un SaaS commercial. Pour le lancement envisager Firebase Hosting, dans les quotas Spark, après vérification des conditions. Le changement de domaine change l'origine du stockage local : prévoir export/import ou synchronisation et domaine autorisé dans Firebase Auth. Configuration hosting facultative fournie, aucune commande de déploiement exécutée.
+- Compléter l'identité et les coordonnées de l'éditeur/responsable du traitement, les bases légales, les durées, les droits, la modération, les droits des contenus et la procédure de support avant ouverture commerciale. Le kit de validation séparé contient la recette des règles, le projet de mentions et un inventaire de données en lecture seule. Ne jamais le publier dans le dépôt web.
 
-Sources officielles :
-- https://docs.github.com/fr/pages/getting-started-with-github-pages/github-pages-limits
-- https://firebase.google.com/docs/hosting/quickstart?hl=fr
-- https://firebase.google.com/docs/hosting/full-config?hl=fr
-- https://firebase.google.com/docs/hosting/usage-quotas-pricing?hl=en
+Sources : https://firebase.google.com/docs/projects/billing/firebase-pricing-plans ; https://firebase.google.com/docs/firestore/pricing ; https://firebase.google.com/docs/hosting/usage-quotas-pricing ; https://docs.github.com/fr/pages/getting-started-with-github-pages/github-pages-limits ; https://www.cnil.fr/fr/conformite-rgpd-information-des-personnes-et-transparence
