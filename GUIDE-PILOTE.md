@@ -1,12 +1,25 @@
-# Installation Révisions Studio 9.2 RC1
+# Révisions Studio 10.0 RC1 — Guide du pilote
 
-1. Sauvegarder les historiques depuis tous les appareils utilisés et conserver une copie du dépôt actuel et des règles Firestore actuelles.
-2. Dans un projet de test gratuit isolé, valider les nouvelles règles avec le kit séparé (facultatif pour le pilote, recommandé avant publication sur le projet réel). Ne pas activer Blaze ni les suppressions TTL.
-3. Console Firebase > Firestore Database > Règles : publier le contenu complet de `firestore.rules` fourni avec cette version. Il conserve les règles 6.4 et ajoute uniquement `v92Apero`. Si tu as personnalisé les règles depuis la version 6.4, fusionner uniquement la nouvelle section au lieu d'écraser tes modifications.
-4. GitHub : décompresser l'archive, déposer les fichiers à la racine en conservant le dossier `catalogue/`, effectuer le commit. Ne pas publier le kit de validation séparé. Ne rien modifier dans firebase-config.js, Authentication ni Storage. Ne pas supprimer de collections.
-5. Actualiser le site (Cmd + Shift + R), contrôler la version 9.2 RC1. Sur iPhone, fermer/réouvrir la PWA. Vérifier les modules, notes, historiques, et la synchronisation entre appareils.
-6. Aujourd'hui : Déclic du jour, mises en situation, mode Objectif, laboratoires. Progression : empreinte, mémoire, fausses certitudes, passeport. Ensemble : Mode Apéro, groupes et missions collectives.
-7. Apéro : créer un salon, choisir un objectif de 20/30/50 points, copier le lien, le transmettre à un ami connecté ; chacun répond à 10 questions et publie ses points. Contrôler les deux scores, fermeture par l'hôte et expiration. Le salon n'est pas un groupe permanent. Pas de notification lorsque l'application est fermée ; pas de manche simultanée imposée.
-8. Les salons expirés restent physiquement dans Firestore. Sur Spark, ne pas activer TTL : prévoir nettoyage manuel des documents `v92Apero/{id}/players` puis du document salon expiré depuis la console, sans toucher aux anciennes collections. Avant commercialisation, définir durée de conservation et procédure d'effacement.
+## Avant toute mise à jour
+- Exporter les sauvegardes personnelles depuis chaque appareil et chaque compte. Conserver la V9.3 et les règles Firestore actuellement publiées. Ne pas effacer de collection ni de stockage navigateur.
+- Rester sur Spark. Ne pas activer Blaze, TTL, Cloud Functions ou un service de stockage payant. Le service peut être limité en cas de dépassement des quotas.
+- Les références catalogue compactes de V9.3 sont conservées à l'identique. Ne pas revenir à V9.2 ou antérieure sans reconstituer les modules depuis les sauvegardes. Tous les appareils doivent être à jour.
+- La V10 est une candidate : **ne pas publier les règles nouvelles sur le projet utilisé quotidiennement avant d'avoir exécuté les tests de sécurité et une recette isolée**.
 
-Cette version est candidate pilote, pas validée en production. En cas de retour arrière, restaurer le code précédent ; les données existantes ne sont pas supprimées. Les nouvelles règles additives restent compatibles avec les anciennes versions, hors fonctions Apéro nouvelles.
+## Installation pilote
+1. Décompresser séparément le kit privé et exécuter les tests d'émulateur dans `demo-revisions-studio`. Aucun test ne doit viser le projet réel. Tester une copie de l'application avec des comptes et modules de démonstration ; ne pas migrer une base de production.
+2. Sauvegarder puis publier les règles de l'application `firestore.rules` après validation. Si tes règles V9.3 ont été personnalisées, ajouter uniquement les sections `v10Apero`, `v10Erasure`, `v10Editorial` et conserver les autres règles personnalisées.
+3. Décompresser les 71 fichiers de l'application à la racine du dépôt. Préserver `catalogue/`, les scripts, les deux banques originales et les fichiers statiques. Ne pas importer le kit privé. Commit. Vérifier la version 10.0 RC1 et actualiser les autres appareils.
+4. Ne pas changer le projet Firebase, les comptes, les autorisations administrateur ou le mode de facturation. Si un test échoue, garder les sauvegardes ; ne pas effacer le stockage.
+
+## Parcours à vérifier
+- Aujourd’hui > Personnaliser : choisir le mode études, professionnel, curiosité ou social. En l’absence de préférence, l’accueil reste neutre ou utilise la situation déclarée. Le programme existant reste accessible.
+- Bibliothèque > Module > Aller plus loin : « Évaluer mon point de départ » (10 questions, non certifiant), « Entraînement ciblé » (priorité aux erreurs et questions encore inédites). Progression > Carnet des erreurs. Pendant une correction, consulter la source ou signaler une erreur.
+- Profil > Données et confidentialité : exporter, suspendre la synchronisation, transmettre une demande d'effacement. La demande ne supprime pas automatiquement les données. Le compte et les modules restent en place jusqu'au traitement administratif.
+- Administrateur > Exploitation et signalements : charger les files d'attente bornées, clôturer un signalement après vérification, consulter la console d'utilisation. La fermeture d'un signalement ne modifie pas le contenu du catalogue.
+- Apéro > créer un salon : les nouveaux codes commencent par x ; les anciens codes restent acceptés par la V10. Les anciens clients ne peuvent pas accéder aux nouveaux salons. Les parties proposent 13 catégories et 3 modes. L'hôte peut volontairement confier le rôle à un joueur présent. La revanche crée un nouveau salon, et les anciens participants peuvent y rejoindre depuis l'écran final. Le jeu local conserve automatiquement les pseudos pour la revanche.
+- Les équipes sont comparées selon le pourcentage du maximum possible par joueur sur la partie complète. Il ne s'agit pas d'une compétition certifiée. Les choix individuels sont toujours techniquement lisibles par les comptes autorisés qui connaissent le code. Pas de remplacement automatique d'un hôte déconnecté.
+- Tester également la reprise hors connexion, Safari, PWA, import Excel et FSRS ; ces points n'ont pas été validés sur un appareil réel.
+
+## Exploitation et lancement
+Le kit privé contient un inventaire de compte en lecture seule et un nettoyage limité aux salons v93/v10 expirés depuis 24 h, en aperçu par défaut. Ne pas publier ces scripts. GitHub Pages reste réservé au pilote ; avant commercialisation, utiliser un hébergement compatible (configuration Firebase Hosting fournie, à tester) et compléter les mentions juridiques. L'activation de services facturés n'est pas requise par cette version.

@@ -1,7 +1,11 @@
-# Recette de validation 9.2 RC1
+# Recette V10 avant lancement
 
-- Vérifier les onze nouveaux parcours, la synchronisation sur deux comptes et le mode Apéro réel sur deux appareils distincts.
-- Exécuter les tests de règles dans l'émulateur et contrôler les règles effectivement publiées. Ne pas activer Blaze.
-- Vérifier fermeture, expiration, réinscription, double score, accès par code, absence de liste publique et nettoyage manuel des salons.
-- Tester anciens historiques, import Excel, FSRS, IndexedDB natif, Safari, PWA installée, mode sombre, clavier et lecteurs d'écran.
-- Finaliser effacement des données/compte, modération, RGPD et hébergement commercial compatible ; relire les contenus du catalogue. Voir TESTS.md.
+- [ ] Export et restauration vérifiés sur deux appareils avec comptes séparés ; migration sans perte ; sauvegarde de retour arrière.
+- [ ] Exécuter tous les tests de règles sur l'émulateur et contrôler les permissions réelles des comptes de test.
+- [ ] Tests réseau, déconnexion, IndexedDB, PWA, Safari iOS, Chrome Android ; imports Excel et moteur FSRS.
+- [ ] Apéro réel : 2/3/12 joueurs, 5/10/20 manches, 3 modes, transfert, revanche, reprise, refus des écritures non autorisées.
+- [ ] Procédure d'effacement complète, traitement des données liées, des groupes et des copies d'autres utilisateurs ; réponse et traçabilité administratives.
+- [ ] Vérifier les contenus, sources, droits, mentions et modération ; audit accessibilité, conditions et politique de confidentialité complètes.
+- [ ] Hébergement autorisé pour le SaaS, quota Spark, suivi des incidents, tests utilisateurs et procédure de support.
+
+**Aucun passage automatique en version stable : tous les points critiques sont des conditions de lancement.**

@@ -149,6 +149,70 @@ service cloud.firestore {
         && request.resource.data.score is int && request.resource.data.score>=0 && request.resource.data.score<=10;
     }
   }
+  // V9.3 rooms: authenticated bearer code, no collection listing, at most 12 players.
+  // Answers are visible to invite holders; this is a friendly game, not a secure exam.
+  match /v93Apero/{room} {
+    function old(){return resource.data;}
+    function newData(){return request.resource.data;}
+    function me(){return request.auth.uid;}
+    function myOld(){return old().players[me()];}
+    function myNew(){return newData().players[me()];}
+    function roundKey(){return ['r0','r1','r2','r3','r4','r5','r6','r7','r8','r9','r10','r11','r12','r13','r14','r15','r16','r17','r18','r19'][old().round];}
+    function validNewPlayer(p){return p is map && p.keys().hasOnly(['name','team','answers']) && p.keys().hasAll(['name','team','answers']) && txt(p.name,60) && p.team is int && p.team in [0,1] && p.answers is map && p.answers.size()==0;}
+    function changedOnlyPlayer(){return newData().diff(old()).affectedKeys().hasOnly(['players']) && newData().players is map && newData().players.diff(old().players).affectedKeys().hasOnly([me()]);}
+    function joinRoom(){return old().phase=='lobby' && !(me() in old().players) && changedOnlyPlayer() && newData().players.size()==old().players.size()+1 && newData().players.size()<=12 && me() in newData().players && validNewPlayer(myNew()) && myNew().team==old().players.size()%2;}
+    function answerRoom(){return old().phase=='question' && me() in old().players && me() in newData().players && changedOnlyPlayer() && newData().players.size()==old().players.size() && myNew() is map && myNew().diff(myOld()).affectedKeys().hasOnly(['answers']) && myNew().answers is map && !(roundKey() in myOld().answers) && roundKey() in myNew().answers && myNew().answers.diff(myOld().answers).affectedKeys().hasOnly([roundKey()]) && myNew().answers.size()==myOld().answers.size()+1 && myNew().answers[roundKey()] is int && myNew().answers[roundKey()]>=0 && myNew().answers[roundKey()]<=3;}
+    function hostMove(){return old().owner==me() && newData().diff(old()).affectedKeys().hasOnly(['phase','round']) && newData().round is int && (
+      (old().phase!='closed' && newData().phase=='closed' && newData().round==old().round) ||
+      (old().phase=='lobby' && old().players.size()>=2 && newData().phase=='question' && newData().round==0) ||
+      (old().phase=='question' && newData().phase=='reveal' && newData().round==old().round) ||
+      (old().phase=='reveal' && old().round<old().length-1 && newData().phase=='question' && newData().round==old().round+1) ||
+      (old().phase=='reveal' && old().round==old().length-1 && newData().phase=='finished' && newData().round==old().round));}
+    allow get: if allowed() && resource.data.expiresAt>request.time;
+    allow list: if false;
+    allow create: if allowed() && room.matches('^[a-f0-9]{32}$') && exact(['owner','mode','category','length','phase','round','createdAt','expiresAt','players']) && newData().owner==me() && newData().mode in ['cooperative','solo','teams'] && newData().category in ['Mix','Culture','Histoire','Géographie','Économie','Numérique','Raisonnement'] && newData().length is int && newData().length in [5,10,20] && newData().phase=='lobby' && newData().round==0 && newData().createdAt==request.time && newData().expiresAt is timestamp && newData().expiresAt>request.time && newData().expiresAt<=request.time+duration.value(65,'m') && newData().players is map && newData().players.keys().hasOnly([me()]) && me() in newData().players && validNewPlayer(myNew()) && myNew().team==0;
+    allow update: if allowed() && old().expiresAt>request.time && (joinRoom() || answerRoom() || hostMove());
+    allow delete: if false;
+  }
+  match /v10Apero/{room} {
+    function old(){return resource.data;}
+    function newData(){return request.resource.data;}
+    function me(){return request.auth.uid;}
+    function myOld(){return old().players[me()];}
+    function myNew(){return newData().players[me()];}
+    function roundKey(){return ['r0','r1','r2','r3','r4','r5','r6','r7','r8','r9','r10','r11','r12','r13','r14','r15','r16','r17','r18','r19'][old().round];}
+    function validNewPlayer(p){return p is map && p.keys().hasOnly(['name','team','answers']) && p.keys().hasAll(['name','team','answers']) && txt(p.name,60) && p.team is int && p.team in [0,1] && p.answers is map && p.answers.size()==0;}
+    function changedOnlyPlayer(){return newData().diff(old()).affectedKeys().hasOnly(['players']) && newData().players is map && newData().players.diff(old().players).affectedKeys().hasOnly([me()]);}
+    function joinRoom(){return old().phase=='lobby' && !(me() in old().players) && changedOnlyPlayer() && newData().players.size()==old().players.size()+1 && newData().players.size()<=12 && me() in newData().players && validNewPlayer(myNew()) && myNew().team==old().players.size()%2;}
+    function answerRoom(){return old().phase=='question' && me() in old().players && me() in newData().players && changedOnlyPlayer() && newData().players.size()==old().players.size() && myNew() is map && myNew().diff(myOld()).affectedKeys().hasOnly(['answers']) && myNew().answers is map && !(roundKey() in myOld().answers) && roundKey() in myNew().answers && myNew().answers.diff(myOld().answers).affectedKeys().hasOnly([roundKey()]) && myNew().answers.size()==myOld().answers.size()+1 && myNew().answers[roundKey()] is int && myNew().answers[roundKey()]>=0 && myNew().answers[roundKey()]<=3;}
+    function hostMove(){return old().owner==me() && newData().diff(old()).affectedKeys().hasOnly(['phase','round']) && newData().round is int && (
+      (old().phase!='closed' && newData().phase=='closed' && newData().round==old().round) ||
+      (old().phase=='lobby' && old().players.size()>=2 && newData().phase=='question' && newData().round==0) ||
+      (old().phase=='question' && newData().phase=='reveal' && newData().round==old().round) ||
+      (old().phase=='reveal' && old().round<old().length-1 && newData().phase=='question' && newData().round==old().round+1) ||
+      (old().phase=='reveal' && old().round==old().length-1 && newData().phase=='finished' && newData().round==old().round));}
+    function transferHost(){return old().owner==me() && old().phase in ['lobby','question','reveal'] && newData().diff(old()).affectedKeys().hasOnly(['owner']) && newData().owner is string && newData().owner!=me() && newData().owner in old().players;}
+    function rematch(){return old().owner==me() && old().phase=='finished' && !('nextRoom' in old()) && newData().diff(old()).affectedKeys().hasOnly(['nextRoom']) && newData().nextRoom is string && newData().nextRoom.matches('^x[a-f0-9]{32}$') && newData().nextRoom!=room && existsAfter(/databases/$(database)/documents/v10Apero/$(newData().nextRoom)) && getAfter(/databases/$(database)/documents/v10Apero/$(newData().nextRoom)).data.owner==me() && getAfter(/databases/$(database)/documents/v10Apero/$(newData().nextRoom)).data.phase=='lobby' && getAfter(/databases/$(database)/documents/v10Apero/$(newData().nextRoom)).data.createdAt==request.time && getAfter(/databases/$(database)/documents/v10Apero/$(newData().nextRoom)).data.mode==old().mode && getAfter(/databases/$(database)/documents/v10Apero/$(newData().nextRoom)).data.category==old().category && getAfter(/databases/$(database)/documents/v10Apero/$(newData().nextRoom)).data.length==old().length;}
+    allow get: if allowed() && resource.data.expiresAt>request.time;
+    allow list: if false;
+    allow create: if allowed() && room.matches('^x[a-f0-9]{32}$') && exact(['owner','mode','category','length','phase','round','createdAt','expiresAt','players']) && newData().owner==me() && newData().mode in ['cooperative','solo','teams'] && newData().category in ['Mix','Culture','Histoire','Géographie','Économie','Numérique','Raisonnement','Vrai ou faux','Chronologie','Qui suis-je ?','Le plus proche','Point commun','Surprise'] && newData().length is int && newData().length in [5,10,20] && newData().phase=='lobby' && newData().round==0 && newData().createdAt==request.time && newData().expiresAt is timestamp && newData().expiresAt>request.time && newData().expiresAt<=request.time+duration.value(65,'m') && newData().players is map && newData().players.keys().hasOnly([me()]) && me() in newData().players && validNewPlayer(myNew()) && myNew().team==0;
+    allow update: if allowed() && old().expiresAt>request.time && (joinRoom() || answerRoom() || hostMove() || transferHost() || rematch());
+    allow delete: if false;
+  }
+  // User-owned single erasure request. No client can pretend the account was erased.
+  match /v10Erasure/{uid} {
+    allow get: if own(uid) || admin();
+    allow list: if admin() && request.query.limit<=30;
+    allow create: if own(uid) && exact(['owner','status','createdAt']) && request.resource.data.owner==uid && request.resource.data.status=='pending' && request.resource.data.createdAt==request.time;
+    allow update,delete: if false;
+  }
+  match /v10Editorial/{id} {
+    allow create: if allowed() && exact(['owner','module','qid','text','status','createdAt']) && request.resource.data.owner==request.auth.uid && txt(request.resource.data.module,120) && txt(request.resource.data.qid,120) && txt(request.resource.data.text,1000) && request.resource.data.status=='pending' && request.resource.data.createdAt==request.time;
+    allow get: if admin();
+    allow list: if admin() && request.query.limit<=50;
+    allow update: if admin() && resource.data.status=='pending' && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status','resolvedAt']) && request.resource.data.status=='resolved' && request.resource.data.resolvedAt==request.time;
+    allow delete: if false;
+  }
   match /{document=**} {allow read,write: if false;}
  }
 }
