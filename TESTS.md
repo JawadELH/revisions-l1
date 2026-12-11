@@ -1,18 +1,39 @@
-# V10.0 RC1 — Rapport de vérification
+# V11.0 RC1 — Rapport des tests réellement exécutés
 
-## Exécutés avec succès pendant cette livraison
-- Node : contrôle syntaxique de tous les scripts d'application et des nouveaux scripts de validation ; 100 nouvelles questions Apéro, identifiants uniques, options et correction valides. Les 13 catégories x 3 longueurs (5/10/20) produisent des packs sans doublons, reproductibles. Les sept catégories V9.3 conservent leurs packs déterministes pour le code ancien testé. Normalisation de deux équipes de tailles différentes testée.
-- Chromium/Playwright (HTML intégré ; stockage personnel/authentification simulés) : les 15 modules, ZIP réellement décompressé, doublons, corbeille/restauration, isolation des comptes, historique local ancien conservé, notes/favoris, édition sans écrasement, progression, examens droit 74 questions/40 min sans retour et macro 30 min. Affichage à 320/390/1280 px, aucun événement pageerror durant cette suite réussie.
-- Chromium (stockage et service Firebase simulés) : choix de profil conservé lors d'un changement de compte, positionnement 10 questions couvrant plusieurs chapitres, envoi d'un signalement, demande d'effacement sans destruction, file administrateur et clôture simulée ; retour à la bibliothèque du compte d'origine. Jeu local 3 joueurs, 5 manches chronologiques, reprise depuis le stockage simulé, revanche avec les mêmes pseudos et aucun débordement à 320 px ; aucun événement pageerror dans cette suite réussie.
-- Node VM (API Firestore simulée) : lecture complète puis différentielle, récupération après coupure réseau, suspension sur quota, respect de la pause manuelle, note privée, conflit de carte (version récente conservée), document distant JSON illisible bloquant les écritures sans mutation locale, puis récupération après correction.
-- Node VM (transactions simulées) : création d'un nouveau salon, 3 joueurs, transfert volontaire, refus client du changement par non-hôte, 5 manches, verrouillage des réponses, revanche et réadhésion des anciens joueurs. Ce test n'exerce ni la concurrence réelle ni les règles de sécurité Firebase.
-- Inventaire de l'archive et contrôle de conservation octet par octet du catalogue statique V9.3, des deux banques originales et de la configuration Firebase. Les anciens blocs de règles sont conservés sans changement.
+Base : archive V10.0 RC1. La V11 ajoute trois fichiers (`learning-engine11.js`, `learning11.js`, `learning11.css`), actualise les références et le cache de la PWA ainsi que les documents de livraison. Les 74 fichiers sont présents. Les contrôles sont exécutés sur copie locale, jamais sur le projet Firebase de production.
 
-## Non exécutés / non garantis
-- Les nouveaux tests de règles sont fournis, mais l'émulateur n'a pas été exécuté : dépendance npm absente du cache et environnement sans accès aux dépendances. Les règles ne sont donc pas garanties syntaxiquement acceptées par Firebase ni sûres en production. La nouvelle logique de `getAfter` pour la revanche doit être validée en émulateur.
-- Navigation Chromium vers serveur local bloquée (`ERR_BLOCKED_BY_ADMINISTRATOR`) : IndexedDB et service worker natifs, Safari iOS et PWA réelle non testés. Aucun compte réel, aucune écriture dans le projet de l'utilisateur.
-- Le nouveau précontrôle de restauration des sauvegardes a été relu et contrôlé syntaxiquement, mais le nouveau parcours complet de restauration et les conflits de module ne sont pas revalidés avec un véritable serveur et IndexedDB. Les tests de non-régression couvrent les anciens imports/corbeille.
-- Mode Apéro : réponses lisibles dans les données du salon par un compte autorisé possédant le code ; transfert volontaire uniquement, pas de remplacement automatique de l'hôte. Partie réseau réelle à 12 joueurs et toutes les variantes 10/20 manches non testées. Le jeu « Le plus proche » compare quatre valeurs proposées ; chronologie via choix d'ordre, pas de glisser-déposer. Les 100 questions sont de nouveaux contenus IA et variantes pédagogiques ; sources thématiques et relecture experte à faire.
-- Accueil adaptatif selon préférence ou situation déclarée, pas de profilage automatique des habitudes. Positionnement et entraînement ciblé reposent sur des heuristiques, pas sur une calibration psychométrique ; aucune certification. Qualité éditoriale : signalements modérables, pas de workflow complet de publication de versions ni de validation experte du catalogue.
-- Suppression du compte : demande enregistrable et inventaire administratif en lecture seule ; effacement effectif, suppression définitive synchronisée d'un module et retrait des données sur les autres appareils restent manuels ou non implémentés. Ne pas déclarer une demande traitée avant contrôle réel. Le nettoyage limité des anciens salons est fourni, non exécuté sur la base de production.
-- Les 4 450 questions, 365 Déclics, 50 cas pratiques et 100 connexions hérités sont inchangés. Leur validation individuelle, l'accessibilité complète, Excel/FSRS réels, la conformité RGPD et l'hébergement commercial effectif restent à valider.
+## Résultats nouveaux
+
+| Contrôle | Résultat et périmètre |
+|---|---|
+| Node, syntaxe de tous les scripts d’application | Réussi |
+| Node, moteur V11 | Durées, unicité des concepts, sélection multi-modules, diversité des formats, délai 7/30 jours, aide après deux erreurs, rappel sans indices après deux réussites, calcul des mesures : réussi |
+| Chromium, guide et premier module | Sélection d’un sujet et ajout explicite de la culture générale depuis le catalogue simulé, première activité ouverte : réussi |
+| Chromium, reprise | Correction affichée, pause, changement de compte, retour au compte, reprise de la correction sans nouvel événement : réussi, IndexedDB simulé |
+| Chromium, séance express | Une activité, préférence 20 min conservée : réussi |
+| Chromium, formats | Quiz, associations, rappel actif, auto-explication réellement parcourus ; mélange de réponses objectives et d’auto-évaluation : réussi |
+| Chromium, tests différés | Deux anciennes réponses injectées à J−8 et J−31 ; tests objectifs et compteurs séparés : réussi (dates simulées) |
+| Chromium, missions | Ouverture d’une mission d’un chapitre et lancement : réussi |
+| Chromium, dimensions | 320, 390 et 1280 pixels sans débordement ; aucun événement pageerror dans la suite réussie |
+| Ressources, intégrité | Tous les fichiers référencés par HTML et service worker existent. Les 71 fichiers V10 sont conservés ; catalogue, banques originales, données de jeu, contenu éditorial, cloud.js, règles Firestore et configuration Firebase identiques octet pour octet |
+
+## Non-régression V10 rejouée
+
+- Chromium `regression.py` : import des 15 modules, véritable décompression ZIP, doublons, corbeille/restauration, isolation simulée des comptes, historique local ancien conservé, notes et favoris, édition non destructive, affichage, anciens flashcards, droit (74 questions, 40 min, sans retour) et macroéconomie (30 min). Aucun événement pageerror constaté.
+- Chromium `test10.py` : préférence d’accueil V10, positionnement 10 questions, signalement, demande d’effacement (sans suppression), file d’administration, isolation simulée, jeu local à 3 joueurs, 5 manches et revanche ; réussi avec stockage simulé.
+- Node `test-engine10.cjs` : banque de 100 nouvelles questions V10, 13 catégories × 3 longueurs, packs déterministes, conservation des packs anciens et normalisation d’équipes ; réussi.
+- Node `test-cloud10.cjs` : lecture complète puis différentielle, note privée, conflit de carte, document illisible bloquant les écritures, panne réseau, suspension sur quota et réactivation manuelle ; réussi avec API simulée.
+- Node `test-room10.cjs` : salon à 3 joueurs, transfert volontaire, cinq manches, verrouillage des réponses, revanche et réadhésion ; réussi avec transactions simulées. Ne teste pas les règles Firestore.
+
+## Limites / non exécuté
+
+- Navigation vers une origine locale et vers une origine HTTPS interceptée bloquée par Chromium (`ERR_BLOCKED_BY_ADMINISTRATOR`) : IndexedDB natif, service worker, installation PWA et Safari/iPhone non validés. Reprise et isolation vérifiées avec stockage simulé et non après fermeture d’une PWA native.
+- Émulateur Firebase non exécuté, pas de test de règles en production ; règles V10 inchangées mais pas certifiées. Aucun compte réel, aucune écriture de production. Les sessions et préférences V11 sont locales ; les événements objectifs et les auto-évaluations utilisent les collections existantes, synchronisables selon les réglages. Le test d’écriture distante n’a pas utilisé de vrai Firebase.
+- Les formats de rappel écrit (questions W) sont pris en charge par le code ; le nouveau parcours W n’a pas été parcouru dans cette suite Chromium, qui utilisait la culture générale. Les autres formats historiques, cas pratiques et laboratoires restent séparés. Le compagnon est une recommandation déterministe, non un chatbot ; les missions ne certifient pas un niveau. Le moteur ne remplace pas FSRS et les durées sont estimatives. L’aide après erreurs et le passage au rappel après réussites sont des heuristiques testées au niveau du moteur.
+- Les intervalles J+7 et J+30 sont des délais depuis la dernière réponse objective mesurée, non un suivi longitudinal contrôlé. Pas d’efficacité pédagogique, de satisfaction, de temps moyen avant premier exercice ou de rétention réelle prouvés. Le temps avant premier exercice est un indicateur local, pauses incluses.
+- Les bilans locaux de séances et préférences ne sont pas synchronisés ; pas de mesure externe. Les nouvelles séances de type mixte n’écrasent pas les examens et restent sur l’appareil. Les auto-évaluations ne comptent pas comme réponses objectives, ni comme XP de quiz.
+- Les limites V10 restent : suppression définitive synchronisée et effacement complet du compte non automatisés ; règles et quota, FSRS, Excel, accessibilité complète, sécurité, validation éditoriale, RGPD, hébergement commercial, tests réels multijoueurs et charge restent à traiter. Les contenus ne sont pas relus par des experts.
+
+## Reproduction
+
+Utiliser le kit privé V11, `STUDIO_APP_DIR` pointant sur la V11, `OLD_APP_DIR` sur la V9.3 pour `test-engine10.cjs`, `STUDIO_CHROMIUM` sur Chromium. Exécuter `node test-engine11.cjs`, les trois scripts Node V10, puis `python test11.py`, `python regression.py`, `python test10.py`. Les scripts Python utilisent des données simulées et génèrent des captures. Les tests Firebase sont fournis, à exécuter uniquement dans le projet de démonstration.

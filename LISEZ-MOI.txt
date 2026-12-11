@@ -1,3 +1,6 @@
-RÉVISIONS STUDIO 10.0 RC1
-Candidate pilote — Firebase Spark sans facturation.
-Lire GUIDE-PILOTE.md et TESTS.md. Tester les règles Firestore dans le projet de démonstration avant publication. Nouveau protocole v10Apero, files v10Editorial et v10Erasure. Tous les appareils à actualiser ; conserver les sauvegardes. Ne pas publier le kit privé de validation. La suppression automatique des comptes et la validation commerciale ne sont pas achevées.
+RÉVISIONS STUDIO 11.0 RC1 — Learning Experience
+
+74 fichiers. Décompresser à la racine du dépôt en conservant le dossier catalogue/.
+Firebase Spark, aucun service facturé ajouté. Règles Firestore et configuration V10 inchangées.
+Sauvegarder ses historiques avant mise à jour. Lire GUIDE-PILOTE.md, TESTS.md et RECETTE-9.md.
+Ne pas publier le kit privé de tests et d’administration. Version candidate, non certifiée pour la production commerciale.
